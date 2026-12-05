@@ -132,7 +132,7 @@ export default function RealEstateSeoPage() {
           <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">
             Real Estate SEO in Lahore
           </span>{" "}
-          — Real Estate SEO Services That Get You Found First
+          — Get Found First
         </h1>
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">Found first. Called first.</p>
         <p className="mt-4 text-xl font-medium text-neutral-700">
