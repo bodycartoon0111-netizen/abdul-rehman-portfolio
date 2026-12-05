@@ -72,7 +72,7 @@ const deliverables = [
   "Call-friendly mobile pages, because a homeowner with a burst pipe is on a phone and needs your number in one tap — the simplest part of home services digital marketing, and the part customers trust most.",
   "Emergency and seasonal content: the jobs people search for in summer heat, winter cold and the monsoon, answered in plain language — the content local SEO for repair services is built on, from SEO for solar installation companies to emergency plumber SEO, where the search is urgent.",
   "Technical review of the site — speed, structure and mobile usability — so search engines and customers can reach the right page quickly; the technical half of the local SEO audit for home services.",
-  "A monthly report in plain language: which services and areas brought calls, and what was done to bring more — the reporting you should expect from the best local SEO agency for home services, and the reporting I give you.",
+  "A monthly report in plain language: which services and areas brought calls, and what was done to bring more — the reporting you should expect from the best local SEO agency for home services, and the reporting this service includes.",
 ];
 
 const strategyPoints = [
@@ -102,7 +102,7 @@ const processSteps = [
   {
     title: "Report the calls",
     description:
-      "Enquiries by service and area are reported in plain language each month, and the pages that bring work get more attention — the reporting you should expect from a home services SEO agency, and the reporting I give you.",
+      "Enquiries by service and area are reported in plain language each month, and the pages that bring work get more attention — the reporting you should expect from a home services SEO agency, and the reporting this service includes.",
   },
 ];
 
@@ -192,7 +192,7 @@ export default function HomeServicesSeoPage() {
           The solution
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          The work starts with the services themselves. Each trade gets its own page that explains what is included, what it typically costs to call out — in general terms the business is comfortable stating — and what the homeowner should expect on the visit. Area pages then say where that work is done, so a search made in one neighbourhood finds a business that genuinely covers it. The phone number and booking options sit where they can be reached in one tap, because a homeowner in a hurry will not search a site for them — the first thing I check as a home services SEO consultant.
+          The work starts with the services themselves. Each trade gets its own page that explains what is included, what it typically costs to call out — in general terms the business is comfortable stating — and what the homeowner should expect on the visit. Area pages then say where that work is done, so a search made in one neighbourhood finds a business that genuinely covers it. The phone number and booking options sit where they can be reached in one tap, because a homeowner in a hurry will not search a site for them — the first thing to check.
         </p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
           The local profile is built at the same time. The Google Business Profile for home services Lahore is filled out completely — services, hours, service area and photographs of real work — and customers are encouraged to leave honest reviews after a job is finished. Business details are kept consistent across directories, so a customer who finds a different number somewhere else is never sent to a dead line. Over time, the business becomes the name that homeowners in its area keep seeing, and the enquiries stop depending on luck — the standard people check when they compare the best home services SEO company options.
