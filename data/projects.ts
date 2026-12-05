@@ -80,12 +80,12 @@ export const projects: Project[] = [
     tagline: "Full-service digital marketing agency site.",
     industry: "Agency",
     challenge:
-      "A digital marketing agency offering SEO, paid ads, content, email, and web/software services needed one website to carry five service lines without confusing visitors.",
+      "A digital marketing agency offering SEO, paid ads, content, email, and web/software services needed one website to carry its service lines without confusing visitors.",
     solution:
       "I built a structured multi-service website with dedicated positioning for each line, consistent conversion paths across all of them, and SEO-ready architecture.",
     services: ["Web Development", "SEO"],
     technologies: ["Next.js", "React", "Tailwind CSS", "SEO"],
-    outcome: "Live and operating — a single home for the agency's five service lines.",
+    outcome: "Live and operating — a single home for the agency's service lines.",
     relatedServices: ["web-development", "seo", "google-ads", "meta-ads"],
   },
   {
