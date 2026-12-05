@@ -439,7 +439,7 @@ export const blogPosts: BlogPost[] = [
         heading: "One page for every main service",
         paragraphs: [
           "[SEO](/services/seo) for small businesses is simple: Google has to find your pages, understand what each one is about, and have a reason to show yours instead of the next result. That is the whole job. Everything else is detail, and this guide works through it in the order that matters.",
-          "You do not need a big budget to compete. You need a clear plan, a site that works properly, and the patience to do the same few things well for months. Small businesses win by being specific: a clear service, a clear audience, and pages that answer the exact search a customer types.",
+          "You do not need a big budget to compete. You need a clear plan, [a site that works properly](/blog/seo-friendly-website), and the patience to do the same few things well for months. Small businesses win by being specific: a clear service, a clear audience, and pages that answer the exact search a customer types.",
           "The most common SEO problem I find on small business websites is not technical. It is that the services are crammed onto one page, so Google cannot tell what the business is relevant for. Three services described in three paragraphs on a single page will lose to three pages, each one about a single service, every time.",
           "Give every main service its own page. If you offer cleaning, deep cleaning, and move-out cleaning, those are three pages, not three paragraphs on a services page. Each page gets a title that matches how people search, one clear heading, and an opening paragraph that says who it is for and what is included — in plain words, not industry language.",
           "Then fill the page out properly. What the service covers. How it works, step by step. How long it usually takes. What you need from the customer before you start. The questions people always ask. A page that answers all of that is a page Google can trust with a real search, and a page a visitor can read and then act on.",
@@ -457,13 +457,13 @@ export const blogPosts: BlogPost[] = [
         heading: "Fix the technical basics first",
         paragraphs: [
           "Before you write another page, make sure Google can find the ones you have. I open Search Console first — it is free, and it is the only place Google tells you directly how it sees your site. Verify the site, submit your sitemap, and open the page indexing report. Check that your homepage and every service page are indexed. If any are not, find out why before you do anything else. A [technical SEO](/services/technical-seo) check covers exactly this.",
-          "Then the basics every page needs. A secure connection, so the address starts with HTTPS. A site that works properly on a phone, because many — often most — visitors are on one; check your own analytics. Open your own site on your phone, on mobile data, and see how it feels. Every important page needs a unique title and a unique description, written for the person reading the search results. Clean, readable web addresses. No broken links, no accidental blocks.",
+          "Then the basics every page needs. A secure connection, so the address starts with HTTPS. A site that works properly on a phone, because many — often most — visitors are on one; check your own analytics. Open your own site on your phone, on mobile data, and see how it feels. Every important page needs [a unique title and a unique description](/blog/on-page-seo-guide), written for the person reading the search results. Clean, readable web addresses. No broken links, no accidental blocks.",
         ],
       },
       {
         heading: "Your business profile is part of your SEO",
         paragraphs: [
-          "If you serve customers in a particular area, your Google Business Profile is not a side task. For many small businesses it brings more calls than the website does. Claim it, fill in every section, and keep it current: the right category, your hours, your services, your contact details, and real photos of real work — not stock images. A profile with old photos, wrong hours, or a phone number that does not match your website tells a careful buyer to move on to the next listing.",
+          "If you serve customers in a particular area, [your Google Business Profile](/blog/google-business-profile-mistakes) is not a side task. For many small businesses it brings more calls than the website does. Claim it, fill in every section, and keep it current: the right category, your hours, your services, your contact details, and real photos of real work — not stock images. A profile with old photos, wrong hours, or a phone number that does not match your website tells a careful buyer to move on to the next listing.",
           "Then I ask clients to ask for reviews, and to answer every one they get. They help your profile show up, and they help a stranger decide to call you instead of the business next to yours. Ask recent happy customers directly, make it one tap with your review link, and never pay for reviews. Google's rules treat paid or traded reviews as a violation.",
           "Get listed in the directories your customers actually use, too — industry associations, supplier lists, and the directories for your trade. I'd rather have a business listed in three directories its customers actually use than in a hundred nobody has heard of.",
         ],
@@ -472,14 +472,14 @@ export const blogPosts: BlogPost[] = [
         heading: "Publish content that answers real questions",
         paragraphs: [
           "Once the service pages are right, content is what brings in the people who are not searching for a service yet — the ones searching for the problem. I write down the questions you answer every week on the phone or on a quote visit. Each one is a page, or a section of a page, waiting to be written.",
-          "Write for the person with the problem, not for the search engine. Explain the problem, the options, what usually goes wrong, and what the next step is. Use the words the customer used when they asked. Do not repeat the keyword mechanically through the text — Google stopped rewarding that years ago.",
+          "Write for the person with the problem, not for the search engine. Explain the problem, the options, [what usually goes wrong](/blog/why-website-not-ranking), and what the next step is. Use the words the customer used when they asked. Do not repeat the keyword mechanically through the text — Google stopped rewarding that years ago.",
           "And a page that helps someone is a page other sites link to, which brings us to the part most small businesses get wrong.",
         ],
       },
       {
         heading: "Earn trust, one link at a time",
         paragraphs: [
-          "A link from another website is a vote that your page is worth reading. A few good ones matter more than dozens of weak ones. I start with the links a business has already earned and never claimed — suppliers, partners, associations. I ask each one, politely, to link to the site. Most will.",
+          "[A link from another website](/services/off-page-seo) is a vote that your page is worth reading. A few good ones matter more than dozens of weak ones. I start with the links a business has already earned and never claimed — suppliers, partners, associations. I ask each one, politely, to link to the site. Most will.",
           "Then make one page worth citing: a guide that answers a question better than anything else on the subject, or a clear explanation of a process people get confused about. That is the page other sites link to without being asked.",
           "What never to do: buy links, join link schemes, or pay for a package of links per month. A link anyone can buy is not a vote. It is a receipt, and Google's spam policies treat paid links as a violation. The businesses that get hurt by this are almost always the small ones.",
         ],
