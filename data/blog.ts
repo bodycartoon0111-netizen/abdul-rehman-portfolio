@@ -2379,6 +2379,120 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "real-estate-seo",
+    title: "Real Estate SEO: Get Found by Property Buyers First",
+    titleHighlight: "Get Found by Property Buyers First",
+    excerpt:
+      "Property buyers start on Google. This guide explains how neighborhood pages, your Business Profile, reviews and photos turn searches into visits and calls.",
+    publishedAt: "2026-12-05",
+    readingMinutes: 9,
+    tags: ["Real Estate", "SEO", "Local SEO"],
+    category: "Local SEO",
+    sample: false,
+    metaTitle: "Real Estate SEO: Get Found by Property Buyers First | Abdul Rehman",
+    metaDescription:
+      "Real estate SEO puts your listings in front of buyers searching on Google. Neighborhood pages, your Business Profile, reviews and photos that turn searches into calls.",
+    sections: [
+      {
+        heading: "Property search starts on Google, not at the office",
+        paragraphs: [
+          "Nobody walks into a property office without checking online first. Buyers and renters search for areas, property types and budgets — \"three-bedroom house for sale near good schools\", \"two-bedroom apartment for rent near the city centre\" — and they contact the agencies and agents they find there. If your name does not appear in those searches, you do not exist for that buyer.",
+          "That is the whole case for [real estate SEO](/services/seo). It is not about ranking for the word \"real estate\". It is about appearing when someone searches for a specific place and a specific kind of property — the moment when they are ready to talk. The agencies that win those searches get the calls. The ones that do not, wait for walk-ins that increasingly never come.",
+          "Renters search differently from buyers, and that matters for your pages. Real estate SEO for rental properties means matching searches like \"apartment for rent near the station\" with pages that answer the renter's questions: deposit, lease length, what is included, and how fast they can move in. A rentals page written like a sales page will not convert a renter. Write it for the person who needs a home next month.",
+          "The same is true whether you run a team of twenty or you are a solo agent working from your phone. Real estate SEO for solo agents is the same work at a smaller scale: fewer pages, but each one has to be honest and complete, because there is no team to hide behind. A buyer who finds one good page about one area will call the agent who wrote it.",
+          "I start every property project with [keyword research that brings customers](/blog/keyword-research-that-brings-customers) — the actual phrases buyers type, not the phrases agents wish they typed. The gap between those two lists is usually where the enquiries are hiding."
+        ],
+      },
+      {
+        heading: "Your Google Business Profile is your shopfront",
+        paragraphs: [
+          "For a property business, the Google Business Profile is often more important than the website itself. When someone searches for a property agent near them, or for an agency by area, the profile is what appears first — with your rating, your photos, your hours, and a button to call you.",
+          "The most common mistake is treating the profile as a one-time setup. It is not. A profile with an old photo, no posts, and unanswered reviews looks abandoned, and buyers notice. Keep the business name exactly as it is registered — do not stuff keywords into it — and keep the address, phone number, and hours accurate. Choose the right category: \"real estate agency\" as the primary category, with any genuine secondary categories you actually offer.",
+          "Post regularly. A new listing, a sold property, a market update for an area you cover — these are all legitimate posts, and they tell Google your business is active. Add real photos of your office, your team, and the areas you work in. And answer every review, good or bad. A thoughtful reply to a bad review does more for your reputation than ten perfect ratings with no replies at all. This is [local SEO](/services/local-seo) in its most practical form: the profile is the listing, and the website is the proof behind it.",
+          "Each agent needs their own page too. Real estate SEO for agent profile pages means a page per agent with their photo, the areas they cover, the property types they handle, and their recent sales. Buyers search for agents by name after a recommendation, and a bare directory listing will not convince them to call.",
+          "That is how real estate agents build local authority online: one honest page, one answered review, one real photo at a time. There is no shortcut, and that is the point — the agencies doing the work are the ones buyers trust.",
+          "I do this work for [real estate businesses](/industries/real-estate): one honest page per area, written about that place, not copied from another."
+        ],
+      },
+      {
+        heading: "Neighborhood pages: where buyers are actually looking",
+        paragraphs: [
+          "The single most effective thing a property website can do is build one good page per area it serves. A page for one neighborhood, written about that specific place, not copied from another page with the area name swapped. Real estate SEO for neighborhood guides is exactly this: guides that read like they were written by someone who knows the streets.",
+          "A good neighborhood page answers the questions a buyer actually has. What kinds of properties are available there? What sets the price: plot size, street, condition, and whether the property is a new build, a resale, or a renovation project? What is nearby: schools, hospitals, markets, main roads? Who is the area good for — families, investors, renters? A buyer comparing a house in one neighborhood with a flat in another is asking exactly these questions. If you cannot answer those questions about an area, you should not be claiming to serve it.",
+          "Neighborhood pages are local work by nature. I wrote about [how local SEO differs from national SEO](/blog/local-vs-national-vs-international-seo) — the short version is that a page about one neighborhood can win, while a page about \"real estate\" in general wins nothing.",
+          "This is also where most property websites go wrong: they create fifty area pages in a day with the same text and a different area name. Search engines recognise that immediately, and those pages rank for nothing. One honest, detailed page beats twenty copied ones. Start with the five areas where you do the most business, write them properly, and add more only when you can write them properly too.",
+          "Commercial properties need their own pages as well. Real estate SEO for commercial properties is a different conversation from residential: the buyer is a business owner or an investor, and they want to know about foot traffic, parking, zoning, and lease terms. Do not try to cover offices and family homes on the same page.",
+          "Your blog is where the questions that do not fit an area page go. SEO for real estate blog content works when you write the guides buyers actually need — real estate SEO for mortgage and buying guides, and real estate SEO for first time buyer guides, are the two that earn the most trust, because they answer the questions people are embarrassed to ask an agent. Write them plainly, link them to your listings where it helps, and do not pad them."
+        ],
+      },
+      {
+        heading: "Listings that actually answer questions",
+        paragraphs: [
+          "A listing is a sales page, and most property listings fail at the basics. They say \"three-bedroom house for sale\" and then stop — no description of the house, no mention of the street, no photos that show the rooms, no note of what is nearby.",
+          "Write listings the way you would describe the property to a buyer standing in front of it. How many bedrooms and bathrooms? What is the condition — new, renovated, needs work? What is the plot size and which way does it face? What is within walking distance? What are the nearby landmarks a local would recognise? The more specific the listing, the more searches it can match — and the more confident the buyer feels about calling.",
+          "Every listing is a landing page, and SEO for real estate landing pages starts with that fact. A listing page needs one clear headline, the facts a buyer needs, and one obvious way to contact you. If a buyer has to hunt for your number, they will go back to the search results and call the next agent.",
+          "A luxury home needs a different listing from a starter flat. Real estate SEO for luxury properties means longer copy, better photos, and pages that answer the questions a high-end buyer asks: privacy, security, finish quality, and what makes this home different from the other five at the same price. Luxury buyers read everything before they call. Give them something worth reading.",
+          "Video earns its place here. Real estate SEO for property videos is simple in practice: a short walkthrough video on the listing page keeps buyers on the page longer, and a page where people stay gets treated better than a page they leave in five seconds. Film the rooms in daylight, talk while you walk, and keep it under three minutes.",
+          "New developments need a page that grows. Real estate SEO for new developments means one page per project with the floor plans, the completion stage, and honest updates as construction moves — not a single paragraph that says \"coming soon\" for a year. Buyers of new homes check back. Give them a reason to.",
+          "Open houses deserve their own pages too. Real estate SEO for open house pages works when the page carries the date, the time, the address, and directions — and stays live until the event is over. After the open house, update the page instead of deleting it, so the next buyer who finds it sees what happened.",
+          "Your search pages have to work for Google as well as for buyers. Real estate SEO for property search pages means the filtered pages — by area, by type, by budget — can be crawled and indexed instead of sitting behind a search box Google never sees. I keep coming back to the [ZProperty project on my work page](/work/zproperty) — a real estate platform where the search pages had to work for buyers filtering by area, type and budget, and for Google at the same time.",
+          "Featured listings belong on your homepage, but they need their own pages too. Real estate SEO for featured listings is the same discipline as any other listing: full details, real photos, and a reason for Google to treat the page as a destination rather than a thumbnail.",
+          "And when a property sells, do not just delete the page. Real estate SEO for sold properties pages means keeping a \"recently sold\" page that shows what you have closed, in which areas, and how fast. It proves you sell homes. The individual listing comes down; the proof stays up.",
+          "Expired listings need the same honesty. Real estate SEO for expired listings is about what you do when a listing goes stale: refresh the photos and the description if the property is still available, or take the page down and point it at a live page for the same area. A site full of dead listings tells Google — and buyers — that nobody is looking after it.",
+          "Photos are not optional. A listing with two dark photos will be skipped for a listing with ten clear ones, every time. Photograph every room, the front, the street, and anything that makes the property stand out. And keep old listings off the site: a buyer who calls about a house that sold six months ago will not call twice."
+        ],
+      },
+      {
+        heading: "Reviews and photos: the trust layer",
+        paragraphs: [
+          "Property is a high-trust business. Nobody hands over a large amount of money to an agency they do not trust, and trust is built on reputation and on proof. Reviews are that proof — and they are also a ranking factor.",
+          "Ask satisfied clients for a review, and make it easy: send them the direct link to your Google profile after a deal closes, while the experience is fresh. Most happy clients will leave one if you ask at the right moment. Never buy reviews, and never write your own. Fake reviews are easy to spot — same wording, same timing, no detail — and one exposure costs more trust than a dozen genuine reviews can rebuild.",
+          "Photos of your work matter too. Not stock photos of houses, but real photos: your office, your team at a site visit, a handover. These prove you are a real business with real people, which is exactly what a buyer wants to see before they call. A property website that looks like it belongs to a real agency will outperform a prettier website that looks like it could belong to anyone.",
+          "**An agency wondering why the phone is quiet?** Message me on [WhatsApp +92 371 4972789](https://wa.me/923714972789) — we will look at your area pages, your Business Profile and your listings together, and I will tell you honestly what is missing before you spend anything on ads."
+        ],
+      },
+      {
+        heading: "Speed, mobile and the phone call",
+        paragraphs: [
+          "Property buyers search on their phones, usually while they are out — standing in a street they like, or sitting in a car outside a house they have just seen. Your website has to load fast on a mobile connection and make calling you the easiest thing on the page.",
+          "A listing page full of uncompressed photos will load slowly, and a slow page loses the buyer to the next listing. Compress images and keep the page light — my [technical SEO checklist](/blog/technical-seo-checklist-for-websites) walks through the basics.",
+          "Your phone number should be visible and tappable on every page, on every screen size, without scrolling. And WhatsApp: many buyers prefer to message first. A WhatsApp button on listing pages is not a nice extra — for many buyers, it is the way they contact you. If those two contact paths work, you are already ahead of most property websites."
+        ],
+      },
+      {
+        heading: "Measuring real estate SEO: what matters",
+        paragraphs: [
+          "Property SEO is easy to measure badly. Ranking first for \"real estate\" means little if the phone does not ring. Measure the things that end in a conversation: calls from your Business Profile, WhatsApp messages from listing pages, contact form submissions, and enquiries that mention a specific area page. Those numbers tell you which areas and which pages are doing the work.",
+          "Watch your profile insights monthly: how many people found you through Maps, how many called, how many asked for directions. Watch which area pages get traffic and which get enquiries. An area page with traffic and no calls needs better listings or a clearer call to action — not more traffic. And remember that property demand moves with the seasons and with the market; judge trends over months, not days. If you want to know [how long SEO takes](/blog/how-long-does-seo-take) before you judge it, I wrote about the timeline honestly.",
+          "If you want enquiries while the organic work builds, Google Ads and Meta Ads can put your listings in front of buyers immediately. My [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) comparison lays out which one fits your budget and your timeline.",
+          "I work the same way with property businesses. I am Abdul Rehman, a freelance SEO specialist, and I follow my five-step process — Discover, Strategy, Build, Launch, Optimize — starting with what Google Search Console and GA4 say about your area pages, and using Screaming Frog where the site needs a deeper look. You can read about [how I work](/process) and [about me](/about). I won't promise page-one rankings — anyone who guarantees that is selling something. What I will do is show you which area pages bring calls and which ones need better listings.",
+          "If you want that second pair of eyes on real estate SEO for your listings, [book a free consultation](/contact) for a free SEO audit — or message me on [WhatsApp +92 371 4972789](https://wa.me/923714972789). We will look at your five strongest areas first, and agree on what to fix before anything else."
+        ],
+      },
+      {
+        heading: "About the author",
+        paragraphs: [
+          "Abdul Rehman is a freelance SEO specialist based in Lahore, working with clients worldwide. He helps businesses grow with SEO, Google and Meta Ads, websites, and AI automation. He works in five steps — Discover, Strategy, Build, Launch, Optimize — and checks every site in Google Search Console, GA4 and Screaming Frog. He won't promise page-one rankings — anyone who guarantees that is selling something. Consultations are available in English and Roman Urdu."
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Q: How long does real estate SEO take?",
+          "A: Expect early movement in three to six months and meaningful enquiry growth in six to twelve, depending on how competitive your areas are and how much content you publish. Area pages in less competitive neighborhoods can move faster.",
+          "Q: Should I create a page for every area I cover?",
+          "A: No. Create pages only for the areas you genuinely serve and can write about properly. Five honest area pages beat fifty copied ones — search engines reward the first and ignore the second. Once your area pages are done, the next real estate SEO content ideas for agents are neighborhood guides, first-time buyer guides and mortgage explainers — one at a time, written properly.",
+          "Q: Do reviews really affect property SEO?",
+          "A: Yes. Reviews are a ranking factor for local search and a trust factor for buyers. A steady flow of genuine reviews, with replies from you, helps your profile rank and helps buyers choose you.",
+          "Q: What should a property listing include?",
+          "A: Bedrooms, bathrooms, plot size, condition, facing, nearby landmarks, clear photos of every room, and a visible way to call or message you. The more specific the listing, the more searches it matches.",
+          "Q: Is a website enough, or do I need a Google Business Profile too?",
+          "A: You need both. The profile is what appears in Maps and local searches — it is how most buyers find you first. The website is where they go to check you are real and to see your listings in detail. How to rank a real estate agent website without ads is exactly what the profile, the area pages and the reviews do together — the profile gets you found on Maps, the website proves you are real, and the reviews tip the decision."
+        ],
+      }
+    ],
+  },
 ];
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
