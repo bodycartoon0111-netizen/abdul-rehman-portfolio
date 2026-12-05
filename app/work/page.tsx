@@ -147,7 +147,7 @@ export default function WorkPage() {
 
       <div className="mt-20">
         <CtaBand
-          title="Want results like these for your business?"
+          title="Want work like this for your business?"
           description="Every project starts with a conversation about your goals. Tell me what you're building — I'll tell you honestly how I'd approach it."
         />
       </div>
