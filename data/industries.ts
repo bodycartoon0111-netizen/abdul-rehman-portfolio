@@ -1,7 +1,7 @@
 import type { Industry } from "@/types";
 
 /**
- * The 9 industries served. recommendedServices reference slugs in
+ * The 8 industries served. recommendedServices reference slugs in
  * data/services.ts; relatedProject references a slug in data/projects.ts
  * (empty string where no dedicated project exists yet).
  */
