@@ -205,7 +205,7 @@ export default function SaasStartupsSeoPage() {
           What is included
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          The SaaS SEO services and startup SEO services Lahore founders ask me for are all included below, and every change is reported in plain language, so you can see what was done to the site and why.
+          The SaaS SEO services and startup SEO services for Lahore founders are all included below, and every change is reported in plain language, so you can see what was done to the site and why.
         </p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2">
           {deliverables.map((d) => (
