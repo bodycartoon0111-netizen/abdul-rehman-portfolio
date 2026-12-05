@@ -534,9 +534,9 @@ export const blogPosts: BlogPost[] = [
         heading: "Start from the buyer, not the tool",
         paragraphs: [
           "Most keyword lists I see start in the wrong place. Someone opens a tool, types in their trade, and gets hundreds of suggestions, each with a tidy number beside it and no clue which ones would ever turn into a call. They pick the big numbers. A year later the traffic has grown and the phone has not.",
-          "The list was wrong — it was built for traffic, not for buyers. Keyword research for small business is not about finding the most popular searches. It is about finding the searches your buyers type and building one good page for each of them. Here is the method, in the order that works.",
+          "The list was wrong — it was built for traffic, not for buyers. Keyword research for small business is not about finding the most popular searches. It is about finding the searches your buyers type and [building one good page for each of them](/blog/seo-friendly-website). Here is the method, in the order that works.",
           "A keyword is just the words someone types into a search box. The research starts before any tool opens.",
-          "I write down the problems you solve, in the words a customer would say on the phone. Not your trade — the problem. Nobody calls about roofing. They call about the stain on the ceiling or the leak over the bedroom. Each problem is one line. Each line is a search waiting to happen.",
+          "I write down the problems you solve, in the words a customer would say on the phone. Not your trade — the problem. Nobody calls about roofing. They call about [the stain on the ceiling or the leak over the bedroom](/industries/home-services). Each problem is one line. Each line is a search waiting to happen.",
           "Take the lines from where customers already speak: the first sentence of your last twenty calls or emails, the questions you answer on every quote visit, the jobs on your invoices. The question customers ask most often by phone is your first line.",
           "Then add the words customers use that you would never use yourself. Your trade has jargon for everything. Customers do not search in jargon. If your list sounds like your brochure, it is wrong. If it sounds like your customers on the phone, it is right.",
         ],
@@ -553,7 +553,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Mine the searches you already appear for",
         paragraphs: [
           "If your website has been live for a few months, Google Search Console is the most valuable keyword tool you have, because it shows the searches that already reached your site.",
-          "I open the Performance report and look at the Queries tab. Each line is a real search that showed your site. Sort by impressions and look for two things. Queries with many impressions but few clicks — people see you, but your result does not tempt them. And queries where your average position sits between roughly eight and twenty — you are close to the first page, so a dedicated or improved page often moves them up fastest.",
+          "I open the Performance report and look at the Queries tab. Each line is a real search that showed your site. Sort by impressions and look for two things. Queries with many impressions but few clicks — people see you, but [your result does not tempt them](/blog/on-page-seo-guide). And queries where your average position sits between roughly eight and twenty — you are close to the first page, so a dedicated or improved page often moves them up fastest.",
           "Google leaves out queries made a very small number of times, to protect privacy. What you do see is still the most honest keyword data you own, because it comes from your own visitors, not from a tool's estimate.",
           "If you have not set up Search Console yet, do that today. An [SEO audit](/services/seo-audit) starts here for the same reason.",
         ],
@@ -595,8 +595,8 @@ export const blogPosts: BlogPost[] = [
         heading: "Build the first ten, then the next ten",
         paragraphs: [
           "Rank what is left by two things: how likely the searcher is to buy, and how open the results look. Build the best of both first. Start with ten keywords, one page each, and write them properly.",
-          "A page built this way needs the basics done right: a title that matches the search, one clear heading, the answer at the top in the customer's words, and links to your related service pages. My [keyword research service](/services/keyword-research) follows this same order for clients.",
-          "Do not stop after the first ten. Your customers' words change, new searches appear, and your own Search Console data gets richer every month. Keyword research is not a one-time job.",
+          "A page built this way [needs the basics done right](/services/technical-seo): a title that matches the search, one clear heading, the answer at the top in the customer's words, and links to your related service pages. My [keyword research service](/services/keyword-research) follows this same order for clients.",
+          "Do not stop after the first ten. Your customers' words change, new searches appear, and [your own Search Console data gets richer every month](/blog/seo-audit-guide). Keyword research is not a one-time job.",
           "For the wider picture, my guide to [SEO for small businesses](/blog/seo-for-small-businesses) sets out the order of work, and [how long SEO takes](/blog/how-long-does-seo-take) explains why this slow build beats publishing fifty thin pages at once.",
         ],
       },
