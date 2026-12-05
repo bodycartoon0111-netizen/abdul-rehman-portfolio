@@ -948,7 +948,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Speed is not a polish step. It is a structural choice, and the choices that decide it happen early: the hosting, the framework, the number of scripts, the size of the images.",
           "Pick hosting that answers quickly. Keep the page light — every plugin, widget, and tracking script adds weight, and most sites carry scripts nobody uses anymore. Compress images before you upload them and serve them in a modern format. Load images below the first screen only when the visitor scrolls to them. Keep the hero image small and preload it, because it is usually the largest thing on the page.",
-          "Test your key pages with PageSpeed Insights and look at the field data — that's real visitors, not a lab test. Then check the page on a real phone: if it feels slow to you, it feels slow to the people who matter.",
+          "[Test your key pages with PageSpeed Insights](/blog/fast-website-seo-nextjs) and look at the field data — that's real visitors, not a lab test. Then check the page on a real phone: if it feels slow to you, it feels slow to the people who matter.",
         ],
       },
       {
