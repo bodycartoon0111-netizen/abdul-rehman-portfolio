@@ -1081,13 +1081,13 @@ export const blogPosts: BlogPost[] = [
         heading: "Write content that answers the search properly",
         paragraphs: [
           "Content is still the core of on-page SEO. Google's guidance on this has been steady for years: write for people first, be original and accurate, and keep the page up to date. A page that answers the question thoroughly, in its own words, with examples from real work, beats a page that repeats the same thin summary as every other result.",
-          "Depth matters, but length on its own does not. A page should be as long as the topic needs — long enough to cover the question, the steps, and the thing people get wrong, and no longer. Put your page next to the ones above it and read them side by side. If they cover the question properly and yours only skims it, more tweaking won't help — the page needs more substance.",
+          "Depth matters, but length on its own does not. A page should be as long as the topic needs — long enough to cover the question, the steps, and the thing people get wrong, and no longer. [Put your page next to the ones above it](/blog/why-website-not-ranking) and read them side by side. If they cover the question properly and yours only skims it, more tweaking won't help — the page needs more substance.",
         ],
       },
       {
         heading: "Optimise images the way you optimise text",
         paragraphs: [
-          "Images are part of the page, and Google reads them too. Compress every image before you upload it, serve the size the screen needs, and give each image descriptive alt text that says what it shows. Alt text is written for screen readers first and for Google second, so write it as a plain caption, not as a list of keywords. A chart showing a ranking trend gets alt text describing the trend. A decorative divider gets empty alt text so screen readers skip it.",
+          "Images are part of the page, and Google reads them too. [Compress every image before you upload it](/blog/fast-website-seo-nextjs), serve the size the screen needs, and give each image descriptive alt text that says what it shows. Alt text is written for screen readers first and for Google second, so write it as a plain caption, not as a list of keywords. A chart showing a ranking trend gets alt text describing the trend. A decorative divider gets empty alt text so screen readers skip it.",
         ],
       },
       {
@@ -1112,7 +1112,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Check the page experience before you publish",
         paragraphs: [
-          "On-page SEO ends where technical SEO begins, and the two meet on the same page. Before you publish, I open the page on a real phone on mobile data and use it like a visitor would. If anything lags, jumps, or gets in the way of a tap, I fix that before I worry about another heading tweak.",
+          "On-page SEO ends where technical SEO begins, and the two meet on the same page. Before you publish, [I open the page on a real phone on mobile data](/blog/seo-friendly-website) and use it like a visitor would. If anything lags, jumps, or gets in the way of a tap, I fix that before I worry about another heading tweak.",
         ],
       },
       {
