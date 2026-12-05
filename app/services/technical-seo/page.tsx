@@ -171,8 +171,7 @@ export default function TechnicalSeoPage() {
           Most technical work starts with an{" "}
           <Link href="/services/seo-audit" className="font-semibold text-neutral-900 underline">
             SEO audit
-          </Link>{" "}
-          , which finds and ranks the faults before any fixing begins.
+          </Link>, which finds and ranks the faults before any fixing begins.
         </p>
       </header>
 
