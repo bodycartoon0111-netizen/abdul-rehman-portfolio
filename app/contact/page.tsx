@@ -128,7 +128,7 @@ export default function ContactPage() {
                     LinkedIn
                   </a>
                   <a
-                    href="https://www.facebook.com/61592492806563"
+                    href="https://www.facebook.com/abdulrehman.tech.service"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="rounded-full border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 transition group-hover:border-white/60 group-hover:text-white hover:border-white hover:text-white"
@@ -136,7 +136,7 @@ export default function ContactPage() {
                     Facebook
                   </a>
                   <a
-                    href="https://www.instagram.com/abdulrehman.tech.service"
+                    href="https://www.instagram.com/abdulrehman.tech.service/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="rounded-full border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 transition group-hover:border-white/60 group-hover:text-white hover:border-white hover:text-white"
