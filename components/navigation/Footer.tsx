@@ -39,7 +39,7 @@ const COMPANY = [
 
 const LEGAL = [
   { label: "Privacy Policy", href: "/privacy" },
-  { label: "Terms of Service", href: "/terms" },
+  { label: "Terms of Use", href: "/terms" },
   { label: "Disclaimer", href: "/disclaimer" },
 ] as const;
 
