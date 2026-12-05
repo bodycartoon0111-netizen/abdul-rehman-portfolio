@@ -91,7 +91,7 @@ const processSteps = [
   {
     title: "Fix the foundations",
     description:
-      "Structure, duplicate pages, speed and mobile issues are corrected — the work an ecommerce SEO agency Lahore stores hire me for — giving search engines a store they can crawl and trust.",
+      "Structure, duplicate pages, speed and mobile issues are corrected — the work an ecommerce SEO agency does for Lahore stores — giving search engines a store they can crawl and trust.",
   },
   {
     title: "Optimise what sells",
@@ -141,7 +141,7 @@ export default function EcommerceSeoPage() {
           <Link href="/blog/seo-for-ecommerce-websites" className="font-semibold text-neutral-900 underline">E-commerce SEO</Link> is the work of making an online store easy for shoppers — and for search engines — to understand. SEO for ecommerce stores covers the pages where money changes hands: product pages, category pages and the structure that connects them. When those pages are clear, fast and written around the way people actually search, SEO for ecommerce websites means the store starts appearing for the searches that already carry buying intent, instead of only for its own brand name. That traffic arrives without paying for every click, and it keeps arriving after the work is done.
         </p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          The challenge for a Pakistan online store — e-commerce SEO Pakistan work — is different from the challenge for a brochure website. A store may hold hundreds or thousands of products, each with its own page, and every one of those pages can help or hurt. Filters, sorting options and variants can multiply URLs until search engines waste their time on copies. Supplier descriptions repeated across dozens of stores give search engines nothing new to rank. And shoppers in Pakistan browse mostly on phones, often on slower connections, so a heavy page is a lost sale before the product is even seen. This page explains how to do SEO for online store Pakistan problems like these, as part of the wider ecommerce SEO services Lahore stores ask me for, and the{" "}
+          The challenge for a Pakistan online store — e-commerce SEO Pakistan work — is different from the challenge for a brochure website. A store may hold hundreds or thousands of products, each with its own page, and every one of those pages can help or hurt. Filters, sorting options and variants can multiply URLs until search engines waste their time on copies. Supplier descriptions repeated across dozens of stores give search engines nothing new to rank. And shoppers in Pakistan browse mostly on phones, often on slower connections, so a heavy page is a lost sale before the product is even seen. This page explains how to do SEO for online store Pakistan problems like these, as part of the wider ecommerce SEO services for Lahore stores, and the{" "}
           <Link href="/services/seo" className="font-semibold text-neutral-900 underline">
             SEO services in Lahore
           </Link>{" "}
@@ -204,7 +204,7 @@ export default function EcommerceSeoPage() {
           What is included
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          The work below is all included — the ecommerce SEO checklist I follow for every store, and the online store SEO services Lahore stores ask me for — and every change is reported in plain language, so you can see what was done to the store and why.
+          The work below is all included — the ecommerce SEO checklist I follow for every store, and the online store SEO services for Lahore stores — and every change is reported in plain language, so you can see what was done to the store and why.
         </p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2">
           {deliverables.map((d) => (
