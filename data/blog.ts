@@ -839,13 +839,13 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Problem 9: Your site is too slow, especially on a phone",
         paragraphs: [
-          "Speed is a ranking factor, and it is also a visitor factor — a page that takes too long to load loses people before they read a word. Google's published good thresholds are a main content paint within 2.5 seconds, a tap response within 200 milliseconds, and almost no layout shift while the page loads. Test your key pages with PageSpeed Insights and look at the field data, which comes from real visitors, not a lab test. Compress the hero image, defer scripts that can wait, and check the page on a real phone on mobile data. If it feels slow to you, it feels slow to the people who matter.",
+          "[Speed is a ranking factor](/blog/fast-website-seo-nextjs), and it is also a visitor factor — a page that takes too long to load loses people before they read a word. Google's published good thresholds are a main content paint within 2.5 seconds, a tap response within 200 milliseconds, and almost no layout shift while the page loads. Test your key pages with PageSpeed Insights and look at the field data, which comes from real visitors, not a lab test. Compress the hero image, defer scripts that can wait, and check the page on a real phone on mobile data. If it feels slow to you, it feels slow to the people who matter.",
         ],
       },
       {
         heading: "Problem 10: Your site does not work properly on mobile",
         paragraphs: [
-          "Google indexes the mobile version of your site first. If the mobile layout hides content, shrinks text until it is unreadable, or puts buttons so close together that people tap the wrong one, you have a ranking problem and a visitor problem at the same time. Open your own site on your own phone — I do this on every audit — and use it the way a stranger would. If anything frustrates you, fix it before you touch anything else.",
+          "[Google indexes the mobile version of your site first](/blog/seo-friendly-website). If the mobile layout hides content, shrinks text until it is unreadable, or puts buttons so close together that people tap the wrong one, you have a ranking problem and a visitor problem at the same time. Open your own site on your own phone — I do this on every audit — and use it the way a stranger would. If anything frustrates you, fix it before you touch anything else.",
         ],
       },
       {
@@ -857,7 +857,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Problem 12: Your site has a penalty or a security problem",
         paragraphs: [
-          "If your rankings vanished suddenly, check Search Console's Manual Actions and Security Issues sections before anything else. A manual action means Google found a rule broken — thin content at scale, unnatural links, hidden text. A security issue means the site was hacked or is serving malware, and Google will warn visitors away until it is clean. Both have a fix path in Search Console, and both need to be resolved and then submitted for review. Guessing at content changes while a manual action sits unaddressed wastes weeks.",
+          "If your rankings vanished suddenly, [check Search Console's Manual Actions and Security Issues sections](/blog/seo-audit-guide) before anything else. A manual action means Google found a rule broken — thin content at scale, unnatural links, hidden text. A security issue means the site was hacked or is serving malware, and Google will warn visitors away until it is clean. Both have a fix path in Search Console, and both need to be resolved and then submitted for review. Guessing at content changes while a manual action sits unaddressed wastes weeks.",
         ],
       },
       {
@@ -875,7 +875,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Problem 15: You have not given SEO enough time",
         paragraphs: [
-          "This is the hardest one to hear, and it is real. A new page can take weeks to rank, and a new site can take months, even when everything is done right. Google has to find the page, index it, test it against the pages already there, and decide where it belongs. If you changed something last week and nothing moved, that is normal. Check the trend over a month, not over a day. But \"give it time\" is only good advice if the first fourteen problems are already fixed. Time does not fix a noindex tag.",
+          "This is the hardest one to hear, and it is real. A new page can [take weeks to rank](/blog/how-long-does-seo-take), and a new site can take months, even when everything is done right. Google has to find the page, index it, test it against the pages already there, and decide where it belongs. If you changed something last week and nothing moved, that is normal. Check the trend over a month, not over a day. But \"give it time\" is only good advice if the first fourteen problems are already fixed. Time does not fix a noindex tag.",
         ],
       },
       {
