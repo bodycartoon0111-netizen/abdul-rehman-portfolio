@@ -681,7 +681,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Speed: does the page load fast enough?",
         paragraphs: [
           "**12. Largest Contentful Paint is under 2.5 seconds on real mobile data.**",
-          "Google's published good threshold for LCP is 2.5 seconds, measured on field data from real visitors. I test on a mid-range phone, not just on my laptop. The hero image is usually the largest element — compress it, serve it in a modern format, and preload it.",
+          "Google's published good threshold for LCP is 2.5 seconds, measured on field data from real visitors. I test on a mid-range phone, not just on my laptop. The hero image is usually the largest element — [compress it, serve it in a modern format, and preload it](/blog/fast-website-seo-nextjs).",
           "**13. Interaction to Next Paint is under 200 milliseconds.**",
           "INP measures how quickly the page responds when someone taps or clicks. Heavy third-party scripts are the usual cause of a bad score. Defer the scripts that can wait, and remove the ones nobody uses.",
           "**14. Cumulative Layout Shift is under 0.1.**",
@@ -689,7 +689,7 @@ export const blogPosts: BlogPost[] = [
           "**15. Server response time is fast.**",
           "Time to first byte should be well under a second for your key pages. Slow hosting, an uncached database query on every request, or a server on the other side of the world from your visitors all show up here. I fix the server before I chase smaller wins.",
           "**16. Images are sized, compressed, and lazy-loaded below the fold.**",
-          "Serve the size the screen needs, not the original from the camera. That habit is the core of a technical SEO checklist for images — every oversized file you skip is speed your visitors keep. Compress before you upload. Images below the first screen should load only when the visitor scrolls to them. Most of that traffic is on phones, so my technical SEO audit checklist for mobile sites starts with these same image checks on a real phone.",
+          "Serve the size the screen needs, not the original from the camera. That habit is the core of a technical SEO checklist for images — every oversized file you skip is speed your visitors keep. Compress before you upload. Images below the first screen should load only when the visitor scrolls to them. [Most of that traffic is on phones](/blog/seo-friendly-website), so my technical SEO audit checklist for mobile sites starts with these same image checks on a real phone.",
         ],
       },
       {
@@ -724,7 +724,7 @@ export const blogPosts: BlogPost[] = [
           "**25. The whole site runs on HTTPS with no mixed content.**",
           "Every page should load over HTTPS, and every image, script, and stylesheet on the page should too. A single insecure resource triggers a browser warning that scares visitors away.",
           "**26. Broken internal and outbound links are fixed.**",
-          "I crawl the site and fix every 404 a visitor or a crawler can reach. A broken link on a key page wastes the authority that page has and tells visitors the site is not maintained.",
+          "I crawl the site and fix every 404 a visitor or a crawler can reach. [A broken link on a key page](/blog/why-website-not-ranking) wastes the authority that page has and tells visitors the site is not maintained.",
           "**27. Your internal links point at the pages that earn business.**",
           "Link from your blog posts to your service pages with words that describe the destination. My guide to [keyword research that brings customers](/blog/keyword-research-that-brings-customers) covers how to choose the pages worth linking to. Orphan pages — pages with no internal links pointing at them — are pages Google may never find. That is why my technical SEO audit checklist for blogs always includes the oldest posts: they are the pages that quietly break.",
           "**28. Images have descriptive alt text.**",
@@ -732,7 +732,7 @@ export const blogPosts: BlogPost[] = [
           "**29. Your site has one preferred version, and every other version redirects to it.**",
           "The www and non-www versions, and the HTTP version, should all redirect to the one canonical address. Two live versions of the same site split your rankings in half.",
           "**30. You re-run this checklist on a schedule, not when something breaks.**",
-          "Technical SEO drifts. Plugins update, pages get added, redirects pile up. I re-run the crawl and the Pages report monthly, and the full checklist every quarter. A site that is checked on a schedule rarely breaks badly, because the small problems get caught while they are still small. Startups drift fastest, so my technical SEO audit checklist for startups runs monthly: the crawl, the checklist, and the pages that move the money. The SaaS version of that schedule is a technical SEO audit checklist for SaaS: pricing and docs pages every month, the full list every quarter. The report I send afterwards follows a technical SEO audit report checklist: what I checked, what I found, and what to fix first.",
+          "Technical SEO drifts. Plugins update, pages get added, redirects pile up. [I re-run the crawl and the Pages report monthly](/blog/seo-audit-guide), and the full checklist every quarter. A site that is checked on a schedule rarely breaks badly, because the small problems get caught while they are still small. Startups drift fastest, so my technical SEO audit checklist for startups runs monthly: the crawl, the checklist, and the pages that move the money. The SaaS version of that schedule is a technical SEO audit checklist for SaaS: pricing and docs pages every month, the full list every quarter. The report I send afterwards follows a technical SEO audit report checklist: what I checked, what I found, and what to fix first.",
         ],
       },
       {
