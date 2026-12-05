@@ -155,7 +155,7 @@ export default function EcommerceSeoPage() {
             Discuss this industry
           </Link>
           <Link
-            href="/work"
+            href="/work/ecofold-packaging"
             className="rounded-lg border border-neutral-300 px-8 py-3.5 text-center font-semibold text-neutral-900 transition hover:border-neutral-900"
           >
             See related work
