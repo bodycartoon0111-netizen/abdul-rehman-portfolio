@@ -28,12 +28,12 @@ export function absoluteUrl(path: string): string {
 
 /* ── Shared metadata ─────────────────────────────────────────────── */
 const TAGLINE =
-  "Freelance SEO consultant in Lahore, Pakistan. Grow your business with SEO, Google & Meta Ads, websites and AI automation. Book a free SEO audit today..";
+  "Freelance SEO Specialist. Grow your business with SEO, Google & Meta Ads, websites and AI automation. Book a free SEO audit today.";
 
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   title: {
-    default: "SEO Consultant in Lahore | Freelance SEO Expert Pakistan",
+    default: "Freelance SEO Specialist | Abdul Rehman",
     template: "Abdul Rehman — %s",
   },
   description: TAGLINE,
@@ -42,7 +42,7 @@ export const defaultMetadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: BRAND_NAME,
-    title: "SEO Consultant in Lahore | Freelance SEO Expert Pakistan",
+    title: "Freelance SEO Specialist | Abdul Rehman",
     description: TAGLINE,
     locale: "en_US",
         images: [
@@ -57,7 +57,7 @@ export const defaultMetadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO Consultant in Lahore | Freelance SEO Expert Pakistan",
+    title: "Freelance SEO Specialist | Abdul Rehman",
     images: [
       {
           url: absoluteUrl("/images/og-default.jpg"),
