@@ -37,7 +37,7 @@ const PROCESS_STEPS = [
 ];
 
 // Tools named for the SEO service in the site's service data.
-const TOOLS = ["Google Search Console", "GA4", "Screaming Frog", "Ahrefs"];
+const TOOLS = ["Google Search Console", "GA4", "Screaming Frog"];
 
 // Quoted from the FAQ on this site.
 const NO_FAKE_GUARANTEES =
