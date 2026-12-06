@@ -141,7 +141,7 @@ export default function OffPageSeoPage() {
         </h1>
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">Trust search engines can see.</p>
         <p className="mt-4 text-xl font-medium text-neutral-700">
-          Trust that search engines can see — earned off your site, from the places your customers already read.
+          I earn that trust off your site — links, mentions and reviews from places your customers already read.
         </p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
           Off-page SEO is the reputation side of the wider{" "}
