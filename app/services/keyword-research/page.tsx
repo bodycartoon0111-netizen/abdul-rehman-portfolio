@@ -142,7 +142,7 @@ export default function KeywordResearchPage() {
         </h1>
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">The searches your customers type, mapped to the pages that win them.</p>
         <p className="mt-4 text-xl font-medium text-neutral-700">
-          The searches your customers actually type, mapped to the pages that should win them.
+          I check what your customers actually type before I decide which pages to build or fix.
         </p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
           My keyword research services sit at the start of the wider{" "}
