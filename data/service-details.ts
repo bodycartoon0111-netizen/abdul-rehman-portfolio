@@ -806,7 +806,7 @@ serviceArea: {
     strategyPoints: [
       "PPC management services with unified measurement — one source of truth across Google, Meta, and beyond",
       "Targets set from your margins, not from platform benchmarks",
-      "ROAS agency Lahore — budget fluidity: spend follows proven return, not channel loyalty",
+      "I shift your budget toward the channel that proves it brings in customers, and I cut the one that does not, no matter which platform it is.",
       "Paid social advertising services: creative and landing pages optimized as part of the media equation",
     ],
     process: [
