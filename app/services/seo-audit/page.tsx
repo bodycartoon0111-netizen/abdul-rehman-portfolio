@@ -141,7 +141,7 @@ export default function SeoAuditPage() {
         </h1>
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">See your site's health before you spend on fixes.</p>
         <p className="mt-4 text-xl font-medium text-neutral-700">
-          A clear, honest picture of your website’s search health — before you spend anything on fixes.
+          I measure what search engines can reach, understand and trust on your site, then I hand you the fix list in order of impact.
         </p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
           If you are asking what is an SEO audit, it is the diagnostic first step of the wider{" "}
