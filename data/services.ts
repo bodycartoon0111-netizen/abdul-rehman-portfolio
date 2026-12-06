@@ -27,7 +27,6 @@ export const services: Service[] = [
       "Google Search Console",
       "GA4",
       "Screaming Frog",
-      "Ahrefs",
       "Next.js",
       "WordPress",
     ],
@@ -76,15 +75,15 @@ export const services: Service[] = [
     faqs: [
       {
         q: "How long does SEO take to work?",
-        a: "Most sites see meaningful movement in three to six months. SEO compounds — early work on technical health and content keeps paying long after it's done. If you are asking how to rank on Google Maps, the work is the same: a complete profile, consistent details, real reviews and local keywords — and the patience to let it compound. That is how to rank higher on Google Maps over time — not a trick, just the same work repeated until Google trusts the profile. If you are asking how to show up in local search results, this is the short version: a complete profile, consistent details, real reviews and local keywords on your website.",
+        a: "I look at local work on the map first, not the website rankings. Once your profile is complete, your details match everywhere, and reviews start coming in steadily, I usually see calls and direction requests pick up within a few months. The map trusts a profile that stays active, so I keep posting, replying to reviews, and tidying the details every month instead of treating it as a one-off job.",
       },
       {
         q: "Do you guarantee first-page rankings?",
-        a: "No, and you should be skeptical of anyone who does. Rankings depend on competition and search engines I don't control. What I guarantee is transparent work and honest reporting of what's happening. That applies to Maps too: if you are asking how to rank on Google Maps in Lahore, the honest answer is a complete profile, consistent details, real reviews and time — not a guaranteed position. The same applies when you ask how to optimize Google Business Profile: fill every field properly, keep the details consistent, and post and reply regularly. If you are asking what is local SEO and how does it work, it is simply this: Google matches nearby searchers with the most complete, consistent and trusted local business — and my job is to make that business yours.",
+        a: "I don't. Nobody can promise you the top of the map, because Google weighs your profile against every other business nearby, and that changes every week. What I do promise is straight reporting: I show you the calls, direction requests, and profile views your listing brings in, so you can see for yourself whether the work is paying. If a local business wants the top spot, I show them what the strongest listing nearby is doing that they are not, and I work through that gap with them.",
       },
       {
         q: "Will my website need changes?",
-        a: "Almost certainly — technical fixes and content improvements are where most SEO gains come from. I'll explain every change and why it matters before anything goes live. The same goes for your website: if you are asking how to rank on Google Maps for my business, the website pages that support the profile matter too — fast, clear pages with the areas you serve written the way customers search. That is also how to rank in the Google local pack: the profile and the website working together, with real reviews and the areas you serve described the way customers search for them.",
+        a: "Often, yes — but only the pages that help the map listing. I add the areas you serve, written the way customers nearby actually search, and I make sure your name, phone, and hours match the profile exactly. I explain each change first, and nothing goes live without you knowing why it is there.",
       },
     ],
   },
@@ -178,7 +177,7 @@ export const services: Service[] = [
     slug: "web-development",
     name: "Web Development",
     tagline: "Fast website development services — conversion-focused websites built with modern code.",
-    description: "Fast, conversion-focused Next.js websites — website development for small business with technical SEO built in from the first commit.",
+    description: "I build the site myself, in code rather than a bought theme, and I check every page against one question: does it turn a visitor into an enquiry?",,
     problem:
       "Web development services in Pakistan that start from the conversion goal and work backwards: message, structure, then design. Fast, SEO-ready Next.js websites — built with modern code, measured performance budgets, and technical SEO from the first commit — by one consultant in Lahore — including web development services for startups that need a site that sells from day one.",
     solution:
@@ -222,7 +221,7 @@ export const services: Service[] = [
     slug: "app-development",
     name: "App Development",
     tagline: "iOS app development services and Android app development services — from idea to App Store.",
-    description: "Mobile app development services — cross-platform iOS and Android apps from a single codebase, from scoping to store submission.",
+    description: "You deal with me from scoping to store submission, and I build one codebase that ships to both phones, so you pay for one build instead of two.",,
     problem:
       "Great product ideas stall because agencies quote enterprise prices, or deliver codebases nobody can maintain after launch. As a freelance app developer, I offer app development services for startups and app development services for small business owners: one codebase, one person, and a scope you can afford to finish. When people ask me how long does it take to build an app, I give a straight answer after scoping, because a rushed date helps no one.",
     solution:
@@ -328,7 +327,6 @@ export const services: Service[] = [
       "WooCommerce",
       "PHP",
       "Cloudflare",
-      "SEO tooling",
     ],
     idealFor:
       "Content-driven sites and businesses that want full control without depending on a developer for every edit — and without hiring a WordPress developer in Lahore for every small change. As a freelance WordPress developer Pakistan businesses hire directly — a WordPress developer Pakistan teams can reach, not an agency — I offer affordable WordPress development Pakistan work, the standard the best WordPress development company Pakistan clients should expect from one person.",
