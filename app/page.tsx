@@ -28,7 +28,9 @@ export const metadata: Metadata = {
   ...pageMetadata(
     "SEO, Performance Marketing & Web Development",
     "Freelance SEO specialist helping businesses grow worldwide. SEO, Google & Meta Ads, websites, apps and AI automation — one person from plan to results.",
-    "/", "Abdul Rehman — SEO, Google & Meta Ads, websites and AI automation from Lahore, Pakistan. See the work, then book a free SEO audit.",
+    "/",
+    undefined,
+    "Freelance SEO Specialist | Abdul Rehman",
   ),
   title: {
     absolute: "Freelance SEO Specialist | Abdul Rehman",
