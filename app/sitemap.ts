@@ -11,10 +11,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2026-10-08 is the site-launch date, kept as the fallback for pages
   // whose content has not changed since launch.
   const siteLastModified = new Date("2026-10-08");
-  // Pages revised on 2026-11-09 (homepage title/description, LocalBusiness
-  // schema, metadata and internal-link fixes).
-  const modified20261109 = new Date("2026-11-09");
-  // Data files last committed on 2026-10-10 (blog posts, project details).
+  // Pages revised on 2026-12-06 (audit round 3: contact, work, homepage, services,
+  // blog metadata and internal-link fixes).
+  const modified20261206 = new Date("2026-12-06");
+  // Project details last committed on 2026-10-10.
   const modified20261010 = new Date("2026-10-10");
 
   const staticRoutes: {
@@ -23,28 +23,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" | "monthly" | "yearly";
     priority: number;
   }[] = [
-    { path: "", lastModified: modified20261109, changeFrequency: "weekly", priority: 1 },
-    { path: "/about", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/services", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.8 },
+    { path: "", lastModified: modified20261206, changeFrequency: "weekly", priority: 1 },
+    { path: "/about", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/services", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
     // Granular service pages (standalone page.tsx files, not in data/services).
-    { path: "/services/seo-audit", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.8 },
-    { path: "/services/keyword-research", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.8 },
-    { path: "/services/technical-seo", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.8 },
-    { path: "/services/off-page-seo", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/seo-audit", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/keyword-research", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/technical-seo", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/off-page-seo", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
     // Industry pages (standalone page.tsx files).
-    { path: "/industries/ecommerce", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/industries/real-estate", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/industries/healthcare", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/industries/home-services", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/industries/saas-startups", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/industries/education", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/process", lastModified: new Date("2026-11-09"), changeFrequency: "monthly", priority: 0.7 },
-    { path: "/work", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/blog", lastModified: modified20261010, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/contact", lastModified: modified20261109, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/privacy", lastModified: modified20261109, changeFrequency: "yearly", priority: 0.2 },
-    { path: "/terms", lastModified: modified20261109, changeFrequency: "yearly", priority: 0.2 },
-    { path: "/disclaimer", lastModified: modified20261109, changeFrequency: "yearly", priority: 0.2 },
+    { path: "/industries/ecommerce", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/industries/real-estate", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/industries/healthcare", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/industries/home-services", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/industries/saas-startups", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/industries/education", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/process", lastModified: new Date("2026-12-06"), changeFrequency: "monthly", priority: 0.7 },
+    { path: "/work", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/blog", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/contact", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/privacy", lastModified: modified20261206, changeFrequency: "yearly", priority: 0.2 },
+    { path: "/terms", lastModified: modified20261206, changeFrequency: "yearly", priority: 0.2 },
+    { path: "/disclaimer", lastModified: modified20261206, changeFrequency: "yearly", priority: 0.2 },
   ];
 
   const entries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
@@ -54,12 +54,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route.priority,
   }));
 
-  // Service pages: last edited 2026-11-09 with the service-details data.
-  // Local SEO was added on 2026-11-10.
+  // Service pages: last edited 2026-12-06 with the service-details data.
   for (const s of services) {
     entries.push({
       url: `${base}/services/${s.slug}`,
-      lastModified: s.slug === "local-seo" ? new Date("2026-11-10") : modified20261109,
+      lastModified: modified20261206,
       changeFrequency: "monthly",
       priority: 0.8,
     });
