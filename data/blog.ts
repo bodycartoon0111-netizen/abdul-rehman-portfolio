@@ -2167,6 +2167,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "google-business-profile-mistakes",
+    image: "/images/blog/blog-google-business-profile-mistakes.jpg",
     title: "Google Business Profile Mistakes That Cost You Customers (And How to Fix Them)",
     excerpt:
       "Most Google Business Profile mistakes are small and fixable — a wrong category, details that don't match, old photos, unanswered reviews. Each one costs customers. Here are the fixes.",
@@ -2288,6 +2289,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "seo-services-cost-guide",
+    image: "/images/blog/blog-seo-services-cost-guide.jpg",
     title: "How Much Does SEO Cost? Pricing Models, ROI & Fair Quotes",
     titleHighlight: "Pricing Models, ROI & Fair Quotes",
     excerpt:
@@ -2381,6 +2383,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "real-estate-seo",
+    image: "/images/blog/blog-real-estate-seo.jpg",
     title: "Real Estate SEO: Get Found by Property Buyers First",
     titleHighlight: "Get Found by Property Buyers First",
     excerpt:
@@ -2495,6 +2498,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "fast-website-seo-nextjs",
+    image: "/images/blog/blog-fast-website-seo-nextjs.jpg",
     title: "Fast Website SEO Next.js: Speed That Actually Ranks",
     titleHighlight: "Speed That Actually Ranks",
     excerpt:
@@ -2598,6 +2602,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "performance-marketing",
+    image: "/images/blog/blog-performance-marketing.jpg",
     title: "Performance Marketing: Ads That Pay Back",
     titleHighlight: "Ads That Pay Back",
     excerpt:
