@@ -153,7 +153,7 @@ export default function HomePage() {
               </p>
             </Link>
             <Link href="/contact" className="block group rounded-2xl border border-line bg-paper p-7 transition-colors hover:border-pine hover:bg-pine">
-              <h3 className="text-xl font-extrabold text-ink group-hover:text-white">Transparent pricing, no lock-in</h3>
+              <h3 className="text-xl font-extrabold text-ink group-hover:text-white">Clear scope, no lock-in</h3>
               <p className="mt-3 text-sm leading-relaxed text-ink/80 group-hover:text-white/85">
                 <span className="font-semibold underline decoration-neutral-300 underline-offset-2 transition group-hover:text-white group-hover:decoration-white/70">Clear scope and plain reporting</span>, with no long contract tying you down. You stay because the work performs — not because you have to.
               </p>
