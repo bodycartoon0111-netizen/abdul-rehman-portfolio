@@ -12,6 +12,7 @@ export interface BlogSection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  table?: { headers: string[]; rows: string[][] };
 }
 
 export interface BlogPost {
@@ -40,11 +41,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Shopify vs WordPress for your online store: payments, COD, speed, SEO and control compared honestly — pick the right platform that fits your business best.",
     publishedAt: "2026-11-10",
+    updatedAt: "2026-12-06",
     readingMinutes: 16,
     tags: ["Shopify", "WordPress", "E-Commerce", "Pakistan"],
     category: "Web Development",
     sample: false,
-    metaTitle: "Shopify vs WordPress: The Right Store for Pakistan — and for Selling Worldwide",
+metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
     metaDescription:
       "Shopify vs WordPress compared honestly: payments, COD, speed, SEO, costs, control and ownership for online stores — pick the right one first time.",
     sections: [
@@ -54,7 +56,7 @@ export const blogPosts: BlogPost[] = [
           "There is no single winner. Shopify and WordPress do the same job in different ways, and the right choice depends on your business, your budget, and how much technical work you want to handle yourself.",
           "[Shopify](/services/shopify) is a rented shop. You pay a monthly subscription, and in return you get hosting, security, updates, and a dashboard that is ready to use. You can list products and start selling fast, without touching a server or installing anything. The trade-off is control: the platform sets limits on what you can change, and you keep paying rent for as long as the store exists.",
           "[WordPress](/services/wordpress) with WooCommerce is your own shop. The software is free and open source, you choose the hosting, and you own the files and the database. You can change almost anything — the design, the checkout, the URLs, the features. That matters most when what you sell is not a physical box: Shopify vs WordPress for digital products comes down to delivery and control — Shopify delivers files through an app, while WordPress lets you sell downloads straight from your own store and keep the files yourself. The trade-off is responsibility: updates, backups, speed, and security are yours to manage, either by yourself or with a developer.",
-          "Here is the short version. If you want to start selling this week, with minimal technical hassle, and you are happy paying a monthly fee for that convenience, Shopify is the easier start — and for a small online store, that easy start is usually the right one. If you want full control, lower long-term running costs, and you have someone to maintain the store, WordPress with WooCommerce is the stronger long-term choice. Both work in Pakistan. The mistake is picking one because someone else uses it, without checking whether it fits how your customers actually buy. One more thing before we compare: this guide works whether your customers are in Lahore or London — and the same question is answered the same way as the worldwide one, because the factors are the same everywhere. The factors are the same everywhere — cost, payments, speed, control — and that is true for Pakistani businesses too. Only the details change by country: how people pay, how orders ship, and what the tax rules are. Where a detail is specific to Pakistan, I say so. The rest applies anywhere.",
+          "Here is the short version. If you want to start selling this week, with minimal technical hassle, and you are happy paying a monthly fee for that convenience, Shopify is the easier start — and for a small online store, that easy start is usually the right one. If you want full control, lower long-term running costs, and you have someone to maintain the store, WordPress with WooCommerce is the stronger long-term choice. Both work in Pakistan. The mistake is picking one because someone else uses it, without checking whether it fits how your customers actually buy. One more thing before I compare: this guide works whether your customers are in Lahore or London — and the same question is answered the same way as the worldwide one, because the factors are the same everywhere. The factors are the same everywhere — cost, payments, speed, control — and that is true for Pakistani businesses too. Only the details change by country: how people pay, how orders ship, and what the tax rules are. Where a detail is specific to Pakistan, I say so. The rest applies anywhere.",
         ],
       },
       {
@@ -81,8 +83,8 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Both platforms can rank on Google. Neither wins the Shopify vs WordPress SEO question by default. The store that ranks is the one that is built well — fast, clear, and easy for search engines to read. The platforms differ in how much control they give you over that.",
           "Shopify is fast out of the box: managed hosting against a build you control. The hosting is managed, the pages are served from a content delivery network, and you do not have to think about servers. But the URL structure is fixed: product pages live under /products/ and collections under /collections/, and you cannot change that. You also have less control over technical details like redirects and structured data, and every app you add can slow the store down. A Shopify store with twenty apps is often slower than a Shopify store with five. That is the short answer to Shopify vs WordPress for site speed: Shopify starts fast, and it stays fast only if you keep the app count low.",
-          "WordPress gives you full control in the WordPress vs Shopify comparison. You decide the URL structure, the redirects, the schema markup, and the caching. That control is powerful in the hands of someone who knows SEO — and dangerous in the hands of someone who does not. A WooCommerce store on cheap hosting, with a heavy theme and no caching, will be slow. A well-built one, on good hosting, can be faster than most Shopify stores. Speed is not a property of the platform. It is a property of the build, and our guide to [fast website SEO with Next.js](/blog/technical-seo-checklist-for-websites) explains the measurements Google actually uses.",
-          "For SEO specifically, WordPress gives the expert more room, and Shopify gives the beginner more safety. If you plan to invest seriously in search — content, category pages, internal linking — WordPress lets you do more of it, your way. More control for the expert, more safety for the beginner. If you would rather not touch technical settings at all, Shopify keeps you from breaking things. Either way, the platform is only the starting point for the SEO question. Our [technical SEO checklist](/blog/technical-seo-checklist-for-websites) covers the fixes that matter on both, and [SEO services in Lahore](/services/seo) is where we do this work for clients.",
+          "WordPress gives you full control in the WordPress vs Shopify comparison. You decide the URL structure, the redirects, the schema markup, and the caching. That control is powerful in the hands of someone who knows SEO — and dangerous in the hands of someone who does not. A WooCommerce store on cheap hosting, with a heavy theme and no caching, will be slow. A well-built one, on good hosting, can be faster than most Shopify stores. Speed is not a property of the platform. It is a property of the build, and my guide to [fast website SEO with Next.js](/blog/technical-seo-checklist-for-websites) explains the measurements Google actually uses.",
+          "For SEO specifically, WordPress gives the expert more room, and Shopify gives the beginner more safety. If you plan to invest seriously in search — content, category pages, internal linking — WordPress lets you do more of it, your way. More control for the expert, more safety for the beginner. If you would rather not touch technical settings at all, Shopify keeps you from breaking things. Either way, the platform is only the starting point for the SEO question. My [technical SEO checklist](/blog/technical-seo-checklist-for-websites) covers the fixes that matter on both, and [SEO services in Lahore](/services/seo) is where I do this work for clients.",
         ],
       },
       {
@@ -100,7 +102,7 @@ export const blogPosts: BlogPost[] = [
           "A store is not a website you finish, whichever platform you pick. It is a daily operation: adding products, processing orders, booking couriers, answering customers, running sales. The platform you pick decides how much of that is easy and how much is work.",
           "On Shopify, most of it happens in one dashboard — that is the Shopify vs WordPress ease of use difference in daily work. Products, orders, discounts, and customer records live in the same place, and the interface is built for people who are not technical. Courier booking usually comes from an app, and the good ones connect to Pakistani couriers so labels and tracking work without manual entry — and for a local business, that courier connection matters more than any feature list. If you ship internationally, the same applies with DHL or FedEx: labels, tracking, and duties have to work without manual entry, or every cross-border order becomes a chore. That courier flow is also the dropshipping question: whichever platform you pick, the supplier-to-customer flow has to work without manual entry. The cost is the app subscription, and the risk is that the app you depend on changes or disappears. Print on demand works the same way — Shopify vs WordPress for print on demand comes down to the app or plugin that connects your store to the printer, and whichever platform you pick, the order has to flow from checkout to printer without you touching it. For stock, Shopify vs WordPress for inventory management is a simple comparison: Shopify keeps stock, variants and low-stock alerts in that one dashboard, while WooCommerce does the same with plugins — and the one that wins is the one your team will actually keep up to date.",
           "On WooCommerce, the same jobs are done with plugins — and for a small business store, that plugin range is usually the deciding factor. There are local plugins for Pakistani couriers, for JazzCash and Easypaisa, for SMS notifications, and for Urdu or Roman Urdu messages to customers. The range is wider than Shopify's app store, and the cost is usually lower. The work is the setup: each plugin has to be installed, configured, and kept updated, and two plugins can conflict in ways that take time to fix. Email works the same way: Shopify vs WordPress for email marketing comes down to the tool — Shopify has its own email app, WordPress connects to any email service through a plugin — and the store that keeps in touch with past customers sells more than the one that only waits for new ones.",
-          "One thing matters on both platforms, and it is easy to miss: many Pakistani customers do not complete a checkout at all. They tap a WhatsApp button, ask about the product in Roman Urdu, negotiate delivery, and place the order in the chat. If your store has no clear WhatsApp option, you lose those customers before the checkout loads. Both platforms can add a WhatsApp button and track the click as a conversion — and if you run ads as well, our comparison of [Meta Ads vs Google Ads](/blog/google-ads-vs-meta-ads) explains which channel brings those chats in the first place. The same idea applies to carts left behind: Shopify vs WordPress for abandoned cart recovery comes down to the reminder — Shopify sends it from the dashboard, WooCommerce needs a plugin for it, and either way a short reminder with a way to finish the order recovers sales a silent store loses. And that chat-first habit is social selling in practice: Shopify vs WordPress for social selling matters less than the button itself — both platforms can link Instagram, Facebook and WhatsApp to the store, and the sales come from answering fast, not from the platform.",
+          "One thing matters on both platforms, and it is easy to miss: many Pakistani customers do not complete a checkout at all. They tap a WhatsApp button, ask about the product in Roman Urdu, negotiate delivery, and place the order in the chat. If your store has no clear WhatsApp option, you lose those customers before the checkout loads. Both platforms can add a WhatsApp button and track the click as a conversion — and if you run ads as well, my comparison of [Meta Ads vs Google Ads](/blog/google-ads-vs-meta-ads) explains which channel brings those chats in the first place. The same idea applies to carts left behind: Shopify vs WordPress for abandoned cart recovery comes down to the reminder — Shopify sends it from the dashboard, WooCommerce needs a plugin for it, and either way a short reminder with a way to finish the order recovers sales a silent store loses. And that chat-first habit is social selling in practice: Shopify vs WordPress for social selling matters less than the button itself — both platforms can link Instagram, Facebook and WhatsApp to the store, and the sales come from answering fast, not from the platform.",
           "Sales spikes need planning on both platforms. Ramadan and Eid bring the biggest online shopping weeks in Pakistan, and a store that is slow or broken during those weeks loses the year's best sales. Test the store before the season, not during it: place orders, check the courier flow, and make sure the checkout holds up under real traffic. That is doubly true for food: Shopify vs WordPress for food businesses comes down to the ordering flow — takeaway and delivery orders, repeat customers and local courier timing matter more than the platform badge.",
         ],
       },
@@ -110,7 +112,7 @@ export const blogPosts: BlogPost[] = [
           "By now you have the full picture, so here is the answer to which is better Shopify or WordPress for your store, in plain terms.",
           "Pick Shopify if you want to launch fast — the answer for most new stores — you do not want to manage hosting or updates, your product range is focused, and you are comfortable paying a monthly fee for support and convenience. It is the better choice for a first store, for a side business, and for a small business: anyone who wants to spend their time selling rather than maintaining a website. That includes a handmade seller starting with ten products: Shopify vs WordPress for handmade products is usually decided by how fast you want to be selling, not by features — Shopify gets you selling this week, WordPress gives you the shop to grow into.",
           "Pick WordPress with WooCommerce if you want the lowest long-term running cost, you need custom features or local payment gateways, you have someone to maintain the store, or you plan to build serious content and SEO around it — and if content is the plan, the answer is WordPress: it started as a blogging platform, and it still does content better. It is the better choice for a store you intend to run for years, and for a business where the website itself is a core asset. Wholesale is one of those custom-feature cases: Shopify vs WordPress for wholesale stores usually favours WordPress, because tiered pricing, bulk orders and trade accounts need the kind of custom setup WordPress allows, while Shopify handles it through paid apps. Memberships point the same way: Shopify vs WordPress for membership sites usually ends at WordPress, because members-only content, recurring access and member pricing are plugin work WordPress does well, while Shopify needs an app for each piece of it. If neither platform fits what the store needs to do — and a question for a service business is often answered this way, since services sell bookings, not products — the answer is [custom software](/services/custom-software) built for that store, rather than a platform bent to fit it.",
-          "Before you decide, answer four questions honestly. How many products will you sell — ten or a thousand? Who will maintain the store when something breaks? How will most of your customers pay — COD, wallet, or card? And where do you want the business to be in two years — a small shop, or a brand with content, rankings, and repeat customers? The answers point to the platform more reliably than any feature list. One question matters more if you sell beyond Pakistan: where are your customers? If most of them are abroad, card checkout, multi-currency prices, and international shipping matter more than COD. That is the Shopify vs WordPress for international selling question in one line: Shopify leans on apps for multi-currency prices and shipping labels, WooCommerce does it with plugins and full control, and either way the checkout and shipping have to be set up for the customers you actually have. If most of them are local, COD and local couriers matter most. A store built for one audience can serve the other, but the checkout and shipping have to be set up for the customers you actually have — not the ones you hope to get. That is true for a dropshipping store too: the supplier ships, the courier delivers, and the platform just has to stay out of the way. And if you are still unsure, the cheapest test is a conversation: [book a free consultation](/contact) and we will look at your products, your customers, and your budget together, then tell you which one fits — even if the answer is neither.",
+          "Before you decide, answer four questions honestly. How many products will you sell — ten or a thousand? Who will maintain the store when something breaks? How will most of your customers pay — COD, wallet, or card? And where do you want the business to be in two years — a small shop, or a brand with content, rankings, and repeat customers? The answers point to the platform more reliably than any feature list. One question matters more if you sell beyond Pakistan: where are your customers? If most of them are abroad, card checkout, multi-currency prices, and international shipping matter more than COD. That is the Shopify vs WordPress for international selling question in one line: Shopify leans on apps for multi-currency prices and shipping labels, WooCommerce does it with plugins and full control, and either way the checkout and shipping have to be set up for the customers you actually have. If most of them are local, COD and local couriers matter most. A store built for one audience can serve the other, but the checkout and shipping have to be set up for the customers you actually have — not the ones you hope to get. That is true for a dropshipping store too: the supplier ships, the courier delivers, and the platform just has to stay out of the way. And if you are still unsure, the cheapest test is a conversation: [book a free consultation](/contact) and I will look at your products, your customers, and your budget together, then tell you which one fits — even if the answer is neither.",
         ],
       },
       {
@@ -118,7 +120,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "I am Abdul Rehman, a freelance SEO consultant in Lahore, Pakistan, and I build online stores alongside the SEO, Google and Meta Ads work I do for clients. When a store needs building, I follow my five-step [process](/process) — Discover, Strategy, Build, Launch, Optimize — and I check the result in Google Search Console, GA4, and Screaming Frog, so decisions come from the store's own data. You can read more about how I work on my [about page](/about).",
           "Most of the stores I build are on Shopify or WordPress, because those are the platforms most Pakistani businesses need. That includes a clothing brand store, where photos, COD and courier flow matter more than any feature list. Beauty brands ask the same question: Shopify vs WordPress for beauty brands is usually decided by photos, bundles and repeat orders, and both platforms handle those — the difference is whether you want Shopify’s ready-made themes or WordPress’s full control over the look. Shopify development and WordPress development are both services I offer — [Shopify development services in Pakistan](/services/shopify) and [WordPress development services in Pakistan](/services/wordpress) — and the choice between them is made the way this article describes it: from the client's products, customers, and budget, not from a preference for one platform. Some stores outgrow both, and then a custom build is the answer: a fast, purpose-built site, usually in Next.js, made for that business alone. That is a job for [web development services in Pakistan](/services/web-development). If the store also needs to live on customers' phones as an app, that is [app development](/services/app-development) work, on top of the store itself.",
-          "One thing I tell every store owner before we start: \"I won't promise page-one rankings — anyone who guarantees that is selling something.\" The same honesty applies to a store build. I will not promise a fixed number of sales, because no honest developer can. What I will do is build a store that is fast, that takes payments the way your customers pay, that ranks for the searches that matter — the starting point is our [e-commerce SEO work in Pakistan](/industries/ecommerce) — and that you can run without calling me every week.",
+          "One thing I tell every store owner before I start: \"I won't promise page-one rankings — anyone who guarantees that is selling something.\" The same honesty applies to a store build. I will not promise a fixed number of sales, because no honest developer can. What I will do is build a store that is fast, that takes payments the way your customers pay, that ranks for the searches that matter — the starting point is my [e-commerce SEO work in Pakistan](/industries/ecommerce) — and that you can run without calling me every week.",
         ],
       },
       {
@@ -156,11 +158,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "This is the question I hear most from business owners who are ready to spend on search and want to spend it right.",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 8,
     tags: ["SEO", "Google Ads", "Strategy"],
     category: "SEO",
     sample: false,
-    metaTitle: "SEO vs Google Ads: Which One Should Your Business Invest In First?",
+    metaTitle: "SEO vs Google Ads: Which One Should Your Business Invest In?",
     metaDescription:
       "SEO vs Google Ads — which should your business invest in first? I compare speed, staying power and risk, and show how to decide with your own numbers.",
     sections: [
@@ -170,7 +173,7 @@ export const blogPosts: BlogPost[] = [
           "This is the question I hear most from business owners who are ready to spend on search and want to spend it right. They have one budget, two options — SEO vs Google Ads — and no patience for a wrong answer. So here is the plain version: if you need enquiries this month, start with Google Ads. If you can wait a few months and want enquiries that keep coming after you stop paying, start with SEO. Most businesses end up running both. Very few should start with both on day one.",
           "The two channels put you in front of the same people — [people typing what they need into Google](/blog/keyword-research-that-brings-customers) — and they do it in opposite ways. Google Ads buys a place at the top of the results. You pay for every click, and the traffic stops the day you stop paying. SEO earns a place in the organic results below the ads. You pay for the work, and the clicks themselves cost nothing. Once a page ranks, it can keep bringing visitors for months with no further spend on that page.",
           "Speed decides most of the SEO vs Google Ads choice, so start there. Google Ads can bring visitors within days of launch. You write the ad, pick the searches, set it live, and people start clicking. That is why it is the right first move for a new business, a new service, or a slow period where the phone has to ring now.",
-          "SEO moves on a different clock. A commonly cited range is three to six months before you see movement worth noticing, and six to twelve months before a campaign shows what it is really worth. I tell clients three to six months before they see movement worth noticing — that's the range I keep seeing on real sites, and Google's Maile Ohye said much the same in a 2017 video. A new website has almost no chance of ranking for competitive searches in its first months, however good the pages are. Google needs time to find the site, [test it against the pages already ranking](/blog/why-website-not-ranking), and decide it deserves a place.",
+          "SEO moves on a different clock. A commonly cited range is three to six months before you see movement worth noticing, and six to twelve months before a campaign shows what it is really worth. I tell clients the same range — it is the one I keep seeing on real sites, and Google's Maile Ohye said much the same in a 2017 video. A new website has almost no chance of ranking for competitive searches in its first months, however good the pages are. Google needs time to find the site, [test it against the pages already ranking](/blog/why-website-not-ranking), and decide it deserves a place.",
           "That gap in timing is not a flaw in either channel. It is the trade. Ads sell you speed. SEO sells you staying power.",
         ],
       },
@@ -427,11 +430,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "[SEO](/services/seo) for small businesses is simple: Google has to find your pages, understand what each one is about, and have a reason to show yours instead of the next result.",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 8,
     tags: ["SEO", "Small Business", "Local SEO"],
     category: "SEO",
     sample: false,
-    metaTitle: "SEO for Small Businesses: A Practical Guide to Getting Found on Google",
+    metaTitle: "SEO for Small Businesses: A Practical Guide to Getting Found",
     metaDescription:
       "SEO for small businesses: a practical guide to getting found on Google — one page per service, the basics done right, and a routine you can keep up.",
     sections: [
@@ -522,11 +526,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Most keyword lists I see start in the wrong place. Someone opens a tool, types in their trade, and gets hundreds of suggestions, each with a tidy number beside it and no clue which…",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 8,
     tags: ["SEO", "Keyword Research", "Small Business"],
     category: "SEO",
     sample: false,
-    metaTitle: "Keyword Research for Small Business: How to Do It So It Actually Brings Customers",
+    metaTitle: "Keyword Research for Small Business: How to Bring Customers",
     metaDescription:
       "Keyword research for small business: how to find the searches real buyers type, cut the ones that never bring a customer, and give each one a page.",
     sections: [
@@ -1162,11 +1167,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "I've seen a shop that serves one neighbourhood pay for a national campaign and wonder why the phone stayed quiet — the work was done properly, for the wrong audience.",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["Local SEO", "SEO", "Strategy"],
     category: "SEO",
     sample: false,
-    metaTitle: "Local SEO vs National SEO vs International SEO: What Does Your Business Need?",
+    metaTitle: "Local SEO vs National SEO vs International SEO: What You Need",
     metaDescription:
       "Local SEO vs national SEO — and international too. I explain what each one targets, what the work looks like, and how to pick the right scope.",
     sections: [
@@ -1206,13 +1212,22 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "The comparison, side by side",
         paragraphs: [
-          "**Who it is for:** Local SEO — Businesses serving one area; National SEO — Businesses selling across one country; International SEO — Businesses selling in several countries or languages. Clients often ask me about local SEO vs Google Ads at this point, and my honest answer is that ads stop the day you stop paying, while local rankings keep bringing calls. If you want to know how to improve local search visibility, start with the local row: map results come from the profile, the pages, and the reviews.",
-          "**Where you show up:** Local SEO — Map results and local searches; National SEO — Regular search results across the country; International SEO — Search results in each target country and language.",
-          "**Main work:** Local SEO — Business profile, service pages, reviews, listings; National SEO — Content depth, authority, links; International SEO — Country and language versions, hreflang, localisation. For the map part I work through a simple Google Maps ranking checklist: complete profile, right categories, real photos, and reviews that keep coming. The local work is also how I answer owners who ask how to get more local customers from Google: profile, pages, reviews.",
-          "**What a lead looks like:** Local SEO — Call, booking, direction request; National SEO — Purchase, quote request, signup; International SEO — Purchase, demo request, distributor enquiry. That call is what owners mean when they ask how to rank on Google Maps for a service business: the map listing is what brings the call.",
-          "**Biggest risk:** Local SEO — Thin location pages, wrong business details; National SEO — Competing with big national brands; International SEO — Wrong version showing up, poor translation.",
-          "**Timeline:** Local SEO — Usually the quickest to show movement; National SEO — Months, and slower than local; International SEO — Slowest, and only after the operations are ready. That speed is why I keep a plain local SEO checklist for 2026 on hand for new clients: profile, pages, reviews, and listings, in that order.",
+          "Clients often ask me about local SEO vs Google Ads at this point, and my honest answer is that ads stop the day you stop paying, while local rankings keep bringing calls. If you want to know how to improve local search visibility, start with the local row: map results come from the profile, the pages, and the reviews.",
+          "For the map part I work through a simple Google Maps ranking checklist: complete profile, right categories, real photos, and reviews that keep coming. The local work is also how I answer owners who ask how to get more local customers from Google: profile, pages, reviews.",
+          "That call is what owners mean when they ask how to rank on Google Maps for a service business: the map listing is what brings the call.",
+          "That speed is why I keep a plain local SEO checklist for 2026 on hand for new clients: profile, pages, reviews, and listings, in that order.",
         ],
+        table: {
+          headers: ["", "Local SEO", "National SEO", "International SEO"],
+          rows: [
+            ["Who it is for", "Businesses serving one area", "Businesses selling across one country", "Businesses selling in several countries or languages"],
+            ["Where you show up", "Map results and local searches", "Regular search results across the country", "Search results in each target country and language"],
+            ["Main work", "Business profile, service pages, reviews, listings", "Content depth, authority, links", "Country and language versions, hreflang, localisation"],
+            ["What a lead looks like", "Call, booking, direction request", "Purchase, quote request, signup", "Purchase, demo request, distributor enquiry"],
+            ["Biggest risk", "Thin location pages, wrong business details", "Competing with big national brands", "Wrong version showing up, poor translation"],
+            ["Timeline", "Usually the quickest to show movement", "Months, and slower than local", "Slowest, and only after the operations are ready"],
+          ],
+        },
       },
       {
         heading: "How to pick the right scope",
@@ -1352,11 +1367,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Shopify makes it easy to open a store. It does not make it easy to get found. I've looked at Shopify stores that look finished — good theme, good photos, products loaded — and brin…",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["Shopify", "SEO", "Ecommerce"],
     category: "SEO",
     sample: false,
-    metaTitle: "Shopify SEO: How to Get More Organic Traffic Without Paying for Every Click",
+    metaTitle: "Shopify SEO: More Organic Traffic Without Paying for Clicks",
     metaDescription:
       "Shopify SEO: a plain guide to ranking your store without paying for every click — collections, product pages, speed, and content that brings buyers.",
     sections: [
@@ -1439,11 +1455,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "WordPress SEO gives you more control over your rankings than almost any other platform. That is its strength and its trap.",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 8,
     tags: ["WordPress", "SEO", "Website"],
     category: "SEO",
     sample: false,
-    metaTitle: "WordPress SEO: The Complete Optimization Checklist for Business Websites",
+    metaTitle: "WordPress SEO: The Complete Optimization Checklist",
     metaDescription:
       "WordPress SEO: the full checklist for a business website — settings, plugins, speed, on-page work, and the habits that keep rankings from slipping.",
     sections: [
@@ -1538,11 +1555,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "There is no single winner in Google Ads vs Meta Ads. Anyone who tells you one platform is always better is selling you their service, not an answer.",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["Google Ads", "Meta Ads", "Advertising"],
     category: "SEO",
     sample: false,
-    metaTitle: "Google Ads vs Meta Ads: Which Platform Is Better for Your Business?",
+    metaTitle: "Google Ads vs Meta Ads: Which Platform Is Better?",
     metaDescription:
       "Google Ads vs Meta Ads: which platform fits your business? I compare intent, targeting, formats, and cost drivers so you can pick the right one first.",
     sections: [
@@ -1619,7 +1637,7 @@ export const blogPosts: BlogPost[] = [
           "Q: Is Google Ads or Meta Ads cheaper?",
           "A: Meta clicks are often cheaper, but Google clicks usually come from people with stronger intent. The comparison that matters is the cost per lead or per sale, not the cost per click. A platform is cheaper only if it brings you customers for less — and that depends on your industry, your offer, and your landing page, so test it rather than trusting a general answer. If you want a rule for how to split budget between Meta and Google Ads, start with the platform that already works, give it most of the budget, and give the other one a small test share until it proves it can bring customers for less.",
           "Q: Can I run Google Ads and Meta Ads at the same time?",
-          "A: Yes, and most businesses that can fund both do — the usual pattern is the one I described above. Start the second platform only once the first one works on its own. If you are wondering when to run Meta Ads and Google Ads together, the answer is once the first platform brings enquiries at a cost you can live with: Google catches the people who are ready to buy, and Meta builds awareness and brings back the people who visited but did not act.",
+          "A: Yes, and most businesses that can fund both do — the usual pattern is the one I described above. Only add the second platform after the first one is working on its own. If you are wondering when to run Meta Ads and Google Ads together, the answer is once the first platform brings enquiries at a cost you can live with: Google catches the people who are ready to buy, and Meta builds awareness and brings back the people who visited but did not act.",
           "Q: Which platform is better for a new business nobody has heard of?",
           "A: Meta, in most cases. Nobody searches for a brand they do not know exists, so Google has little demand to catch. Meta lets you put the product in front of people who match your buyer, with images and video that show what it is. Once people start searching for you by name, Google becomes the place to catch them. The Meta Ads vs Google Ads for new product launch question has the same answer: a launch is a new thing nobody searches for, so Meta carries it first, and Google takes over once people start searching for it by name.",
           "Q: Which platform is better for services people search for when they need them?",
@@ -1737,11 +1755,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "I run an SEO audit the same way every time. I start with the question that matters most: can search engines reach the pages, read them, and understand what each page is for? If the…",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 8,
     tags: ["SEO", "SEO Audit", "Technical SEO"],
     category: "SEO",
     sample: false,
-    metaTitle: "SEO Audit Guide: How to Find and Fix the Problems Holding Your Website Back",
+    metaTitle: "SEO Audit Guide: Find and Fix the Problems Holding Your Site Back",
     metaDescription:
       "An SEO audit finds the problems holding your website back. I walk through crawl, content, speed and links, in the order to check them first.",
     sections: [
@@ -1825,11 +1844,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "I still type a few words into Google most days — and I also ask ChatGPT questions I would once have typed into Google. That split is the shift.",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["AI SEO", "SEO", "AI"],
     category: "SEO",
     sample: false,
-    metaTitle: "AI SEO in 2027: What Is Changing and What I Tell Businesses to Do Now",
+    metaTitle: "AI SEO in 2027: What Is Changing and What to Do Now",
     metaDescription:
       "AI SEO in 2027: what AI Overviews, AI Mode and ChatGPT search change for businesses, and the practical steps to stay visible in AI answers now.",
     sections: [
@@ -1997,11 +2017,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Every small business I know has the same problem. The owner spends hours each week on work that has to be done, that nobody will pay extra for, and that pulls them away from the wo…",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["AI Automation", "Small Business", "AI"],
     category: "SEO",
     sample: false,
-    metaTitle: "AI Automation for Small Business: How It Can Save Time and Operating Costs",
+    metaTitle: "AI Automation for Small Business: Save Time and Cut Costs",
     metaDescription:
       "AI automation for small business: the repetitive work worth automating first, how to start with one task, and the mistakes that waste the most time.",
     sections: [
@@ -2078,11 +2099,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "The businesses I look at don't usually have a growth problem. They have a pieces problem — a website, some ads, a social page, a bit of SEO, and none of it connects.",
     publishedAt: "2026-11-22",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["Digital Marketing", "SEO", "Strategy"],
     category: "SEO",
     sample: false,
-    metaTitle: "The Complete Digital Growth Strategy for Small Business: SEO, Ads, Website & Automation",
+    metaTitle: "Digital Growth Strategy for Small Business: SEO, Ads & Automation",
     metaDescription:
       "A digital growth strategy for small business, in one plan: SEO, ads, a website that converts, and automation that follows up while you work.",
     sections: [
@@ -2172,13 +2194,14 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Most Google Business Profile mistakes are small and fixable — a wrong category, details that don't match, old photos, unanswered reviews. Each one costs customers. Here are the fixes.",
     publishedAt: "2026-12-05",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["Google Business Profile", "Local SEO", "Google Maps"],
     category: "Local SEO",
     sample: false,
-    metaTitle: "Google Business Profile Mistakes That Cost You Customers | Abdul Rehman",
+    metaTitle: "Google Business Profile Mistakes That Cost You Customers",
     metaDescription:
-      "The Google Business Profile mistakes I see most — wrong category, mismatched details, no photos, ignored reviews, duplicates, suspensions — and the fix for each one.",
+      "The Google Business Profile mistakes I see most — wrong category, mismatched details, no photos, ignored reviews, duplicates — and the fix for each one.",
     sections: [
       {
         heading: "The most common Google Maps listing mistakes",
@@ -2228,7 +2251,7 @@ export const blogPosts: BlogPost[] = [
           "Your hours are a promise. If your profile says you open at 9 and you actually open at 11, every customer who arrives at 9:30 leaves annoyed — and some of them leave a review about it. Keep your hours accurate, including holiday hours. Google lets you set special hours for public holidays and seasonal changes; use them. If your timings change for part of the year, say so on the profile instead of letting customers find a closed door.",
           "Fill in the services section. This is where you tell Google — and customers — what you actually do. List your real services with plain descriptions. A clinic lists its treatments; a restaurant lists its cuisines; a workshop lists its repairs. These services feed the searches your profile appears for, so missing services mean missing customers. For clinics, this matters most: patients search for the treatment, not the clinic name — the starting point for our [healthcare SEO](/industries/healthcare).",
           "Check the service area field too. Google Business Profile service area mistakes are easy to make: a business that serves one city lists a whole region, or a business that delivers across a region lists only its own street. Set the area to the places you actually serve — no wider, no narrower. If you serve customers at their location, set the service area and hide the street address; if customers come to you, the address matters more than the area.",
-          "Write a description too: not a slogan or a list of keywords, but a short, honest paragraph about what your business does and who it serves. It is the one place on the profile where you get to speak directly to a customer who is deciding whether to call you.",
+          "Write a description too: not a slogan or a list of [keywords](/blog/keyword-research-that-brings-customers), but a short, honest paragraph about what your business does and who it serves. It is the one place on the profile where you get to speak directly to a customer who is deciding whether to call you.",
         ],
       },
       {
@@ -2236,13 +2259,13 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "A profile that has not been touched in a year sends a message: this business may not be paying attention. Google Posts are the simplest fix — a short post about a new service, an offer, an event, or a seasonal greeting. One post a week is enough to show the profile is alive, and posts appear directly in your listing.",
           "Answer the questions in the Q&A section too — and ask a few yourself, with honest answers. Customers ask the same questions again and again: Do you deliver? Do you take appointments? Where do I park? Answering them on your profile means the next customer gets the answer without having to call, and Google sees a business that engages with its customers.",
-          "Check the profile weekly: new questions, reviews, and photos from customers all deserve a response. Ten minutes a week is enough to keep a profile healthy, and it is the cheapest local SEO work there is. If you want the wider picture of how the profile fits into search, my [guide to SEO for small businesses](/blog/seo-for-small-businesses) covers the website half of the same job.",
+          "Check the profile weekly: new questions, reviews, and photos from customers all deserve a response. Ten minutes a week is enough to keep a profile healthy, and it is the cheapest [local SEO](/blog/local-vs-national-vs-international-seo) work there is. If you want the wider picture of how the profile fits into search, my [guide to SEO for small businesses](/blog/seo-for-small-businesses) covers the website half of the same job.",
         ],
       },
       {
         heading: "Duplicate or unverified profiles",
         paragraphs: [
-          "Many businesses have two profiles and do not know it: one they created, and one Google created automatically from directory data, or one a previous employee created and forgot. Duplicate profiles split your reviews, confuse customers, and weaken your ranking — Google does not know which one to show. Property businesses see this often: an agency may hold one profile under the agency name and another under an agent's name. Our [real estate SEO](/industries/real-estate) guide covers how property businesses handle this.",
+          "Many businesses have two profiles and do not know it: one they created, and one Google created automatically from directory data, or one a previous employee created and forgot. Duplicate profiles split your reviews, confuse customers, and weaken your [ranking](/blog/why-website-not-ranking) — Google does not know which one to show. Property businesses see this often: an agency may hold one profile under the agency name and another under an agent's name. Our [real estate SEO](/industries/real-estate) guide covers how property businesses handle this.",
           "Wondering how to remove duplicate Google Business Profile listings? Start by searching your business name on Google and on Maps. If you find a duplicate, request a merge or removal through Google's support — do not just ignore it. For the second one, how to delete a duplicate Google Business Profile works the same way: report it as a duplicate of your main profile and let Google merge them, rather than trying to delete a profile you do not own.",
           "And make sure your main profile is verified. An unverified profile has limited features and limited visibility; verification (usually by postcard, phone, or video) proves to Google that you are the real owner. Until a profile is verified, much of the work in this article will not reach its full effect. Postcard verification can be slow, so video verification, where offered, is often faster.",
           "If you have moved premises, update the address on the profile first. A customer following Maps to your old address is a customer lost — and a review waiting to happen.",
@@ -2266,8 +2289,8 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What to fix first",
         paragraphs: [
-          "The mistakes in this article are rarely complicated — a wrong category, details that do not match, old photos, unanswered reviews, wrong hours, a duplicate nobody noticed, a pin sitting on the wrong street. Each fix is small; together, they decide whether a customer in your area finds you or the business down the road. Work through them one at a time, starting with the category and your name, address, and phone number. A complete, honest, active profile is the foundation of local search, and it supports everything else your [SEO services](/services/seo) do — including the website the profile points to, which needs to be fast and working when the customer arrives. A slow or broken website wastes the clicks the profile earns — a [web development](/services/web-development) question as much as an SEO one.",
-          "If you would like a second pair of eyes on your listing, [book a free SEO audit and consultation](/contact) — or message me on WhatsApp at +92 371 4972789 — and I will go through your profile with you, tell you what needs fixing first, and what a realistic result looks like for your area and your trade.",
+          "The mistakes in this article are rarely complicated — a wrong category, details that do not match, old photos, unanswered reviews, wrong hours, a duplicate nobody noticed, a pin sitting on the wrong street. Each fix is small; together, they decide whether a customer in your area finds you or the business down the road. Work through them one at a time, starting with the category and your name, address, and phone number. A complete, honest, active profile is the foundation of local search, and it supports everything else your [SEO services](/services/seo) do — including the website the profile points to, which needs to be [fast](/blog/fast-website-seo-nextjs) and working when the customer arrives. A slow or broken [website](/blog/seo-friendly-website) wastes the clicks the profile earns — a [web development](/services/web-development) question as much as an SEO one.",
+          "If you would like a second pair of eyes on your listing, [book a free SEO audit and consultation](/contact) — or message me on [WhatsApp +92 371 4972789](https://wa.me/923714972789) — and I will go through your profile with you, tell you what needs fixing first, and what a realistic result looks like for your area and your trade.",
         ],
       },
       {
@@ -2295,13 +2318,14 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "SEO has no single price. This guide explains what drives the cost, how the common pricing models work, and how to judge a quote fairly — without a single price figure.",
     publishedAt: "2026-12-05",
+    updatedAt: "2026-12-06",
     readingMinutes: 8,
     tags: ["SEO", "Pricing", "Small Business"],
     category: "SEO",
     sample: false,
-    metaTitle: "How Much Does SEO Cost? Pricing Models, ROI & Fair Quotes | Abdul Rehman",
+    metaTitle: "How Much Does SEO Cost? Pricing Models, ROI & Fair Quotes",
     metaDescription:
-      "What drives the cost of SEO for a small business, how retainer and one-time pricing models actually work, and how to tell a fair quote from a bad one — in plain language.",
+      "What drives the cost of SEO for a small business, how retainer and one-time pricing models work, and how to tell a fair quote from a bad one.",
     sections: [
       {
         heading: "Why there is no single price for SEO",
@@ -2354,7 +2378,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How I approach SEO",
         paragraphs: [
-          "I am Abdul Rehman, a freelance SEO specialist, and I do this work one client at a time, in the open. My services cover SEO, Google and Meta Ads, websites, and AI automation — but SEO engagements always start the same way: a proper audit in Google Search Console and GA4, with a deeper crawl where the site needs one, so the plan is built on what your site actually shows, not on a template. The work then follows [my Discover → Strategy → Build → Launch → Optimize process](/process) — find the problems first, agree the plan, then build and keep improving it. You can read [more about me and how I work](/about) before you ever get on a call. And one thing I will say plainly here, because it shapes every proposal I write: I won't promise page-one rankings — anyone who guarantees that is selling something.",
+          "I am Abdul Rehman, a freelance [SEO specialist](/blog/how-to-choose-seo-specialist), and I do this work one client at a time, in the open. My services cover SEO, Google and Meta Ads, websites, and AI automation — but SEO engagements always start the same way: a proper audit in Google Search Console and GA4, with a deeper crawl where the site needs one, so the plan is built on what your site actually shows, not on a template. The work then follows [my Discover → Strategy → Build → Launch → Optimize process](/process) — find the problems first, agree the plan, then build and keep improving it. You can read [more about me and how I work](/about) before you ever get on a call. And one thing I will say plainly here, because it shapes every proposal I write: I won't promise page-one rankings — anyone who guarantees that is selling something.",
         ],
       },
       {
@@ -2389,13 +2413,14 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Property buyers start on Google. This guide explains how neighborhood pages, your Business Profile, reviews and photos turn searches into visits and calls.",
     publishedAt: "2026-12-05",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["Real Estate", "SEO", "Local SEO"],
     category: "Local SEO",
     sample: false,
-    metaTitle: "Real Estate SEO: Get Found by Property Buyers First | Abdul Rehman",
+    metaTitle: "Real Estate SEO: Get Found by Property Buyers First",
     metaDescription:
-      "Real estate SEO puts your listings in front of buyers searching on Google. Neighborhood pages, your Business Profile, reviews and photos that turn searches into calls.",
+      "Real estate SEO puts your listings in front of buyers. Neighborhood pages, your Business Profile, reviews and photos that turn searches into calls.",
     sections: [
       {
         heading: "Property search starts on Google, not at the office",
@@ -2439,7 +2464,7 @@ export const blogPosts: BlogPost[] = [
           "Video earns its place here. Real estate SEO for property videos is simple in practice: a short walkthrough video on the listing page keeps buyers on the page longer, and a page where people stay gets treated better than a page they leave in five seconds. Film the rooms in daylight, talk while you walk, and keep it under three minutes.",
           "New developments need a page that grows. Real estate SEO for new developments means one page per project with the floor plans, the completion stage, and honest updates as construction moves — not a single paragraph that says \"coming soon\" for a year. Buyers of new homes check back. Give them a reason to.",
           "Open houses deserve their own pages too. Real estate SEO for open house pages works when the page carries the date, the time, the address, and directions — and stays live until the event is over. After the open house, update the page instead of deleting it, so the next buyer who finds it sees what happened.",
-          "Your search pages have to work for Google as well as for buyers. Real estate SEO for property search pages means the filtered pages — by area, by type, by budget — can be crawled and indexed instead of sitting behind a search box Google never sees. I keep coming back to the [ZProperty project on my work page](/work/zproperty) — a real estate platform where the search pages had to work for buyers filtering by area, type and budget, and for Google at the same time.",
+          "Your search pages have to work for Google as well as for buyers. Real estate SEO for property search pages means the filtered pages — by area, by type, by budget — can be [crawled and indexed](/blog/seo-audit-guide) instead of sitting behind a search box Google never sees. I keep coming back to the [ZProperty project on my work page](/work/zproperty) — a real estate platform where the search pages had to work for buyers filtering by area, type and budget, and for Google at the same time.",
           "Featured listings belong on your homepage, but they need their own pages too. Real estate SEO for featured listings is the same discipline as any other listing: full details, real photos, and a reason for Google to treat the page as a destination rather than a thumbnail.",
           "And when a property sells, do not just delete the page. Real estate SEO for sold properties pages means keeping a \"recently sold\" page that shows what you have closed, in which areas, and how fast. It proves you sell homes. The individual listing comes down; the proof stays up.",
           "Expired listings need the same honesty. Real estate SEO for expired listings is about what you do when a listing goes stale: refresh the photos and the description if the property is still available, or take the page down and point it at a live page for the same area. A site full of dead listings tells Google — and buyers — that nobody is looking after it.",
@@ -2449,7 +2474,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Reviews and photos: the trust layer",
         paragraphs: [
-          "Property is a high-trust business. Nobody hands over a large amount of money to an agency they do not trust, and trust is built on reputation and on proof. Reviews are that proof — and they are also a ranking factor.",
+          "Property is a high-trust business. Nobody hands over a large amount of money to an agency they do not trust, and trust is built on reputation and on proof. Reviews are that proof — and they are also a [ranking factor](/blog/why-website-not-ranking).",
           "Ask satisfied clients for a review, and make it easy: send them the direct link to your Google profile after a deal closes, while the experience is fresh. Most happy clients will leave one if you ask at the right moment. Never buy reviews, and never write your own. Fake reviews are easy to spot — same wording, same timing, no detail — and one exposure costs more trust than a dozen genuine reviews can rebuild.",
           "Photos of your work matter too. Not stock photos of houses, but real photos: your office, your team at a site visit, a handover. These prove you are a real business with real people, which is exactly what a buyer wants to see before they call. A property website that looks like it belongs to a real agency will outperform a prettier website that looks like it could belong to anyone.",
           "**An agency wondering why the phone is quiet?** Message me on [WhatsApp +92 371 4972789](https://wa.me/923714972789) — we will look at your area pages, your Business Profile and your listings together, and I will tell you honestly what is missing before you spend anything on ads."
@@ -2458,7 +2483,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Speed, mobile and the phone call",
         paragraphs: [
-          "Property buyers search on their phones, usually while they are out — standing in a street they like, or sitting in a car outside a house they have just seen. Your website has to load fast on a mobile connection and make calling you the easiest thing on the page.",
+          "Property buyers search on their phones, usually while they are out — standing in a street they like, or sitting in a car outside a house they have just seen. Your website has to [load fast](/blog/fast-website-seo-nextjs) on a mobile connection and make calling you the easiest thing on the page.",
           "A listing page full of uncompressed photos will load slowly, and a slow page loses the buyer to the next listing. Compress images and keep the page light — my [technical SEO checklist](/blog/technical-seo-checklist-for-websites) walks through the basics.",
           "Your phone number should be visible and tappable on every page, on every screen size, without scrolling. And WhatsApp: many buyers prefer to message first. A WhatsApp button on listing pages is not a nice extra — for many buyers, it is the way they contact you. If those two contact paths work, you are already ahead of most property websites."
         ],
@@ -2468,7 +2493,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Property SEO is easy to measure badly. Ranking first for \"real estate\" means little if the phone does not ring. Measure the things that end in a conversation: calls from your Business Profile, WhatsApp messages from listing pages, contact form submissions, and enquiries that mention a specific area page. Those numbers tell you which areas and which pages are doing the work.",
           "Watch your profile insights monthly: how many people found you through Maps, how many called, how many asked for directions. Watch which area pages get traffic and which get enquiries. An area page with traffic and no calls needs better listings or a clearer call to action — not more traffic. And remember that property demand moves with the seasons and with the market; judge trends over months, not days. If you want to know [how long SEO takes](/blog/how-long-does-seo-take) before you judge it, I wrote about the timeline honestly.",
-          "If you want enquiries while the organic work builds, Google Ads and Meta Ads can put your listings in front of buyers immediately. My [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) comparison lays out which one fits your budget and your timeline.",
+          "If you want enquiries while the organic work builds, [Google Ads](/services/google-ads) and Meta Ads can put your listings in front of buyers immediately. My [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) comparison lays out which one fits your budget and your timeline.",
           "I work the same way with property businesses. I am Abdul Rehman, a freelance SEO specialist, and I follow my five-step process — Discover, Strategy, Build, Launch, Optimize — starting with what Google Search Console and GA4 say about your area pages, and using Screaming Frog where the site needs a deeper look. You can read about [how I work](/process) and [about me](/about). I won't promise page-one rankings — anyone who guarantees that is selling something. What I will do is show you which area pages bring calls and which ones need better listings.",
           "If you want that second pair of eyes on real estate SEO for your listings, [book a free consultation](/contact) for a free SEO audit — or message me on [WhatsApp +92 371 4972789](https://wa.me/923714972789). We will look at your five strongest areas first, and agree on what to fix before anything else."
         ],
@@ -2504,6 +2529,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Fast website SEO with Next.js: why speed ranks, what Next.js does for Core Web Vitals and server rendering, and the fixes that still fall to you and your developer.",
     publishedAt: "2026-12-05",
+    updatedAt: "2026-12-06",
     readingMinutes: 9,
     tags: ["Next.js", "Website Speed", "SEO", "Web Development"],
     category: "SEO",
@@ -2515,7 +2541,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Fast website SEO Next.js: why speed is an SEO factor",
         paragraphs: [
-          "Fast website SEO Next.js starts with a simple fact: Google has been clear for years that a fast website ranks better than a slow one, all else being equal. Speed is a confirmed ranking factor, and it is one of the few that is entirely in your control. But the real reason speed matters is not Google — it is your visitors. A page that takes five seconds to load loses people before they read a word, and no amount of good content can fix a page nobody waits for.",
+          "Fast website SEO Next.js starts with a simple fact: Google has been clear for years that a fast website ranks better than a slow one, all else being equal. Speed is a confirmed [ranking factor](/blog/why-website-not-ranking), and it is one of the few that is entirely in your control. But the real reason speed matters is not Google — it is your visitors. A page that takes five seconds to load loses people before they read a word, and no amount of good content can fix a page nobody waits for.",
           "Google measures speed through Core Web Vitals, and it publishes the thresholds: Largest Contentful Paint (LCP) under 2.5 seconds, Interaction to Next Paint (INP) under 200 milliseconds, and Cumulative Layout Shift (CLS) under 0.1. These are Google's published thresholds, not secret targets — they are the standard your website is judged against. You can check your own site against them for free with PageSpeed Insights.",
           "Speed matters more than most business owners think, because most visitors arrive on a phone, on a mobile connection, on a device that is two or three years old. A website that feels fast on a developer's laptop on office wifi can feel painfully slow on a real customer's phone, where signal strength varies street by street. If your site is slow for them, it is slow — the test that counts is the customer's phone, not your laptop.",
         ],
@@ -2524,7 +2550,7 @@ export const blogPosts: BlogPost[] = [
         heading: "What Next.js does for speed",
         paragraphs: [
           "Next.js is a framework for building websites with React, and it is built around speed. The reason so many modern business websites use it is that it removes entire categories of slowness by default, instead of leaving them for the developer to fix later.",
-          "The first thing it does is code splitting. A traditional website sends the visitor all of its JavaScript at once, even the parts for pages they will never visit. Next.js sends only the code each page needs, when it needs it. The first page loads faster because it carries less weight. This is why Next.js SEO for JavaScript heavy sites starts with sending less JavaScript, not with adding more optimisation on top. And if you want to know how to reduce JavaScript in Next.js for SEO, code splitting is the first lever to pull — audit what actually ships to the browser, then cut what the page does not use.",
+          "The first thing it does is code splitting. A traditional website sends the visitor all of its JavaScript at once, even the parts for pages they will never visit. Next.js sends only the code each page needs, when it needs it. The first page loads faster because it carries less weight. This is why Next.js SEO for JavaScript heavy sites starts with sending less JavaScript, not with adding more optimisation on top. And if you want to know how to reduce JavaScript in Next.js for SEO, code splitting is the first lever to pull — [audit what actually ships to the browser](/blog/seo-audit-guide), then cut what the page does not use.",
           "The second is automatic image optimisation. Images are usually the heaviest thing on a page, and Next.js resizes and compresses them automatically, serving modern formats and the right size for each visitor's screen. A photo that would have been uploaded at full camera resolution gets served at the size it is actually displayed — often a tenth of the weight.",
           "The third is static generation and caching. Pages that do not change on every visit can be built once and served instantly from a content delivery network, instead of being generated fresh for every visitor. Next.js caching for faster pages works the same way: build once, serve many times, from a server close to the visitor. The result is a page that appears almost immediately, anywhere in the world.",
           "There is a fourth trick worth knowing: prefetching. When a link is visible on the page, Next.js can fetch the next page in the background, so the click feels instant. Next.js prefetching and page speed are linked in a simple way — the work happens before the visitor asks for it, not after. Prefetch too much and you waste bandwidth; prefetch the links people actually click and the site feels twice as fast.",
@@ -2545,7 +2571,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Images, fonts and third-party scripts",
         paragraphs: [
           "Next.js handles a lot of speed automatically, but it cannot fix everything — and the things it cannot fix are the ones that slow down most business websites.",
-          "Images are first. Automatic optimisation helps, but only if the images you upload are reasonable to begin with. Uploading a 5MB photo and relying on the framework to shrink it is wasteful; compressing it first, and cropping it to the size it will be shown, is better. Lazy-loading — loading images only when the visitor scrolls to them — keeps the first view fast. Next.js lazy loading best practices for SEO are simple: lazy-load everything below the fold, never lazy-load the hero image, and always set width and height so the page does not jump when the image arrives. This is where online stores suffer most: a product page with a dozen full-size photos will feel heavy on a budget phone, and a shopper will simply leave before the checkout loads. Our [ecommerce SEO](/industries/ecommerce) work treats image weight as a sales problem, not just a technical one — and Next.js SEO for ecommerce sites lives or dies on this, because a store's pages are mostly images.",
+          "Images are first. Automatic optimisation helps, but only if the images you upload are reasonable to begin with. Uploading a 5MB photo and relying on the framework to shrink it is wasteful; compressing it first, and cropping it to the size it will be shown, is better. Lazy-loading — loading images only when the visitor scrolls to them — keeps the first view fast. Next.js lazy loading best practices for SEO are simple: lazy-load everything below the fold, never lazy-load the hero image, and always set width and height so the page does not jump when the image arrives. This is where online stores suffer most: a product page with a dozen full-size photos will feel heavy on a budget phone, and a shopper will simply leave before the checkout loads. Our [ecommerce SEO](/industries/ecommerce) work treats image weight as a sales problem, not just a technical one — and Next.js SEO for [ecommerce sites](/blog/seo-for-ecommerce-websites) lives or dies on this, because a store's pages are mostly images.",
           "Fonts are second. A website that loads four font families, each in three weights, is loading twelve font files before it shows a single word. Use one or two families, load only the weights you use, and let the text appear in a system font while the custom font loads — instead of hiding the text until the font arrives. That is Next.js font optimization for SEO in practice: fewer files, only the weights you use, and text that shows up immediately.",
           "Third-party scripts are third, and they are usually the worst offender. Chat widgets, analytics, ad trackers, social media embeds, pop-up tools — each one adds weight and delay, and many of them block the page from rendering until they load. Video is the same story: an embedded player can cost more than everything else on the page combined. Next.js SEO for video content is mostly about not letting the video block the page — load a thumbnail first, and fetch the player only when the visitor presses play. Audit what your site actually loads. Keep what earns its place. Remove the rest, or load it after the page has rendered. A chat widget that appears five seconds late is better than a chat widget that makes the whole page five seconds late.",
         ],
@@ -2554,7 +2580,7 @@ export const blogPosts: BlogPost[] = [
         heading: "What fast website SEO Next.js cannot fix on its own",
         paragraphs: [
           "A fast framework does not guarantee a fast website. These are the problems Next.js cannot solve for you.",
-          "**Bad hosting.** A website on a slow, overloaded shared server will be slow no matter what framework it uses. Hosting is the foundation — and it is worth paying for a host that serves your pages quickly where your visitors are, not just where the server happens to sit. A server close to your visitors will usually serve them faster than one on the other side of the world, and that difference shows up in every page load. Next.js SEO for international websites starts with this same question: where is your server, and where are your visitors? A content delivery network helps, but it cannot fully cover for a slow origin server.",
+          "**Bad hosting.** A website on a slow, overloaded shared server will be slow no matter what framework it uses. Hosting is the foundation — and it is worth paying for a host that serves your pages quickly where your visitors are, not just where the server happens to sit. A server close to your visitors will usually serve them faster than one on the other side of the world, and that difference shows up in every page load. Next.js SEO for [international websites](/blog/local-vs-national-vs-international-seo) starts with this same question: where is your server, and where are your visitors? A content delivery network helps, but it cannot fully cover for a slow origin server.",
           "**Too much on the page.** A page with a video background, a slider, three pop-ups, and a chat widget is slow because it is heavy, not because the framework is slow. Every element on a page has a cost. The fastest pages are the ones that carry only what the visitor needs.",
           "**Unoptimised content.** Huge images, uncompressed video, and pages with thousands of words of hidden text all slow a site down. The framework can help, but it cannot fix content that was never prepared properly. Next.js SEO for blog pages is the same story: a blog post is a static page that should load instantly, and when it does not, the cause is almost always the content on it — oversized images, embedded videos, or a dozen plugins — not the framework.",
           "**No measurement.** Speed that is never measured is speed that slowly gets worse. Every new feature, every new script, every new image adds weight — and without regular checks, a fast site quietly becomes a slow one. Measure monthly, and treat a slowdown the way you would treat any other bug. Next.js SEO for large websites has one extra trap here: thousands of pages means thousands of chances for a slow template or a heavy image to slip through, so the checks need to cover templates, not just the homepage.",
@@ -2573,14 +2599,14 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How I check a site's speed",
         paragraphs: [
-          "I am Abdul Rehman, a freelance SEO specialist. I work with clients worldwide, and when I check a site's speed, I follow my five-step [process](/process) — Discover, Strategy, Build, Launch, Optimize — and I measure with Google Search Console, GA4, and Screaming Frog, so the diagnosis comes from the site's own data rather than from a guess. You can read more about how I work on my [about page](/about). I will also say this plainly, because speed work attracts big promises: \"I won't promise page-one rankings — anyone who guarantees that is selling something.\" A faster site helps rankings, but rankings also need content, structure, and time — speed fixes the foundation, not the whole house.",
+          "I am Abdul Rehman, a freelance [SEO specialist](/blog/how-to-choose-seo-specialist). I work with clients worldwide, and when I check a site's speed, I follow my five-step [process](/process) — Discover, Strategy, Build, Launch, Optimize — and I measure with Google Search Console, GA4, and Screaming Frog, so the diagnosis comes from the site's own data rather than from a guess. You can read more about how I work on my [about page](/about). I will also say this plainly, because speed work attracts big promises: \"I won't promise page-one rankings — anyone who guarantees that is selling something.\" A faster site helps rankings, but rankings also need [content](/blog/on-page-seo-guide), structure, and time — speed fixes the foundation, not the whole house.",
         ],
       },
       {
         heading: "The short version",
         paragraphs: [
           "Fast website SEO with Next.js comes down to this: the framework gives you server rendering, code splitting, image optimisation, and static generation by default — and Google's published Core Web Vitals thresholds (LCP under 2.5 seconds, INP under 200 milliseconds, CLS under 0.1) tell you whether it is working. What it cannot do is fix bad hosting, overloaded pages, unprepared content, or a site nobody measures. Keep the pages light, measure monthly on a real phone, and fix the biggest problem first.",
-          "If you want to know where your site stands, [book a free SEO audit and consultation](/contact) — or message me on WhatsApp at +92 371 4972789 — and I will check your speed, explain what is slowing it down in plain language, and tell you whether the fix is small or needs a rebuild.",
+          "If you want to know where your site stands, [book a free SEO audit and consultation](/contact) — or message me on [WhatsApp +92 371 4972789](https://wa.me/923714972789) — and I will check your speed, explain what is slowing it down in plain language, and tell you whether the fix is small or needs a rebuild.",
         ],
       },
       {
@@ -2608,6 +2634,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Performance marketing only works when results are tracked. The channels, tracking, landing pages and testing behind campaigns that grow and pay back.",
     publishedAt: "2026-12-05",
+    updatedAt: "2026-12-06",
     readingMinutes: 12,
     tags: ["Performance Marketing", "Google Ads", "Meta Ads"],
     category: "Paid Ads",
@@ -2631,7 +2658,7 @@ export const blogPosts: BlogPost[] = [
           "Google Ads catches people who are already looking. Someone searches for a service, sees your ad, and clicks because they need it now. That intent is why search ads convert well: the person has already decided they want something, and your job is to be the option they choose. [Google Ads management](/services/google-ads) is the strongest channel for services, local businesses, and anything people search for when they need it urgently — a plumber, a dental clinic, an emergency repair service.",
           "Meta Ads — Facebook and Instagram — work the other way around. People are not searching; they are scrolling. Your ad interrupts them, and it has to earn the stop. That makes Meta stronger for products people discover visually — fashion, food, home goods, courses — and for reaching people who do not yet know they want what you sell. [Meta Ads services](/services/meta-ads) reward good creative more than any other channel: the image or video is the ad. If you are weighing the two channels against each other, my comparison of [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) walks through which one to start with and why.",
           "Beyond the two big channels, the right channel depends on what you sell. Performance marketing for app installs usually runs on Google App campaigns and Meta, where the install itself is the conversion you track — not the click, not the view, the install. Performance marketing for video ads lives on YouTube and short-form video, where the first three seconds decide everything and the rest of the ad has to earn the watch. The channel is never the strategy. The strategy is knowing what action you are buying, and picking the channel where that action happens most cheaply.",
-          "Other channels have their place — YouTube for video, TikTok for younger audiences, LinkedIn for business-to-business — but most small businesses should master the first two before spreading further. Two channels done well beat five channels done badly, and the lessons from one channel usually transfer to the next.",
+          "Other channels have their place — YouTube for video, TikTok for younger audiences, LinkedIn for business-to-business — but most [small businesses](/blog/seo-for-small-businesses) should master the first two before spreading further. Two channels done well beat five channels done badly, and the lessons from one channel usually transfer to the next.",
         ],
       },
       {
@@ -2651,7 +2678,7 @@ export const blogPosts: BlogPost[] = [
           "Most ad budgets are wasted on the landing page, not the ad. A business pays for a click, sends the visitor to its homepage, and wonders why nobody enquires. The homepage is not a landing page. It is a front door — and a visitor who clicked an ad about one specific service does not want the front door. They want the room.",
           "A good landing page matches the ad. Same service, same promise, same language. It answers the visitor's questions in order: what is this, is it for me, how do I start, and what happens next? Then it makes starting easy: a form with as few fields as possible, a chat button, a phone number that is visible and tappable. For online stores, the same applies to the product page — clear photos, delivery and returns terms stated plainly — the starting point for our [e-commerce SEO](/industries/ecommerce) work.",
           "A landing page is one step in a funnel, and the shape of the funnel changes with the goal. Performance marketing for free trial signups needs a page that answers one question — what happens after I sign up — and then gets out of the way. Performance marketing for email list growth is the same idea with a smaller ask: one field, one clear reason to join, and nothing else competing for attention. Performance marketing for webinar funnels and performance marketing for event registrations raise the stakes a little, because the visitor is giving you their time, not just an email address — the page has to sell the session, the speaker, or the event itself, and say plainly when it happens and what they will walk away with.",
-          "Speed matters here more than anywhere. An ad click is expensive, and a landing page that takes five seconds to load throws that money away before the visitor sees anything. Keep the page light, test it on a real phone, and remove anything that does not help the visitor decide. If the page needs rebuilding to do this properly, that is a [web development services](/services/web-development) job — and it is worth doing before spending more on ads.",
+          "Speed matters here more than anywhere. An ad click is expensive, and a landing page that [takes five seconds to load](/blog/fast-website-seo-nextjs) throws that money away before the visitor sees anything. Keep the page light, test it on a real phone, and remove anything that does not help the visitor decide. If the page needs rebuilding to do this properly, that is a [web development services](/services/web-development) job — and it is worth doing before spending more on ads.",
           "**Spending on ads but not sure what they are returning?** [Book a free consultation](/contact) and we will look at your tracking and landing pages together — what is measured, what is missing, and where the budget is actually going.",
         ],
       },
@@ -2679,7 +2706,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Ads and SEO are often presented as a choice. They are not. They are two halves of the same job, and the businesses that do best use both.",
           "Ads bring visitors immediately — the day the campaign starts. SEO builds a flow that compounds over time and keeps coming after the ad budget stops. Ads tell you quickly which keywords and messages work; SEO lets you build lasting pages around the ones that do. SEO brings down your cost per enquiry over time; ads fill the gap while it builds. If you are still weighing the two, my [SEO vs Google Ads](/blog/seo-vs-google-ads) comparison lays out the trade-off plainly.",
-          "The smartest approach for most small businesses is to run both, in whatever balance the budget allows. Use ads to test and to win customers now. Use SEO to build the asset that keeps working. And use the data from each to make the other better: the keywords that convert in ads are the keywords your SEO should target, and the pages that rank in SEO are the pages your ads should send traffic to. Our [SEO services](/services/seo) page explains the organic side in detail.",
+          "The smartest approach for most small businesses is to run both, in whatever balance the budget allows. Use ads to test and to win customers now. Use SEO to build the asset that keeps working. And use the data from each to make the other better: the [keywords](/services/keyword-research) that convert in ads are the keywords your SEO should target, and the pages that rank in SEO are the pages your ads should send traffic to. Our [SEO services](/services/seo) page explains the organic side in detail.",
         ],
       },
       {
@@ -2692,7 +2719,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Performance marketing in short",
         paragraphs: [
           "Performance marketing works when four things are true: the tracking is honest, the landing page matches the ad, the budget follows tested winners, and the creative speaks to a specific audience in their own language. Miss one and the ads spend money without proving anything. Get all four right, pair them with SEO that compounds, and you have a system that brings customers now and after the budget stops.",
-          "If you want that honest read on your own advertising, [book a free consultation and free SEO audit](/contact) — or message me on WhatsApp at +92 371 4972789. I will check your tracking and landing pages, and tell you in plain language what is working, what is wasted, and what to test first.",
+          "If you want that honest read on your own advertising, [book a free consultation and free SEO audit](/contact) — or message me on [WhatsApp +92 371 4972789](https://wa.me/923714972789). I will check your tracking and landing pages, and tell you in plain language what is working, what is wasted, and what to test first.",
         ],
       },
       {
