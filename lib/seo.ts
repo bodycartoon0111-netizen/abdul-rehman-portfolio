@@ -75,6 +75,7 @@ export function pageMetadata(
   title: string,
   description: string = TAGLINE,
   path = "/", openGraphDescription?: string,
+  openGraphTitle?: string,
 ): Metadata {
   const url = absoluteUrl(path);
   const fullTitle = `${BRAND_NAME} — ${title}`;
@@ -84,7 +85,7 @@ export function pageMetadata(
     alternates: { canonical: url },
     openGraph: { type: "website",
       siteName: BRAND_NAME,
-      title: fullTitle,
+      title: openGraphTitle ?? fullTitle,
       description: openGraphDescription ?? description,
       locale: "en_US",
       url,
@@ -92,7 +93,7 @@ export function pageMetadata(
     },
     twitter: {
       card: "summary_large_image",
-      title: fullTitle,
+      title: openGraphTitle ?? fullTitle,
       description: openGraphDescription ?? description,
       images: [absoluteUrl("/opengraph-image")],
     },
