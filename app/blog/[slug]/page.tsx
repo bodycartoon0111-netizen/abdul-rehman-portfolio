@@ -190,7 +190,30 @@ export default async function BlogPostPage({ params }: PageProps) {
               >
                 {section.heading}
               </h2>
-              {section.paragraphs.map((p, i) => (
+              {section.table && (
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full border-collapse text-left text-sm leading-relaxed text-neutral-700">
+                  <thead>
+                    <tr>
+                      {section.table.headers.map((h) => (
+                        <th key={h} className="border border-neutral-200 bg-pine px-3 py-2 font-bold text-white">{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row) => (
+                      <tr key={row[0]}>
+                        <th scope="row" className="border border-neutral-200 bg-neutral-50 px-3 py-2 font-bold text-neutral-900">{row[0]}</th>
+                        {row.slice(1).map((cell) => (
+                          <td key={cell} className="border border-neutral-200 px-3 py-2">{cell}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {section.paragraphs.map((p, i) => (
                 <p key={i} className="mt-4 leading-relaxed text-neutral-700">{renderRichText(p)}</p>
               ))}
               {section.bullets && (
