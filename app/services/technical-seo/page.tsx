@@ -141,7 +141,7 @@ export default function TechnicalSeoPage() {
         </h1>
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">Crawlable, fast, structured — so your content ranks.</p>
         <p className="mt-4 text-xl font-medium text-neutral-700">
-          The foundations search engines need — crawlable, fast and structured — so your content can actually rank.
+          I fix the foundations first — crawl, speed and structure — so the content and links you already have can do their job.
         </p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
           Technical SEO is the engineering side of the wider{" "}
