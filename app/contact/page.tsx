@@ -176,7 +176,7 @@ export default function ContactPage() {
           <li>Your website (if you have one)</li>
           <li>What you want to grow (calls, sales, rankings)</li>
           <li>Your timeline</li>
-          <li>Your budget range (if you know it)</li><li>Whether you would like to request a free SEO audit or a full proposal</li>
+          <li>Your budget range (if you know it)</li><li>Message me directly here — one question or a full project, no sales team and no ticket queue</li>
         </ul>
       </section>
 
