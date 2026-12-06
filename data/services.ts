@@ -177,7 +177,7 @@ export const services: Service[] = [
     slug: "web-development",
     name: "Web Development",
     tagline: "Fast website development services — conversion-focused websites built with modern code.",
-    description: "I build the site myself, in code rather than a bought theme, and I check every page against one question: does it turn a visitor into an enquiry?",,
+    description: "I build the site myself, in code rather than a bought theme, and I check every page against one question: does it turn a visitor into an enquiry?",
     problem:
       "Web development services in Pakistan that start from the conversion goal and work backwards: message, structure, then design. Fast, SEO-ready Next.js websites — built with modern code, measured performance budgets, and technical SEO from the first commit — by one consultant in Lahore — including web development services for startups that need a site that sells from day one.",
     solution:
@@ -221,7 +221,7 @@ export const services: Service[] = [
     slug: "app-development",
     name: "App Development",
     tagline: "iOS app development services and Android app development services — from idea to App Store.",
-    description: "You deal with me from scoping to store submission, and I build one codebase that ships to both phones, so you pay for one build instead of two.",,
+    description: "You deal with me from scoping to store submission, and I build one codebase that ships to both phones, so you pay for one build instead of two.",
     problem:
       "Great product ideas stall because agencies quote enterprise prices, or deliver codebases nobody can maintain after launch. As a freelance app developer, I offer app development services for startups and app development services for small business owners: one codebase, one person, and a scope you can afford to finish. When people ask me how long does it take to build an app, I give a straight answer after scoping, because a rushed date helps no one.",
     solution:
