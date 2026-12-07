@@ -348,7 +348,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Results arrive in order",
         paragraphs: [
-          "How long does SEO take? The short answer is [three to six months before you see early signs of progress](/blog/seo-vs-google-ads), and six to twelve months before you see results that matter to the business. That's the range I give every client, and it lines up with what Google's Maile Ohye said in a 2017 video: four months to a year to put improvements in place and start seeing the benefit.",
+          "How long does SEO take? The short answer is [three to six months before you see early signs of progress](/blog/seo-vs-google-ads), and six to twelve months before you see results that matter. Google's Maile Ohye said the same in a 2017 video: four months to a year to see the benefit.",
           "That is a wide range, and it frustrates people. You are being asked to [pay every month](/blog/seo-services-cost-guide) for something that may not show in your enquiries until month five or six. So this post sets out what actually happens month by month, what moves faster and what moves slower, and how to tell normal slowness from work that is going nowhere.",
           "SEO results do not arrive all at once. They arrive in a sequence, and each stage takes its own time. A new blog is no different: the SEO timeline for a new blog is the same sequence, and the posts that rank first are usually the ones that answer a real search plainly.",
           "In my experience the enquiries come last. First the impressions climb, then the rankings, then the clicks — and only then the phone calls.",
