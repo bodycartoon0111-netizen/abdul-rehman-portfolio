@@ -74,6 +74,7 @@ const steps = [
     icon: TrendingUp,
   },
 ];
+
 export default function ProcessPage() {
   const breadcrumbLd = buildBreadcrumbJsonLd([
     { name: "Home", path: "/" },
