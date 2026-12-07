@@ -288,7 +288,7 @@ export function buildOfferCatalogJsonLd(
 
 /** Blog hub — a Blog with an ItemList of all blog posts. */
 export function buildBlogJsonLd(
-  posts: Array<{ slug: string; title: string; publishedAt?: string; updatedAt?: string }>,
+  posts: Array<{ slug: string; title: string; publishedAt?: string; updatedAt?: string; image?: string }>,
 ): Record<string, unknown> {
   return {
     ...baseContext(),
@@ -318,6 +318,7 @@ export function buildBlogJsonLd(
           name: post.title,
           ...(post.publishedAt ? { datePublished: post.publishedAt } : {}),
           ...(post.updatedAt ? { dateModified: post.updatedAt } : {}),
+                    ...(post.image ? { image: absoluteUrl(post.image) } : {}),
         },
       })),
     },
