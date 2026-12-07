@@ -14,8 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Pages revised on 2026-12-06 (audit round 3: contact, work, homepage, services,
   // blog metadata and internal-link fixes).
   const modified20261206 = new Date("2026-12-06");
-  // Project details last committed on 2026-10-10.
-  const modified20261010 = new Date("2026-10-10");
+  // Project details last changed 2026-12-05 (Digital Clause wording, round 2; other projects 2026-11-27).
+  const modified20261205 = new Date("2026-12-05");
 
   const staticRoutes: {
     path: string;
@@ -64,11 +64,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  // Work pages: project details were last committed on 2026-10-10.
+  // Work pages: project details last changed 2026-12-05.
   for (const p of projects) {
     entries.push({
       url: `${base}/work/${p.slug}`,
-      lastModified: modified20261010,
+      lastModified: modified20261205,
       changeFrequency: "monthly",
       priority: 0.7,
     });
