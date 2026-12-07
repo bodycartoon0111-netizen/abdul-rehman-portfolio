@@ -7,7 +7,7 @@ import CtaBand from "@/components/sections/CtaBand";
 
 const TITLE = "SEO for Schools | Education SEO Services Pakistan";
 const DESCRIPTION =
-  "SEO for Schools, Academies & Institutes in Pakistan — SEO for schools that helps admissions grow, with programme, course and local optimisation.";
+  "SEO for Schools, Academies & Institutes in Pakistan — SEO for schools that helps admissions grow, with programme, course and local optimization.";
 const SLUG = "education";
 const NAME = "Education SEO";
 
@@ -70,7 +70,7 @@ const deliverables = [
   "Programme and course pages that explain what is taught, who it is for, how long it takes and how to apply, in plain language — including SEO for online courses Pakistan learners can join from home — and course landing page SEO for the pages that turn a search into an application.",
   "Admissions pages for each intake, kept current with dates, entry requirements and the steps a family should follow — the pages behind admissions SEO services Lahore — student enrollment SEO for every intake, with education PPC for admissions when a deadline needs extra reach.",
   "Local pages for each campus or branch — local SEO for schools Lahore families can actually find — so families searching near a specific area find the location that serves them.",
-  "Google Business Profile optimisation, Google Maps ranking for schools Lahore parents check first, and local citation work for every campus, keeping names, addresses, phones and hours consistent.",
+  "Google Business Profile optimization, Google Maps ranking for schools Lahore parents check first, and local citation work for every campus, keeping names, addresses, phones and hours consistent.",
   "Guides for students and parents: choosing a course, preparing for entry tests, understanding what a programme leads to — including SEO for test prep centers, and, for course creators, how to rank an online course on Google.",
   "Teacher and faculty pages that introduce the people behind the teaching, so families can see who their children will learn from.",
   "Technical review of the site — school website SEO Pakistan families judge in seconds: speed, mobile usability and structure — because most families research courses on a phone.",
