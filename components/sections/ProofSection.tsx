@@ -3,11 +3,17 @@ import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Stat } from "@/components/ui/stat";
 import { industries } from "@/data/industries";
+import { projects } from "@/data/projects";
+import { services } from "@/data/services";
+
+const technologyCount = new Set(
+  services.flatMap((service) => service.technologies),
+).size;
 
 const STATS = [
-  { value: 6, label: "Live projects shipped" },
-  { value: 10, label: "Services offered" },
-  { value: 18, label: "Technologies in the stack" },
+  { value: projects.length, label: "Live projects shipped" },
+  { value: services.length, label: "Services offered" },
+  { value: technologyCount, label: "Technologies in the stack" },
   { value: industries.length, label: "Industries served" },
 ];
 
