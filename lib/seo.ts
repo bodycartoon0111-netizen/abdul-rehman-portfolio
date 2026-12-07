@@ -224,6 +224,7 @@ export function buildLocalBusinessJsonLd(
     ...baseContext(),
     "@type": ["LocalBusiness", "ProfessionalService"],
     name: "Abdul Rehman — Digital Growth Services",
+        description: TAGLINE,
     url: absoluteUrl(pagePath),
     telephone: BRAND_WHATSAPP,
     email: "contact@abdulrehmantech.com",
