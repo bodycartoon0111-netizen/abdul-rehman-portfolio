@@ -219,6 +219,7 @@ export function buildLocalBusinessJsonLd(
     name: "Abdul Rehman — Digital Growth Services",
         description: TAGLINE,
     url: absoluteUrl(pagePath),
+        image: absoluteUrl("/images/abdul-rehman.webp"),
     telephone: BRAND_WHATSAPP,
     email: "contact@abdulrehmantech.com",
         contactPoint: { "@type": "ContactPoint", telephone: BRAND_WHATSAPP, email: BRAND_EMAIL, contactType: "customer service" },
