@@ -257,6 +257,21 @@ export default function SeoAuditPage() {
         </ol>
       </section>
 
+      {/* Technology */}
+      <section aria-labelledby="tech-heading" className="mt-16 max-w-4xl">
+        <h2 id="tech-heading" className="text-3xl font-bold tracking-tight text-neutral-900">
+          Technology
+        </h2>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <span className="rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm font-medium text-neutral-700">
+            Google Search Console
+          </span>
+          <span className="rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm font-medium text-neutral-700">
+            GA4
+          </span>
+        </div>
+      </section>
+      
       {/* Ideal client */}
       <section aria-labelledby="ideal-heading" className="group mt-16 max-w-4xl rounded-3xl bg-neutral-50 p-8 sm:p-10 transition-colors hover:bg-pine">
         <h2 id="ideal-heading" className="text-3xl font-bold tracking-tight text-neutral-900 group-hover:text-white">
