@@ -9,7 +9,7 @@ import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd, buildLocalBusinessJsonL
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Freelance SEO Consultant Portfolio | Abdul Rehman",
+    absolute: "Freelance SEO Specialist Portfolio | Abdul Rehman",
   },
   description:
     "Hire freelance SEO consultant Lahore — this freelance SEO consultant portfolio shows my SEO work for small businesses and startups in Lahore, Pakistan.",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     siteName: BRAND_NAME,
     type: "website",
-    title: "Freelance SEO Consultant Portfolio | Abdul Rehman",
+    title: "Freelance SEO Specialist Portfolio | Abdul Rehman",
     description:
       "Hire freelance SEO consultant Lahore — this freelance SEO consultant portfolio shows my SEO work for small businesses and startups in Lahore, Pakistan.",
     url: absoluteUrl("/about"),
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Freelance SEO Consultant Portfolio | Abdul Rehman",
+    title: "Freelance SEO Specialist Portfolio | Abdul Rehman",
     description: "Hire freelance SEO consultant Lahore — this freelance SEO consultant portfolio shows my SEO work for small businesses and startups in Lahore, Pakistan.",
     images: [
       {
@@ -154,7 +154,7 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={0.08}>
                 <h1 id="about-heading" className="mt-4 text-4xl font-black leading-[1.06] tracking-tight text-ink md:text-6xl">
-                  Abdul Rehman — <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">Freelance SEO Consultant Portfolio</span>
+                  Abdul Rehman — <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">Freelance SEO Specialist Portfolio</span>
                 </h1>
                 <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">
                   Marketing brain.<br />
