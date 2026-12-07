@@ -175,7 +175,7 @@ export function Footer() {
                   }}
                   className="font-semibold text-ink transition-colors hover:text-pine"
                 >
-                  {BRAND_WHATSAPP}
+                  +92 371 4972789
                 </a>
                 <span className="block text-xs text-muted">WhatsApp — fastest reply</span>
               </li>
