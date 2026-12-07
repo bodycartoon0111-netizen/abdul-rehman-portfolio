@@ -53,6 +53,26 @@ const nextConfig: NextConfig = {
         destination: "/blog/technical-seo-checklist-for-websites",
         permanent: true,
       },
+      {
+        source: "/blog/google-business-profile-mistakes-lahore",
+        destination: "/blog/google-business-profile-mistakes",
+        permanent: true,
+      },
+      {
+        source: "/blog/seo-services-lahore-cost-timeline-2026",
+        destination: "/blog/seo-services-cost-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/real-estate-seo-lahore",
+        destination: "/blog/real-estate-seo",
+        permanent: true,
+      },
+      {
+        source: "/blog/performance-marketing-pakistan",
+        destination: "/blog/performance-marketing",
+        permanent: true,
+      },
     ];
   },
 };
