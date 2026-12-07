@@ -202,7 +202,7 @@ export default function ContactPage() {
       <section aria-labelledby="google-business-heading" className="mt-20 max-w-3xl">
         <div className="group rounded-2xl border border-neutral-200 bg-white p-8 transition-colors hover:bg-pine">
           <h2 id="google-business-heading" className="text-3xl font-bold tracking-tight text-neutral-900 transition group-hover:text-white">
-            AbdulRehman Tech on Google
+            Abdul Rehman Tech on Google
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-neutral-700 transition group-hover:text-white/85">
             I run AbdulRehman Tech as an internet marketing service from Lahore. You can find my business on Google — check the hours, the areas I serve, and leave a review after we work together.
