@@ -9,14 +9,14 @@ import { WhatsAppLink } from "@/components/ui/WhatsAppLink";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Contact SEO Consultant Lahore, Pakistan | Abdul Rehman",
+    absolute: "Contact SEO Specialist Lahore, Pakistan | Abdul Rehman",
   },
   description:
     "Contact SEO consultant Lahore for SEO, Google & Meta Ads, websites or AI automation. Every message gets a reply within one business day.",
   alternates: { canonical: "/contact" },
   openGraph: {
     siteName: BRAND_NAME,
-    title: "Contact SEO Consultant Lahore, Pakistan | Abdul Rehman",
+    title: "Contact SEO Specialist Lahore, Pakistan | Abdul Rehman",
     description:
       "Contact SEO consultant Lahore for SEO, Google & Meta Ads, websites or AI automation. Every message gets a reply within one business day.",
     url: absoluteUrl("/contact"),
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@abdulrehman_tec",
     creator: "@abdulrehman_tec",
-    title: "Contact SEO Consultant Lahore, Pakistan | Abdul Rehman",
+    title: "Contact SEO Specialist Lahore, Pakistan | Abdul Rehman",
     description: "Contact SEO consultant Lahore for SEO, Google & Meta Ads, websites or AI automation. Every message gets a reply within one business day.",
     images: [
       {
@@ -67,7 +67,7 @@ export default function ContactPage() {
           Get in touch
         </p>
         <h1 className="mt-4 text-4xl font-black leading-[1.06] tracking-tight text-ink md:text-6xl">
-          Contact <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">SEO Consultant Lahore</span> — Let&apos;s Build Something That Grows
+          Contact <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">SEO Specialist Lahore</span> — Let&apos;s Build Something That Grows
         </h1>
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">Wondering how to contact an SEO consultant? Tell me about your project — I read every message myself.
           {" "}You can hire SEO expert for a website audit here, or hire a website SEO expert for ongoing work — either way, tell me what you want to grow.</p>
