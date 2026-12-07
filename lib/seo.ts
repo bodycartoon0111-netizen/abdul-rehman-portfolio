@@ -57,6 +57,8 @@ export const defaultMetadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+        site: "@abdulrehman_tec",
+        creator: "@abdulrehman_tec",
     title: "Freelance SEO Specialist | Abdul Rehman",
     images: [
       {
@@ -93,6 +95,8 @@ export function pageMetadata(
     },
     twitter: {
       card: "summary_large_image",
+            site: "@abdulrehman_tec",
+            creator: "@abdulrehman_tec",
       title: openGraphTitle ?? fullTitle,
       description: openGraphDescription ?? description,
       images: [absoluteUrl("/opengraph-image")],
