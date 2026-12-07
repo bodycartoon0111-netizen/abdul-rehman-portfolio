@@ -1442,7 +1442,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Where to start",
         paragraphs: [
-          "Open your top five collections today and read them as a buyer would. If a collection page is a bare grid with no words on it, that is your first job. I start Shopify work the same way — a [technical SEO audit](/services/technical-seo) of the store, then the collections in order of the revenue they should bring. If you want me to look at yours, [book a free SEO audit](/contact) and tell me what you sell. Or [message me on WhatsApp](https://wa.me/923714972789) and I will tell you plainly what I would fix first.",
+          "Open your top five collections today and read them as a buyer would. If a collection page is a bare grid with no words on it, that is your first job. I start [Shopify work](/services/shopify) the same way — a [technical SEO audit](/services/technical-seo) of the store, then the collections in order of the revenue they should bring. If you want me to look at yours, [book a free SEO audit](/contact) and tell me what you sell. Or [message me on WhatsApp](https://wa.me/923714972789) and I will tell you plainly what I would fix first.",
         ],
       },
     ],
