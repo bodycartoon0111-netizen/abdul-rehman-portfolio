@@ -26,7 +26,7 @@ export interface Service {
 export interface Project {
   slug: string;
   name: string;
-  url: string;
+  url?: string;
   tagline: string;
   industry: string;
   challenge: string;
