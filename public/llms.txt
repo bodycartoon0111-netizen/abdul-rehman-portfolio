@@ -27,6 +27,7 @@
 - [Contact](https://abdulrehmantech.com/contact)
 - [Blog](https://abdulrehmantech.com/blog)
 - [Full page list (63 URLs)](https://abdulrehmantech.com/sitemap.xml)
+- [Full site map for AI (all 63 URLs with descriptions)](https://abdulrehmantech.com/llms-full.txt)
 
 ## Contact
 
