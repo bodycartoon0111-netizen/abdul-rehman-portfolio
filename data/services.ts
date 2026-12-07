@@ -61,7 +61,7 @@ export const services: Service[] = [
       { text: "Google Business Profile setup Lahore, verification and optimization", href: "/blog/local-vs-national-vs-international-seo" },
       { text: "Maps ranking work for your service areas in Lahore", href: "/blog/local-vs-national-vs-international-seo" },
       { text: "Local keyword research and on-page local content", href: "/services/keyword-research" },
-      { text: "Review routine: how to ask, when to ask, and replies to every review" },
+      { text: "Review routine: how to ask, when to ask, and replies to every review", href: "/blog/google-business-profile-mistakes" },
       { text: "NAP audit: name, address and phone checked everywhere" },
       { text: "Local citations in directories that fit your business" },
       { text: "Monthly reporting on calls, direction requests and profile views" },
