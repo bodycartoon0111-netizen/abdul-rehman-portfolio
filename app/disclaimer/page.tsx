@@ -4,12 +4,12 @@ import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: { absolute: "Disclaimer | Abdul Rehman SEO Consultant Lahore, Pakistan" },
+  title: { absolute: "Disclaimer | Abdul Rehman SEO Specialist Lahore, Pakistan" },
   description: "Disclaimer: general information on this site is not professional advice and results vary. Case studies describe past work — no promise of future results.",
   alternates: { canonical: "/disclaimer" },
   openGraph: {
     siteName: BRAND_NAME,
-    title: "Disclaimer | Abdul Rehman SEO Consultant Lahore, Pakistan",
+    title: "Disclaimer | Abdul Rehman SEO Specialist Lahore, Pakistan",
     description: "Disclaimer: general information on this site is not professional advice and results vary. Case studies describe past work — no promise of future results.",
     type: "website",
     url: absoluteUrl("/disclaimer"),
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@abdulrehman_tec",
     creator: "@abdulrehman_tec",
-    title: "Disclaimer | Abdul Rehman SEO Consultant Lahore, Pakistan",
+    title: "Disclaimer | Abdul Rehman SEO Specialist Lahore, Pakistan",
     description: "Disclaimer: general information on this site is not professional advice and results vary. Case studies describe past work — no promise of future results.",
     images: [
       {
