@@ -109,6 +109,18 @@ const processSteps = [
 ];
 
 export default function RealEstateSeoPage() {
+  const howToLd = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: "How Real Estate SEO works",
+    description: DESCRIPTION,
+    step: processSteps.map((step) => ({
+      "@type": "HowToStep",
+      name: step.title,
+      text: step.description,
+    })),
+  };
+
   return (
     <main className="mx-auto max-w-6xl px-6 py-10">
       <JsonLd
@@ -120,6 +132,7 @@ export default function RealEstateSeoPage() {
       <JsonLd
         data={buildServiceJsonLd(NAME, DESCRIPTION, SLUG, "/industries")}
       />
+      <JsonLd data={howToLd} />
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
