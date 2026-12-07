@@ -33,6 +33,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@abdulrehman_tec",
+    creator: "@abdulrehman_tec",
     title: "SEO for Beginners | Digital Marketing Blog",
     description: "SEO for Beginners: practical SEO tips and digital marketing notes from my digital marketing blog — learn SEO from scratch, free.",
     images: [
