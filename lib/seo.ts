@@ -143,7 +143,7 @@ export function buildWebsiteJsonLd(): Record<string, unknown> {
     publisher: buildPersonJsonLd(),
         };
 }
-}
+
 
 export interface BreadcrumbItem {
   name: string;
