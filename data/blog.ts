@@ -802,7 +802,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Problem 2: A noindex tag is hiding your pages",
         paragraphs: [
-          "This is the one I find most often, and it is the easiest to miss. A noindex tag in the page, or a noindex set by a server header, tells Google to drop the page from search. It is often set while the site was being built and never removed, or set by a plugin nobody remembers installing. I check key pages in view-source, and the server headers too. If a page that should rank carries a noindex, remove it and request indexing again.",
+          "This is the one I find most often, and it is the easiest to miss. A noindex tag in the page, or a noindex set by a server header, tells Google to drop the page from search. It is often set while the site was being built and never removed, or set by [a plugin](/blog/wordpress-seo) nobody remembers installing. I check key pages in view-source, and the server headers too. If a page that should rank carries a noindex, remove it and request indexing again.",
         ],
       },
       {
