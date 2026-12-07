@@ -74,7 +74,7 @@ const problems = [
 const deliverables = [
   "Full technical crawl and indexation review, with crawl blocks, orphan pages and redirect chains listed.",
   "Internal linking repair, so every important page is reachable within a few clicks of the homepage.",
-  "Speed optimisation for key pages, including image, script and server-side improvements that show in the measurements. For a shop, that speed work is mobile SEO optimization for ecommerce: a slow product page costs a sale, so product and checkout pages are measured first.",
+  "Speed optimization for key pages, including image, script and server-side improvements that show in the measurements. For a shop, that speed work is mobile SEO optimization for ecommerce: a slow product page costs a sale, so product and checkout pages are measured first.",
   "Core Web Vitals assessment and fixes for loading, interactivity and visual stability — Core Web Vitals audit services, in plain terms, with a Core Web Vitals consultant's eye on what actually moves the scores.",
   "Mobile usability checks, covering the layouts and tap targets customers actually use. That is the hands-on part of mobile SEO audit services and mobile-first indexing audit services, checked on real phones, not just in a desktop simulator.",
   "Structured data and schema setup for services, locations and articles, so search engines can read what each page is.",
