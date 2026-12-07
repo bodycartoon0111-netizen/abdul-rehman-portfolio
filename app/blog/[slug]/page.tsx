@@ -107,7 +107,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
     const pageUrl = absoluteUrl(`/blog/${post.slug}`);
 
-  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2); const serviceHref = post.category === "AI Automation" ? "/services/ai-automation" : "/services/seo"; const serviceLabel = post.category === "AI Automation" ? "AI automation services" : "SEO services";
+  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2); const serviceHref = post.category === "AI Automation" ? "/services/ai-automation" : post.category === "Paid Ads" ? "/services/performance-marketing" : "/services/seo"; const serviceLabel = post.category === "AI Automation" ? "AI automation services" : post.category === "Paid Ads" ? "Performance marketing services" : "SEO services";
 
   const articleLd = {
     "@context": "https://schema.org",
