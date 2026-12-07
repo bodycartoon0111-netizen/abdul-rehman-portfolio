@@ -7,7 +7,7 @@ import CtaBand from "@/components/sections/CtaBand";
 
 const TITLE = "SEO & PPC for SaaS & Startups | Abdul Rehman";
 const DESCRIPTION =
-  "SEO & PPC for SaaS & Startups: SEO for SaaS startups Pakistan — product-led content, technical and comparison-page optimisation that turns search into signups.";
+  "SEO & PPC for SaaS & Startups: SEO for SaaS startups Pakistan — product-led content, technical and comparison-page optimization that turns search into signups.";
 const SLUG = "saas-startups";
 const NAME = "SaaS Startup SEO";
 
@@ -69,10 +69,10 @@ const problems = [
 const deliverables = [
   "SaaS content SEO Pakistan planning: pages for the problems your software solves, the audiences it serves and the features buyers compare — the same planning I use for SEO for fintech startups, SEO for healthtech startups, SEO for AI startups and SEO for marketplace startups, where the buyers and their questions differ.",
   "Comparison and alternative pages that answer the searches buyers make when choosing between tools — SEO for SaaS comparison pages, SEO for SaaS alternatives pages and SEO for SaaS review pages — written honestly, without attacking competitors.",
-  "Feature and use-case page optimisation, so each part of the product can be found by the people looking for exactly that.",
+  "Feature and use-case page optimization, so each part of the product can be found by the people looking for exactly that.",
   "Technical review of the marketing site and documentation: crawl, indexing, JavaScript rendering, speed and structure.",
   "Documentation and help-centre SEO, so support searches bring new users to your product instead of to a competitor's guide.",
-  "Pricing and signup page optimisation, making the path from search to trial as short and as clear as possible — SEO for SaaS landing pages, SEO for SaaS signup pages, SEO for SaaS pricing pages and SEO for SaaS onboarding pages, each built around the searches buyers make.",
+  "Pricing and signup page optimization, making the path from search to trial as short and as clear as possible — SEO for SaaS landing pages, SEO for SaaS signup pages, SEO for SaaS pricing pages and SEO for SaaS onboarding pages, each built around the searches buyers make.",
   "SaaS link building SEO and internal linking between the blog, the product pages and the docs, so readers move naturally from a question to a trial.",
   "A monthly report in plain language: which pages brought signups and trials, and what the next pages should cover.",
 ];
