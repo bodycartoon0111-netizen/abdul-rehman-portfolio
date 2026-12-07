@@ -400,7 +400,7 @@ export const services: Service[] = [
       "One accountable owner across channels — a freelance performance marketing consultant Pakistan brands can reach directly, and a performance marketing agency Islamabad, Lahore and Karachi businesses can brief in person: unified tracking and attribution, creative learnings shared between platforms, landing pages built to convert the traffic, and budgets that move to whatever acquires customers cheapest. Paid media marketing services, run as one P&L. If you want to hire performance marketing agency help, tell me about your ad spend and I'll reply with an honest assessment of what this service can — and can't — do for you. On social, I work as a Meta Ads agency, a Facebook Ads agency and an Instagram Ads agency under one roof, so your creative and your targeting learn from each other instead of competing. I think of this as growth marketing services, not just ads: a growth marketing agency approach where every channel is judged on the customers it brings in.",
     deliverables: [
       { text: "Performance marketing strategy services — cross-channel growth strategy", href: "/blog/google-ads-vs-meta-ads" },
-      { text: "Unified tracking and attribution setup" },
+      { text: "Unified tracking and attribution setup", href: "/blog/performance-marketing" },
       { text: "Google Ads management services — Google and Meta campaign management", href: "/services/google-ads" },
       { text: "Meta Ads management services — creative testing program", href: "/services/meta-ads" },
       { text: "Conversion rate optimization services — landing page conversion optimization", href: "/services/web-development" },
