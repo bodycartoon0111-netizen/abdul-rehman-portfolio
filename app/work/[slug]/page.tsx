@@ -116,8 +116,8 @@ export default async function CaseStudyPage({ params }: PageProps) {
           {project.name}
         </h1>
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">{project.tagline}</p>
-
-        {project.url && (<a
+        {project.url && (
+      <a
           href={project.url}
           target="_blank"
           rel="noopener noreferrer"
@@ -160,8 +160,8 @@ export default async function CaseStudyPage({ params }: PageProps) {
           <div>
             <dt className="text-xs font-semibold uppercase tracking-widest text-neutral-600 transition group-hover:text-white/85">Live link</dt>
             <dd className="mt-2 font-semibold text-neutral-900 transition group-hover:text-white">
-
-              {project.url ? (<a href={project.url} target="_blank" rel="noopener noreferrer" className="break-all underline decoration-neutral-300 underline-offset-2 transition hover:decoration-neutral-900">
+        {project.url ? (
+      <a href={project.url} target="_blank" rel="noopener noreferrer" className="break-all underline decoration-neutral-300 underline-offset-2 transition hover:decoration-neutral-900">
                 {project.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}
               </a>
                             ) : (
@@ -228,8 +228,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
           {detail.designDecisions.map((d) => (
             <li key={d.slice(0, 40)} className="flex gap-3 text-neutral-700">
               <span aria-hidden="true" className="mt-1 font-bold text-neutral-900">→</span>
-              <span className="
-                leading-relaxed">{d}</span>
+              <span className="leading-relaxed">{d}</span>
             </li>
           ))}
         </ul>
@@ -242,6 +241,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700 group-hover:text-white/85">{project.outcome}</p> <p className="mt-4 text-lg leading-relaxed text-neutral-700 group-hover:text-white/85">Results available on request. Traffic, ranking and conversion figures are not published here.</p>
       </section>
+
       {/* Live website button */}
       {project.url && (
       <div className="mt-14 text-center">
