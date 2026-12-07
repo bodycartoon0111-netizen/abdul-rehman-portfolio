@@ -42,7 +42,7 @@
 - [Google Business Profile Mistakes That Cost You Customers (And How to Fix Them)](https://abdulrehmantech.com/blog/google-business-profile-mistakes): The Google Business Profile mistakes I see most — wrong category, mismatched details, no photos, ignored reviews, duplicates — and the fix for each one.
 - [How Much Does SEO Cost? Pricing Models, ROI & Fair Quotes](https://abdulrehmantech.com/blog/seo-services-cost-guide): What drives the cost of SEO for a small business, how retainer and one-time pricing models work, and how to tell a fair quote from a bad one.
 - [Real Estate SEO: Get Found by Property Buyers First](https://abdulrehmantech.com/blog/real-estate-seo): Real estate SEO puts your listings in front of buyers. Neighborhood pages, your Business Profile, reviews and photos that turn searches into calls.
-- [Fast Website SEO Next.js: Speed That Actually Ranks](https://abdulrehmantech.com/blog/fast-website-seo-nextjs): Fast website SEO with Next.js: server rendering, Core Web Vitals, image optimisation, and the speed fixes Next.js cannot do on its own.
+- [Fast Website SEO Next.js: Speed That Actually Ranks](https://abdulrehmantech.com/blog/fast-website-seo-nextjs): Fast website SEO with Next.js: server rendering, Core Web Vitals, image optimization, and the speed fixes Next.js cannot do on its own.
 - [Performance Marketing: Ads That Pay Back](https://abdulrehmantech.com/blog/performance-marketing): Performance marketing explained: tracking, landing pages, Google and Meta Ads testing, funnels, and how paid ads and SEO work together for steady growth.
 
 ## Pages
