@@ -33,6 +33,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@abdulrehman_tec",
+    creator: "@abdulrehman_tec",
     title: "Digital Marketing Services for Small Business | Abdul Rehman",
     description: "Digital marketing services for small business — Digital marketing services Pakistan: SEO, Google Ads, Meta Ads, web development and AI automation.",
     images: [
