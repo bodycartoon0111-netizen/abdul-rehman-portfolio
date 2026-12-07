@@ -5,7 +5,7 @@ import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import Timeline from "@/components/about/Timeline"; import CredentialsBlock from "@/components/sections/CredentialsBlock"; import { JsonLd } from "@/components/seo/JsonLd";
-import { absoluteUrl, BRAND_NAME, buildLocalBusinessJsonLd } from "@/lib/seo";
+import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd, buildLocalBusinessJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -134,6 +134,12 @@ const PRINCIPLES = [
 export default function AboutPage() {
   return (
     <>
+        <JsonLd
+            data={buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "About", path: "/about" },
+              ])}
+          />
       <JsonLd data={buildLocalBusinessJsonLd("/about")} />{/* Hero */}
       <section aria-labelledby="about-heading" className="relative overflow-hidden bg-paper">
         <div
@@ -157,17 +163,13 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={0.16}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-                  Abdul Rehman — <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">SEO &amp; Digital Marketing Consultant in Lahore</span>
+                  I&apos;m Abdul Rehman, a freelance SEO consultant in Lahore. I do{" "}
                   <Link href="/services" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">
                     SEO, performance marketing, and websites I build myself
                   </Link>{" "}
-                  — then automate the whole thing so it keeps working when nobody&apos;s watching. I keep this SEO consultant about page short: it is my freelance SEO consultant profile and freelance digital marketing consultant portfolio in one place — the work, my freelance SEO consultant working style, my freelance SEO specialist background, and how to reach me. No agency layers, no handoffs, no &ldquo;that&apos;s the developer&apos;s department.&rdquo; When the person running your ads can also rewrite the landing page, tracking gets fixed in hours — not sprints. If you want to hire SEO expert Lahore help, see the SEO consultant portfolio examples in my{" "}
-                  <Link href="/work" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">
-                    selected work
-                  </Link>{" "}
-                  or{" "}
+                  — then automate the work so it keeps running when nobody&apos;s watching. One person, no agency layers, no handoffs: when the person running your ads can also rewrite the landing page, tracking gets fixed in hours, not sprints.{" "}
                   <Link href="/contact" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">
-                    start a project
+                    Start a project
                   </Link>.
                 </p>
               </Reveal>
