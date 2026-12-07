@@ -24,6 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@abdulrehman_tec",
+    creator: "@abdulrehman_tec",
     title: "Disclaimer | Abdul Rehman SEO Consultant Lahore, Pakistan",
     description: "Disclaimer: general information on this site is not professional advice and results vary. Case studies describe past work — no promise of future results.",
     images: [
