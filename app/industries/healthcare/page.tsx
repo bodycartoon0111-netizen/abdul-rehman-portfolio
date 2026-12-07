@@ -258,7 +258,7 @@ export default function HealthcareSeoPage() {
           Who this is for
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700 group-hover:text-white/85">
-          This is for clinics, dental practices, pharmacies, physiotherapy centres, diagnostic labs and other healthcare providers in Pakistan whose patients find them by searching — SEO for clinics in Pakistan, built around real practices and real premises. It suits practices with real practitioners and real premises, where the website should reflect the standard of care patients receive — that is SEO for medical clinics Pakistan, in plain terms. If your practice is trusted by the patients who find it, but too few patients find it in the first place, this is the work that changes that. It is the work people look for when they search for the best healthcare SEO agency Pakistan has.
+          This is for clinics, dental practices, pharmacies, physiotherapy centres, diagnostic labs and other healthcare providers whose patients find them by searching — SEO for clinics in Pakistan, built around real practices and real premises. It suits practices with real practitioners and real premises, where the website should reflect the standard of care patients receive — that is SEO for medical clinics Pakistan, in plain terms. If your practice is trusted by the patients who find it, but too few patients find it in the first place, this is the work that changes that. It is the work people look for when they search for the best healthcare SEO agency Pakistan has.
         </p>
       </section>
 
