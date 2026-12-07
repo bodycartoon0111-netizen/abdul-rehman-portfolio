@@ -1723,7 +1723,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
         paragraphs: [
           "The most expensive mistake is running ads without conversion tracking. If Google Ads never hears about your enquiries, the account looks dead while the business gets leads — or looks healthy while the leads never arrive. Set up tracking for every real lead type: form submissions, calls, bookings. Then test it yourself, from your own phone, and confirm the conversion appears in the account.",
           "The second is broad match left to run wild. Broad match lets Google guess which searches your keywords cover, and the guesses include job seekers, do-it-yourselfers, and people looking for a different company by name. Check the search terms report, add the waste as negative keywords, and tighten the terms that spend the most.",
-          "If you want the other half of the paid decision — which platform to start with — my comparison of [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) covers that. And if you are weighing paid ads against search work that keeps bringing traffic without another payment per click, my guide to [how long SEO takes](/blog/how-long-does-seo-take) sets out the honest timeline.",
+          "If you want the other half of the paid decision — which platform to start with — my comparison of [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) covers that. And if you are weighing paid ads against [search work](/services/seo) that keeps bringing traffic without another payment per click, my guide to [how long SEO takes](/blog/how-long-does-seo-take) sets out the honest timeline.",
         ],
       },
       {
