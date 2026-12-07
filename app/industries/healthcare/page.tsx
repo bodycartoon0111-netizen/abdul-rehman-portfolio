@@ -69,7 +69,7 @@ const problems = [
 const deliverables = [
   "Service and specialty pages that describe what the practice treats and how appointments work, in plain language patients can understand — that is clinic website SEO and medical clinic SEO, written for patients first, whether the page is for a general practice, SEO for mental health clinics or chiropractic SEO services.",
   "Practitioner and clinic pages that state qualifications, experience and timings clearly, so patients can make an informed choice — the human detail local SEO for clinics depends on.",
-  "Google Business Profile for clinics: optimisation and local citation work, keeping your name, address, phone and hours consistent everywhere.",
+  "Google Business Profile for clinics: optimization and local citation work, keeping your name, address, phone and hours consistent everywhere.",
   "Health content planning as part of wider healthcare digital marketing: guides that answer the questions patients actually ask, written carefully and kept accurate — healthcare content marketing SEO in practice, aimed at patient acquisition SEO that brings the right enquiries, not just visits.",
   "Technical review of the site — speed, mobile usability and structure — so patients on a phone can find and contact you without friction; the quiet, technical half of clinic SEO, and the same review is where a medical SEO audit starts.",
   "Structured data review for the practice and its services, helping search engines present your information clearly.",
