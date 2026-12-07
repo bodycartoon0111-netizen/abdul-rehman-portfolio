@@ -74,16 +74,29 @@ const steps = [
     icon: TrendingUp,
   },
 ];
-
 export default function ProcessPage() {
   const breadcrumbLd = buildBreadcrumbJsonLd([
     { name: "Home", path: "/" },
     { name: "Our Process", path: "/process" },
   ]);
 
+    const howToLd = {
+        "@context": "https://schema.org",
+      "@type": "HowTo",
+      name: "My SEO process step by step",
+      description:
+          "My SEO process step by step, from audit to ranking: the SEO process Pakistan small businesses trust. Discover, Strategy, Build, Launch, Optimize.",
+  step: steps.map((step) => ({
+      "@type": "HowToStep",
+    name: step.name,
+    text: step.body,
+  })),
+    };
+
   return (
     <>
       <JsonLd data={breadcrumbLd} />
+      <JsonLd data={howToLd} />
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
         <Breadcrumbs
           items={[{ label: "Home", href: "/" }, { label: "Our Process" }]}
