@@ -4,12 +4,12 @@ import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: { absolute: "Privacy Policy | Abdul Rehman SEO Consultant Lahore" },
+  title: { absolute: "Privacy Policy | Abdul Rehman SEO Specialist Lahore" },
   description: "How Abdul Rehman handles your information when you use the contact form. Your details are used only to reply — never sold or shared with third parties.",
   alternates: { canonical: "/privacy" },
   openGraph: {
     siteName: BRAND_NAME,
-    title: "Privacy Policy | Abdul Rehman SEO Consultant Lahore",
+    title: "Privacy Policy | Abdul Rehman SEO Specialist Lahore",
     description: "How Abdul Rehman handles your information when you use the contact form. Your details are used only to reply — never sold or shared with third parties.",
     type: "website",
     url: absoluteUrl("/privacy"),
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@abdulrehman_tec",
     creator: "@abdulrehman_tec",
-    title: "Privacy Policy | Abdul Rehman SEO Consultant Lahore",
+    title: "Privacy Policy | Abdul Rehman SEO Specialist Lahore",
     description: "How Abdul Rehman handles your information when you use the contact form. Your details are used only to reply — never sold or shared with third parties.",
     images: [
       {
