@@ -75,7 +75,6 @@ export const projects: Project[] = [
     slug: "digital-clause",
     logo: "/images/projects/digital-clause.svg",
     name: "Digital Clause",
-    url: "https://digitalclause.net",
     tagline: "Full-service digital marketing agency site.",
     industry: "Agency",
     challenge:
@@ -84,7 +83,7 @@ export const projects: Project[] = [
       "I built a structured multi-service website with dedicated positioning for each line, consistent conversion paths across all of them, and SEO-ready architecture.",
     services: ["Web Development", "SEO"],
     technologies: ["Next.js", "React", "Tailwind CSS", "SEO"],
-    outcome: "Live and operating — a single home for the agency's service lines.",
+    outcome: "A single home for the agency's service lines.",
     relatedServices: ["web-development", "seo", "google-ads", "meta-ads"],
   },
   {
