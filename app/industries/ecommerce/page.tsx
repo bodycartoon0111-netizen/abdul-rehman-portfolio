@@ -106,8 +106,19 @@ const processSteps = [
       "Ecommerce link building, content and measurement continue month by month — the ecommerce SEO checklist Pakistan stores need, worked through in order — with plain-language reporting on the products that gained ground.",
   },
 ];
-
 export default function EcommerceSeoPage() {
+  const howToLd = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: "How E-Commerce SEO works",
+    description: DESCRIPTION,
+    step: processSteps.map((step) => ({
+      "@type": "HowToStep",
+      name: step.title,
+      text: step.description,
+    })),
+  };
+
   return (
     <main className="mx-auto max-w-6xl px-6 py-10">
       <JsonLd
@@ -119,6 +130,7 @@ export default function EcommerceSeoPage() {
       <JsonLd
         data={buildServiceJsonLd(NAME, DESCRIPTION, SLUG, "/industries")}
       />
+      <JsonLd data={howToLd} />
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
