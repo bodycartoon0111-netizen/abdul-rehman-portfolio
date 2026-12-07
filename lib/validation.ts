@@ -10,7 +10,7 @@ import { services } from "@/data/services";
 
 const serviceSlugs = services.map((s) => s.slug) as [string, ...string[]];
 
-export const budgetOptions = ["<$1k", "$1–3k", "$3–10k", "$10k+", "Not sure"] as const;
+export const budgetOptions = ["Small", "Medium", "Large", "Not sure"] as const;
 
 const optionalUrl = z
   .string()
