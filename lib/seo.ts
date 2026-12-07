@@ -143,19 +143,6 @@ export function buildWebsiteJsonLd(): Record<string, unknown> {
     publisher: buildPersonJsonLd(),
         };
 }
-
-export function buildProfessionalServiceJsonLd(): Record<string, unknown> {
-  return {
-    ...baseContext(),
-    "@type": "ProfessionalService",
-    name: `${BRAND_NAME} — Digital Growth Services`,
-    url: absoluteUrl("/"),
-    description: TAGLINE,
-    email: BRAND_EMAIL,
-    telephone: BRAND_WHATSAPP,
-    areaServed: "Worldwide",
-    sameAs: [SOCIAL_LINKEDIN, SOCIAL_FACEBOOK, SOCIAL_INSTAGRAM, SOCIAL_X, SOCIAL_PINTEREST],
-  };
 }
 
 export interface BreadcrumbItem {
