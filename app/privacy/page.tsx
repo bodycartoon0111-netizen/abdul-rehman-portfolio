@@ -24,6 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@abdulrehman_tec",
+    creator: "@abdulrehman_tec",
     title: "Privacy Policy | Abdul Rehman SEO Consultant Lahore",
     description: "How Abdul Rehman handles your information when you use the contact form. Your details are used only to reply — never sold or shared with third parties.",
     images: [
