@@ -1603,7 +1603,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
           "Competition is the first cost driver. If many businesses bid for the same searches on Google, or the same audiences on Meta, the auction pushes the price up. A niche with few advertisers costs less to enter than a crowded one, on either platform.",
           "Relevance is the second. On Google, an ad that matches the search and a page that matches the ad earns a better quality score, and better quality means you pay less for the same position. On Meta, an ad people engage with — they watch it, click it, save it — earns cheaper delivery than an ad people scroll past. Each platform rewards ads that people actually respond to.",
           "Targeting width is the third. Narrow targeting on either platform costs more per click but wastes less. Broad targeting costs less per click and wastes more. The right width depends on your budget: a small budget spent broadly disappears before it learns anything.",
-          "And the page the click lands on is the fourth. An ad that sends people to a slow homepage with no clear next step wastes clicks on both platforms equally. A page that matches the ad, [loads fast](/blog/fast-website-seo-nextjs), and makes the next step obvious converts more of the same clicks into enquiries. Before you raise a budget on either platform, fix the landing page.",
+          "And the page the click lands on is the fourth. An ad that sends people to a slow homepage with no clear next step wastes clicks on both platforms equally. A page that matches the ad, [loads fast](/blog/fast-website-seo-nextjs), and makes the next step obvious converts more of the same clicks into enquiries. Before you raise a budget on either platform, [fix the landing page](/blog/seo-audit-guide).",
         ],
       },
       {
@@ -1619,7 +1619,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Using both together",
         paragraphs: [
-          "Most businesses that can fund both end up running both, each for the job it does best. The pattern I see most often is Google catching the people who are ready to buy, and Meta building awareness and bringing back the people who visited but did not act.",
+          "Most businesses that can fund both [end up running both](/services/performance-marketing), each for the job it does best. The pattern I see most often is Google catching the people who are ready to buy, and Meta building awareness and bringing back the people who visited but did not act.",
           "Start the second platform only once the first one works on its own. If your Google campaigns bring enquiries at a cost you can live with, add Meta for awareness and retargeting. If Meta brings buyers, add Google to catch the searches your Meta ads create. Adding the second platform to fix a broken first one just doubles the problem.",
         ],
       },
