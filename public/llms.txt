@@ -6,17 +6,17 @@
 
 ## Services
 
-- [SEO](https://abdulrehmantech.com/services/seo): Technical audits, on-page optimization, local SEO and content that ranks in Lahore and across Pakistan.
-- [Local SEO](https://abdulrehmantech.com/services/local-seo): Google Business Profile setup and optimisation, Maps ranking, local keywords, reviews and NAP consistency for Lahore businesses.
-- [Google Ads](https://abdulrehmantech.com/services/google-ads): Search and Performance Max campaigns with conversion tracking, tight keyword intent and budgets managed for profit.
-- [Meta Ads](https://abdulrehmantech.com/services/meta-ads): Full-funnel Meta and Instagram campaigns with creative testing, Conversions API tracking and retargeting.
-- [Web Development](https://abdulrehmantech.com/services/web-development): I build the site myself, in code rather than a bought theme, and I check every page against one question: does it turn a visitor into an enquiry?
-- [App Development](https://abdulrehmantech.com/services/app-development): You deal with me from scoping to store submission, and I build one codebase that ships to both phones, so you pay for one build instead of two.
-- [Custom Software](https://abdulrehmantech.com/services/custom-software): CRMs, dashboards and internal tools built around your workflow, with documentation and training included.
-- [WordPress](https://abdulrehmantech.com/services/wordpress): Lean, secure WordPress builds with a custom theme, speed optimization and an editing experience your team can use.
-- [Shopify](https://abdulrehmantech.com/services/shopify): Shopify store development Pakistan: conversion-tuned Shopify stores with a fast custom theme, checkout optimization and pixel tracking.
-- [Performance Marketing](https://abdulrehmantech.com/services/performance-marketing): A Performance marketing agency Pakistan brands can reach directly: Google and Meta managed as one P&L, with unified tracking, shared creative learnings and plain-language reporting.
-- [AI Automation](https://abdulrehmantech.com/services/ai-automation): Practical AI workflows for lead follow-up, CRM updates and reporting, with human-in-the-loop safeguards.
+- [SEO](https://abdulrehmantech.com/services/seo): Get found on Google by customers who are ready to buy.
+- [Local SEO](https://abdulrehmantech.com/services/local-seo): Get found on Google Maps by customers near you in Lahore.
+- [Google Ads](https://abdulrehmantech.com/services/google-ads): Search and Performance Max campaigns engineered for profit, not clicks.
+- [Meta Ads](https://abdulrehmantech.com/services/meta-ads): Scroll-stopping creative and full-funnel campaigns on Meta.
+- [Web Development](https://abdulrehmantech.com/services/web-development): Fast website development services — conversion-focused websites built with modern code.
+- [App Development](https://abdulrehmantech.com/services/app-development): iOS app development services and Android app development services — from idea to App Store.
+- [Custom Software](https://abdulrehmantech.com/services/custom-software): Internal tools, dashboards, and systems built around how you work.
+- [WordPress](https://abdulrehmantech.com/services/wordpress): WordPress done right: fast, secure, and easy to manage.
+- [Shopify](https://abdulrehmantech.com/services/shopify): High-converting Shopify stores, built to sell.
+- [Performance Marketing](https://abdulrehmantech.com/services/performance-marketing): Ecommerce performance marketing services — full-funnel paid growth across Google, Meta, and beyond, managed as one P&L.
+- [AI Automation](https://abdulrehmantech.com/services/ai-automation): AI workflows that remove busywork and follow up like clockwork.
 
 ## Pages
 
