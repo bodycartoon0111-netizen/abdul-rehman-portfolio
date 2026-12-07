@@ -1,13 +1,13 @@
 import type { Industry } from "@/types";
 
 /**
- * The 8 industries served. recommendedServices reference slugs in
+ * The 6 industries served. recommendedServices reference slugs in
  * data/services.ts; relatedProject references a slug in data/projects.ts
  * (empty string where no dedicated project exists yet).
  */
 export const industries: Industry[] = [
   {
-    slug: "e-commerce",
+    slug: "ecommerce",
     name: "E-commerce",
     problem:
       "Ad costs keep rising while generic stores convert a fraction of their traffic. Slow pages, weak product content, and blind tracking turn paid clicks into expensive bounces.",
@@ -43,27 +43,17 @@ export const industries: Industry[] = [
     relatedProject: "",
   },
   {
-    slug: "construction",
-    name: "Construction",
-    problem:
-      "Great builders lose jobs to whoever shouts loudest. Word-of-mouth doesn't scale, and paid leads from aggregators come with commissions and tire-kickers.",
-    recommendedServices: ["web-development", "seo", "google-ads"],
-    solution:
-      "A credibility-first web presence with project proof, local SEO for 'contractor near me' searches, and direct enquiry paths that cut out the middleman.",
-    relatedProject: "thekedar",
+        slug: "home-services",
+        name: "Home Services",
+        problem:
+                "Work arrives by word of mouth and by chance, with quiet weeks in between. A plumber or electrician with no steady stream of local enquiries cannot plan, hire or grow — and that is the gap local SEO for plumbers and SEO for contractors are meant to close. The same gap faces other trades too: SEO for pest control companies, local SEO for moving companies and SEO for painting companies all start from the same place — being found first when a homeowner nearby needs help.",
+        recommendedServices: ["local-seo", "seo", "web-development"],
+        solution:
+                "Service and area pages for every trade and neighbourhood, a complete Google Business Profile with honest reviews, and a monthly report in plain language — so the phone rings from nearby homeowners, not just word of mouth.",
+        relatedProject: "",
   },
   {
-    slug: "professional-services",
-    name: "Professional Services",
-    problem:
-      "Agencies, consultants, and firms sell expertise — but their websites read like everyone else's. Discovery calls come from referrals or not at all.",
-    recommendedServices: ["seo", "web-development", "performance-marketing"],
-    solution:
-      "Positioning sharp enough to be remembered, service pages that rank for buyer-intent searches, and a site engineered to turn readers into booked calls.",
-    relatedProject: "avexent",
-  },
-  {
-    slug: "saas",
+    slug: "saas-startups",
     name: "SaaS",
     problem:
       "Paid acquisition gets expensive fast, and feature-led marketing doesn't explain why anyone should switch. Organic growth needs content and tools that rank — not a blog nobody reads.",
@@ -86,16 +76,6 @@ export const industries: Industry[] = [
     solution:
       "Search-visible program and resource pages, a frictionless enquiry and admissions flow, and automated follow-up so no prospective student goes cold.",
     relatedProject: "calculadora-matematica",
-  },
-  {
-    slug: "local-businesses",
-    name: "Local Businesses",
-    problem:
-      "Local customers search, glance at the top three results, and call one of them. If you're not visible in local search and maps, you don't exist for most buyers.",
-    recommendedServices: ["seo", "web-development", "google-ads", "meta-ads"],
-    solution:
-      "Local SEO that wins the map pack, a fast mobile-first site with click-to-call and WhatsApp paths, and ads geo-targeted to your actual service area.",
-    relatedProject: "thekedar",
   },
 ];
 
