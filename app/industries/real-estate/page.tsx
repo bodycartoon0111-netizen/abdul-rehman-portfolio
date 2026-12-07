@@ -68,10 +68,10 @@ const problems = [
 
 const deliverables = [
   "Area and society pages for the places you serve — DHA, Gulberg, Bahria Town, Johar Town, Model Town and beyond — written with genuine local detail.",
-  "Listing page optimisation — SEO for apartment listings and SEO for condo listings work the same way — so each property page states what a buyer or tenant needs: type, size, location, price and the features that matter.",
+  "Listing page optimization — SEO for apartment listings and SEO for condo listings work the same way — so each property page states what a buyer or tenant needs: type, size, location, price and the features that matter.",
   "Technical review of listing URLs, so sold and let properties are handled cleanly instead of becoming dead ends for visitors and search engines.",
   "Structured data review for listings and the business, helping search engines understand what each page offers.",
-  "Google Business Profile optimisation and local citation work, keeping your name, address and phone consistent everywhere they appear.",
+  "Google Business Profile optimization and local citation work, keeping your name, address and phone consistent everywhere they appear.",
   "Guides for buyers and tenants — real estate SEO content marketing in plain language: how to search, what to check, what the process involves.",
   "Speed and mobile usability review, because property searches happen on phones, often while the searcher is standing outside the property.",
   "A monthly report in plain language: which areas and listings gained visibility, and which enquiries that visibility supported.",
