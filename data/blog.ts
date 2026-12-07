@@ -538,7 +538,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Start from the buyer, not the tool",
         paragraphs: [
-          "Most keyword lists I see start in the wrong place. Someone opens a tool, types in their trade, and gets hundreds of suggestions, each with a tidy number beside it and no clue which ones would ever turn into a call. They pick the big numbers. A year later the traffic has grown and the phone has not.",
+          "Keyword research that brings customers starts from the buyer, not the tool. List the exact phrases a ready buyer types, check what each one is really asking for, and give the strongest ones their own page. Skip the big numbers that never turn into a call — traffic that does not ring the phone is not research, it is noise.",
           "The list was wrong — it was built for traffic, not for buyers. Keyword research for small business is not about finding the most popular searches. It is about finding the searches your buyers type and [building one good page for each of them](/blog/seo-friendly-website). Here is the method, in the order that works.",
           "A keyword is just the words someone types into a search box. The research starts before any tool opens.",
           "I write down the problems you solve, in the words a customer would say on the phone. Not your trade — the problem. Nobody calls about roofing. They call about [the stain on the ceiling or the leak over the bedroom](/industries/home-services). Each problem is one line. Each line is a search waiting to happen.",
