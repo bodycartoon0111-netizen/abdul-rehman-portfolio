@@ -61,7 +61,7 @@ export default function BlogPage() {
       <header className="mt-8 max-w-3xl">
         <p className="text-xs font-bold uppercase tracking-[0.28em] text-pine">Blog</p>
         <h1 className="mt-4 text-4xl font-black leading-[1.06] tracking-tight text-ink md:text-6xl">
-          <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">SEO for Beginners | Digital Marketing Blog</span> — Notes from the Work
+          <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">Notes from the Work</span>
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-muted">
           Notes from the work — practical write-ups on SEO, marketing, and automation from real project experience. These are the checklists and mental models I actually use on client projects, written for business owners who want to understand the work, not just buy it. Start with the{" "}
