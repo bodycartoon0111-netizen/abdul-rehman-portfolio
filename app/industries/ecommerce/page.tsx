@@ -106,6 +106,7 @@ const processSteps = [
       "Ecommerce link building, content and measurement continue month by month — the ecommerce SEO checklist Pakistan stores need, worked through in order — with plain-language reporting on the products that gained ground.",
   },
 ];
+
 export default function EcommerceSeoPage() {
   const howToLd = {
     "@context": "https://schema.org",
