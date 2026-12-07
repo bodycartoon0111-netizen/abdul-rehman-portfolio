@@ -24,6 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@abdulrehman_tec",
+    creator: "@abdulrehman_tec",
     title: "Terms of Use | Abdul Rehman SEO Consultant Lahore, Pakistan",
     description: "The terms under which you may use this portfolio website. By using this site you accept these terms — please read them before working with Abdul Rehman.",
     images: [
