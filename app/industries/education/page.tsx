@@ -158,7 +158,7 @@ export default function EducationSeoPage() {
             Discuss this industry
           </Link>
           <Link
-            href="/work/calculadora-matematica"
+            href="/work"
             className="rounded-lg border border-neutral-300 px-8 py-3.5 text-center font-semibold text-neutral-900 transition hover:border-neutral-900"
           >
             See related work
