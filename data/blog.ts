@@ -929,7 +929,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "SEO is a building decision, not a repair job",
         paragraphs: [
-          "Most websites get SEO added afterwards, like paint on a finished house. Someone launches, waits a few months, [wonders why Google ignores the site](/blog/why-website-not-ranking), and then pays to fix the structure, the speed, and the URLs — the things that were cheapest to get right on day one and most expensive to change later.",
+          "An SEO-friendly website is built, not fixed later. Decide the page structure first, keep URLs short and readable, make every page fast on a phone, and write each page for one search. Get those right on day one and Google can find, read, and rank the site — [without the rebuild most owners end up paying for](/blog/why-website-not-ranking) months later.",
           "An SEO-friendly website is easy for people to use and easy for search engines to crawl, understand, and index. Build for both from the start and you avoid the rebuild most sites eventually need.",
           "I build sites this way for clients, and my [web development service](/services/web-development) follows the same order as this post. If you already have a site and want to know how far off it is, my [SEO audit](/services/seo-audit) checks it against these points.",
         ],
