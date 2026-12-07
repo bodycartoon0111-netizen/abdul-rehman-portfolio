@@ -1,0 +1,91 @@
+# Abdul Rehman — abdulrehmantech.com (full)
+
+> Abdul Rehman is a freelance SEO specialist based in Lahore, Pakistan.
+> One person doing SEO, Google & Meta Ads, websites, apps and AI automation
+> for businesses worldwide. No agency layers, no handoffs.
+
+## Services
+- [SEO](https://abdulrehmantech.com/services/seo): Get found on Google by customers who are ready to buy.
+- [Local SEO](https://abdulrehmantech.com/services/local-seo): Get found on Google Maps by customers near you in Lahore.
+- [Google Ads](https://abdulrehmantech.com/services/google-ads): Search and Performance Max campaigns engineered for profit, not clicks.
+- [Meta Ads](https://abdulrehmantech.com/services/meta-ads): Scroll-stopping creative and full-funnel campaigns on Meta.
+- [Web Development](https://abdulrehmantech.com/services/web-development): Fast website development services — conversion-focused websites built with modern code.
+- [App Development](https://abdulrehmantech.com/services/app-development): iOS app development services and Android app development services — from idea to App Store.
+- [Custom Software](https://abdulrehmantech.com/services/custom-software): Internal tools, dashboards, and systems built around how you work.
+- [WordPress](https://abdulrehmantech.com/services/wordpress): WordPress done right: fast, secure, and easy to manage.
+- [Shopify](https://abdulrehmantech.com/services/shopify): High-converting Shopify stores, built to sell.
+- [Performance Marketing](https://abdulrehmantech.com/services/performance-marketing): Ecommerce performance marketing services — full-funnel paid growth across Google, Meta, and beyond, managed as one P&L.
+- [AI Automation](https://abdulrehmantech.com/services/ai-automation): AI workflows that remove busywork and follow up like clockwork.
+
+## Blog
+- [Shopify vs WordPress: The Right Store for Pakistan — and for Selling Worldwide](https://abdulrehmantech.com/blog/shopify-vs-wordpress): Shopify vs WordPress compared honestly: payments, COD, speed, SEO, costs, control and ownership for online stores — pick the right one first time.
+- [SEO vs Google Ads: Which One Should Your Business Invest In First?](https://abdulrehmantech.com/blog/seo-vs-google-ads): SEO vs Google Ads — which should your business invest in first? I compare speed, staying power and risk, and show how to decide with your own numbers.
+- [How to Choose an SEO Specialist for Your Business](https://abdulrehmantech.com/blog/how-to-choose-seo-specialist): How to choose an SEO specialist: the checks I run before hiring anyone, the red flags that end the conversation, and the questions to ask first.
+- [How Long Does SEO Take to Show Results? A Realistic Timeline](https://abdulrehmantech.com/blog/how-long-does-seo-take): How long does SEO take? A realistic timeline, month by month, from the first fixes to steady enquiries — and the signs that tell you it is working.
+- [SEO for Small Businesses: A Practical Guide to Getting Found on Google](https://abdulrehmantech.com/blog/seo-for-small-businesses): SEO for small businesses: a practical guide to getting found on Google — one page per service, the basics done right, and a routine you can keep up.
+- [Keyword Research for Small Business: How to Do It So It Actually Brings Customers](https://abdulrehmantech.com/blog/keyword-research-that-brings-customers): Keyword research for small business: how to find the searches real buyers type, cut the ones that never bring a customer, and give each one a page.
+- [Technical SEO Checklist: 30 Things Every Website Should Get Right](https://abdulrehmantech.com/blog/technical-seo-checklist-for-websites): A practical technical SEO checklist with 30 checks for crawlability, speed, mobile, schema and indexing — the fixes that keep your site visible.
+- [Why Is My Website Not Ranking on Google: 15 SEO Problems to Check](https://abdulrehmantech.com/blog/why-website-not-ranking): Wondering why is my website not ranking? I walk through 15 real problems — indexing, content, speed, links — and how to check each one yourself.
+- [How to Build an SEO-Friendly Website From Day One](https://abdulrehmantech.com/blog/seo-friendly-website): An SEO-friendly website is built, not fixed later. I explain the structure, speed, mobile and content decisions to get right before you launch.
+- [On-Page SEO Guide: How to Optimize a Page for Google and Users](https://abdulrehmantech.com/blog/on-page-seo-guide): This on-page SEO guide covers titles, meta descriptions, headings, content, images and internal links — the page-level work that decides rankings.
+- [Local SEO vs National SEO vs International SEO: What Does Your Business Need?](https://abdulrehmantech.com/blog/local-vs-national-vs-international-seo): Local SEO vs national SEO — and international too. I explain what each one targets, what the work looks like, and how to pick the right scope.
+- [SEO for Ecommerce Websites: A Practical Growth Strategy](https://abdulrehmantech.com/blog/seo-for-ecommerce-websites): SEO for ecommerce websites: how I structure product and category pages, fix duplicate content, and turn search traffic into orders that actually arrive.
+- [Shopify SEO: How to Get More Organic Traffic Without Paying for Every Click](https://abdulrehmantech.com/blog/shopify-seo): Shopify SEO: a plain guide to ranking your store without paying for every click — collections, product pages, speed, and content that brings buyers.
+- [WordPress SEO: The Complete Optimization Checklist for Business Websites](https://abdulrehmantech.com/blog/wordpress-seo): WordPress SEO: the full checklist for a business website — settings, plugins, speed, on-page work, and the habits that keep rankings from slipping.
+- [Google Ads vs Meta Ads: Which Platform Is Better for Your Business?](https://abdulrehmantech.com/blog/google-ads-vs-meta-ads): Google Ads vs Meta Ads: which platform fits your business? I compare intent, targeting, formats, and cost drivers so you can pick the right one first.
+- [How Much to Spend on Google Ads: A Practical Budget Guide](https://abdulrehmantech.com/blog/google-ads-budget-guide): How much to spend on Google Ads? No fixed number fits every business — I show what moves cost, how to set a budget, and how to check your own numbers.
+- [SEO Audit Guide: How to Find and Fix the Problems Holding Your Website Back](https://abdulrehmantech.com/blog/seo-audit-guide): An SEO audit finds the problems holding your website back. I walk through crawl, content, speed and links, in the order to check them first.
+- [AI SEO in 2027: What Is Changing and What I Tell Businesses to Do Now](https://abdulrehmantech.com/blog/ai-seo-2027): AI SEO in 2027: what AI Overviews, AI Mode and ChatGPT search change for businesses, and the practical steps to stay visible in AI answers now.
+- [AI Search vs Google Search: How SEO Is Changing for Businesses](https://abdulrehmantech.com/blog/ai-search-vs-google-search): AI search vs Google search: how AI answers change what businesses must do to be found, cited and chosen — and what still works from classic SEO.
+- [AI Automation for Small Business: How It Can Save Time and Operating Costs](https://abdulrehmantech.com/blog/ai-automation-small-businesses): AI automation for small business: the repetitive work worth automating first, how to start with one task, and the mistakes that waste the most time.
+- [The Complete Digital Growth Strategy for Small Business: SEO, Ads, Website & Automation](https://abdulrehmantech.com/blog/digital-growth-strategy-small-business): A digital growth strategy for small business, in one plan: SEO, ads, a website that converts, and automation that follows up while you work.
+- [Google Business Profile Mistakes That Cost You Customers (And How to Fix Them)](https://abdulrehmantech.com/blog/google-business-profile-mistakes): The Google Business Profile mistakes I see most — wrong category, mismatched details, no photos, ignored reviews, duplicates — and the fix for each one.
+- [How Much Does SEO Cost? Pricing Models, ROI & Fair Quotes](https://abdulrehmantech.com/blog/seo-services-cost-guide): What drives the cost of SEO for a small business, how retainer and one-time pricing models work, and how to tell a fair quote from a bad one.
+- [Real Estate SEO: Get Found by Property Buyers First](https://abdulrehmantech.com/blog/real-estate-seo): Real estate SEO puts your listings in front of buyers. Neighborhood pages, your Business Profile, reviews and photos that turn searches into calls.
+- [Fast Website SEO Next.js: Speed That Actually Ranks](https://abdulrehmantech.com/blog/fast-website-seo-nextjs): Fast website SEO with Next.js: server rendering, Core Web Vitals, image optimisation, and the speed fixes Next.js cannot do on its own.
+- [Performance Marketing: Ads That Pay Back](https://abdulrehmantech.com/blog/performance-marketing): Performance marketing explained: tracking, landing pages, Google and Meta Ads testing, funnels, and how paid ads and SEO work together for steady growth.
+
+## Pages
+- [Home](https://abdulrehmantech.com/)
+- [Services](https://abdulrehmantech.com/services)
+- [About](https://abdulrehmantech.com/about)
+- [Work](https://abdulrehmantech.com/work)
+- [Contact](https://abdulrehmantech.com/contact)
+- [Blog](https://abdulrehmantech.com/blog)
+- [Process](https://abdulrehmantech.com/process)
+
+## Work
+- [EcoFold Packaging](https://abdulrehmantech.com/work/ecofold-packaging)
+- [ZProperty](https://abdulrehmantech.com/work/zproperty)
+- [Calculadora Matemática](https://abdulrehmantech.com/work/calculadora-matematica)
+- [Avexent](https://abdulrehmantech.com/work/avexent)
+- [Digital Clause](https://abdulrehmantech.com/work/digital-clause)
+- [Thekedar](https://abdulrehmantech.com/work/thekedar)
+
+## Industries
+- [Ecommerce](https://abdulrehmantech.com/industries/ecommerce)
+- [Education](https://abdulrehmantech.com/industries/education)
+- [Healthcare](https://abdulrehmantech.com/industries/healthcare)
+- [Home Services](https://abdulrehmantech.com/industries/home-services)
+- [Real Estate](https://abdulrehmantech.com/industries/real-estate)
+- [SaaS Startups](https://abdulrehmantech.com/industries/saas-startups)
+
+## More services
+- [SEO Audit](https://abdulrehmantech.com/services/seo-audit)
+- [Keyword Research](https://abdulrehmantech.com/services/keyword-research)
+- [Technical SEO](https://abdulrehmantech.com/services/technical-seo)
+- [Off-Page SEO](https://abdulrehmantech.com/services/off-page-seo)
+
+## Legal
+- [Privacy Policy](https://abdulrehmantech.com/privacy)
+- [Terms of Use](https://abdulrehmantech.com/terms)
+- [Disclaimer](https://abdulrehmantech.com/disclaimer)
+
+## Contact
+
+- Email: contact@abdulrehmantech.com
+- WhatsApp: +92 371 4972789
+
+## Full page list
+
+- [Sitemap (63 URLs)](https://abdulrehmantech.com/sitemap.xml)
