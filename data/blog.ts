@@ -558,7 +558,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
         heading: "Mine the searches you already appear for",
         paragraphs: [
           "If your website has been live for a few months, Google Search Console is the most valuable keyword tool you have, because it shows the searches that already reached your site.",
-          "I open the Performance report and look at the Queries tab. Each line is a real search that showed your site. Sort by impressions and look for two things. Queries with many impressions but few clicks — people see you, but [your result does not tempt them](/blog/on-page-seo-guide). And queries where your average position sits between roughly eight and twenty — you are close to the first page, so a dedicated or improved page often moves them up fastest.",
+          "I open the Performance report and look at the Queries tab. Each line is a real search that showed your site. Sort by impressions and look for two things. Queries with many impressions but few clicks — people see you, but [your result does not tempt them](/blog/on-page-seo-guide). And queries where [your average position sits between roughly eight and twenty](/blog/why-website-not-ranking) — you are close to the first page, so a dedicated or improved page often moves them up fastest.",
           "Google leaves out queries made a very small number of times, to protect privacy. What you do see is still the most honest keyword data you own, because it comes from your own visitors, not from a tool's estimate.",
           "If you have not set up Search Console yet, do that today. An [SEO audit](/services/seo-audit) starts here for the same reason.",
         ],
@@ -621,7 +621,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "If you want the list built for you",
         paragraphs: [
-          "If you would rather have someone do the research and show you the list, that is what I do. [Book a free SEO audit](/contact) or [message me on WhatsApp](https://wa.me/923714972789) and I will look at your site and your Search Console data, then tell you plainly which ten keywords to build first.",
+          "If you would rather [have someone do the research](/blog/how-to-choose-seo-specialist) and show you the list, that is what I do. [Book a free SEO audit](/contact) or [message me on WhatsApp](https://wa.me/923714972789) and I will look at your site and your Search Console data, then tell you plainly which ten keywords to build first.",
         ],
       },
     ],
