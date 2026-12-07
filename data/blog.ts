@@ -428,7 +428,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
     title: "SEO for Small Businesses: A Practical Guide to Getting Found on Google",
     titleHighlight: "A Practical Guide to Getting Found on Google",
     excerpt:
-      "[SEO](/services/seo) for small businesses is simple: Google has to find your pages, understand what each one is about, and have a reason to show yours instead of the next result.",
+      "SEO for small businesses is simple: Google has to find your pages, understand what each one is about, and have a reason to show yours instead of the next result.",
     publishedAt: "2026-11-22",
     updatedAt: "2026-12-06",
     readingMinutes: 8,
