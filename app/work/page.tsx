@@ -33,6 +33,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@abdulrehman_tec",
+    creator: "@abdulrehman_tec",
     title: "SEO Case Studies Pakistan | Selected Work — Abdul Rehman",
     description: "Work and SEO case studies Pakistan: packaging e-commerce, property portals, web apps and business websites — each shipped and documented honestly.",
     images: [
