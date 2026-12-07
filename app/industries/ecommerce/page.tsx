@@ -7,7 +7,7 @@ import CtaBand from "@/components/sections/CtaBand";
 
 const TITLE = "Ecommerce SEO Services | Abdul Rehman";
 const DESCRIPTION =
-  "Ecommerce SEO services: SEO for E-commerce in Pakistan — product, category and technical optimisation that turns search into sales and orders.";
+  "Ecommerce SEO services: SEO for E-commerce in Pakistan — product, category and technical optimization that turns search into sales and orders.";
 const SLUG = "ecommerce";
 const NAME = "E-Commerce SEO";
 
@@ -66,7 +66,7 @@ const problems = [
 ];
 
 const deliverables = [
-  "Product page SEO Pakistan work starts with product and category page optimisation, with titles, descriptions and headings written for the way shoppers actually search.",
+  "Product page SEO Pakistan work starts with product and category page optimization, with titles, descriptions and headings written for the way shoppers actually search.",
   "Category page SEO for ecommerce starts with site structure and internal linking that guides search engines — and visitors — from a category to the right product in as few steps as possible.",
   "An ecommerce website SEO audit Pakistan stores start with: a technical review of crawl, indexing and faceted navigation, so duplicate and near-duplicate pages stop competing with each other.",
   "Ecommerce SEO audit services include product schema SEO for ecommerce and a review markup review, so listings can show price, availability and ratings where search engines support them.",
@@ -96,7 +96,7 @@ const processSteps = [
       "Structure, duplicate pages, speed and mobile issues are corrected — the work an ecommerce SEO agency does for Lahore stores — giving search engines a store they can crawl and trust.",
   },
   {
-    title: "Optimise what sells",
+    title: "Optimize what sells",
     description:
       "An ecommerce SEO consultant for small business rewrites product and category pages around real search demand — the practical answer to how to rank product pages on Google — starting with the lines that matter most.",
   },
