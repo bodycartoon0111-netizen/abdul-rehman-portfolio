@@ -1111,7 +1111,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Add schema where the page earns it",
         paragraphs: [
-          "Schema markup does not directly boost rankings, but it buys you richer results — FAQ answers, breadcrumbs, review stars — which raise click-through rates from the positions you already hold. Use FAQ schema only on a page that shows those questions and answers, Article schema on a blog post, and Product schema with price and availability only on a product page, then test the page in Google's Rich Results Test before you publish. The rule is simple: only mark up content that is visible on the page. Hidden or misleading markup is the fastest way to lose eligibility for rich results.",
+          "Schema markup does not directly boost rankings, but it buys you richer results — FAQ answers, breadcrumbs, review stars — which raise click-through rates from the positions you already hold. Use FAQ schema only on a page that shows those questions and answers, Article schema on a blog post, and Product schema with price and availability only on [a product page](/blog/seo-for-ecommerce-websites), then test the page in Google's Rich Results Test before you publish. The rule is simple: only mark up content that is visible on the page. Hidden or misleading markup is the fastest way to lose eligibility for rich results.",
         ],
       },
       {
