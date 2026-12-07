@@ -44,6 +44,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     },
     twitter: {
       card: "summary_large_image",
+      site: "@abdulrehman_tec",
+      creator: "@abdulrehman_tec",
       title: detail.metaTitle,
       description: detail.metaDescription,
       images: [
