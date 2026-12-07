@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { faqs } from "@/data/faqs";
-import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd, buildLocalBusinessJsonLd } from "@/lib/seo";
+import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd, buildFaqPageJsonLd, buildLocalBusinessJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import Breadcrumbs from "@/components/sections/Breadcrumbs";
 import ContactForm from "@/components/forms/ContactForm";
@@ -59,6 +59,7 @@ export default function ContactPage() {
           { name: "Contact", path: "/contact" },
         ])}
       /> <JsonLd data={buildLocalBusinessJsonLd("/contact")} />
+      <JsonLd data={buildFaqPageJsonLd(faqs.map((f) => ({ question: f.q, answer: f.a })))} />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Contact" }]} />
 
       <header className="mt-8 max-w-3xl">
