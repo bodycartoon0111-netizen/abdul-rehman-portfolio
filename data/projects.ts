@@ -60,7 +60,6 @@ export const projects: Project[] = [
     slug: "avexent",
     logo: "/images/projects/avexent.png",
     name: "Avexent",
-    url: "https://avexent.com",
     tagline: "AI digital marketing agency website.",
     industry: "Agency",
     challenge:
@@ -69,7 +68,7 @@ export const projects: Project[] = [
       "I designed and built a service-led website with sharp positioning for each offering, conversion-focused page structure, and technical SEO foundations under everything.",
     services: ["Web Development", "AI Automation"],
     technologies: ["Next.js", "React", "Tailwind CSS", "SEO"],
-    outcome: "Live and operating — positioning the agency's AI and growth services.",
+    outcome: "Positioning the agency's AI and growth services.",
     relatedServices: ["web-development", "ai-automation", "performance-marketing"],
   },
   {
