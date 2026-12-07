@@ -57,7 +57,7 @@ export default function HomePage() {
                             <div><h1 className="mt-4 max-w-3xl text-balance text-5xl font-extrabold leading-[1.05] tracking-tight text-ink">
                                 Freelance SEO Specialist
               </h1>
-                                <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-lg">I&apos;m a freelance SEO specialist. I help businesses grow worldwide with SEO, Google &amp; Meta Ads, websites, apps and AI automation — one person, from plan to results.
+                                <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-lg">I&apos;m Abdul Rehman, a freelance SEO specialist. I help businesses grow worldwide with SEO, Google &amp; Meta Ads, websites, apps and AI automation — one person from plan to results. That means one person plans your SEO, runs your ads, builds your website or app, and sets up the AI automation that keeps it all working.
                         
                             </p>
                             <div className="mt-5 flex flex-wrap items-center gap-3">
