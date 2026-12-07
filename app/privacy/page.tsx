@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Breadcrumbs from "@/components/sections/Breadcrumbs";
-import { absoluteUrl, BRAND_NAME } from "@/lib/seo";
+import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
   title: { absolute: "Privacy Policy | Abdul Rehman SEO Consultant Lahore" },
@@ -42,6 +43,12 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
+        <JsonLd
+            data={buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Privacy Policy", path: "/privacy" },
+          ])}
+      />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Privacy Policy" }]} />
       <h1 className="mt-8 text-4xl font-bold tracking-tight text-neutral-900">Privacy Policy</h1>
       <p className="mt-2 text-sm text-neutral-600">Last updated: October 2026</p>
