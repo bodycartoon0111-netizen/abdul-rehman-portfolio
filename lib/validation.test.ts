@@ -8,7 +8,7 @@ const validInput = {
   company: "Example Ltd",
   website: "https://example.com",
   service: "seo",
-  budget: "$1–3k",
+  budget: "Medium",
   message: "We need help ranking our online store on Google. Please send a proposal.",
   company_website: "",
 };
