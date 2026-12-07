@@ -2206,7 +2206,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "The most common Google Maps listing mistakes",
         paragraphs: [
-          "A customer searches for what you do, your competitor shows up in Maps, and you don't. Nine times out of ten, the reason is not that Google dislikes your business. It is one of the common Google Maps listing mistakes in this article — a wrong category, details that don't match anywhere else, no photos, unanswered reviews, a duplicate profile, or a profile that was never verified. Each fix is small. Together, they decide whether a customer in your area finds you or the business down the road.",
+          "The mistakes that cost you Maps customers are fixable: a wrong category, mismatched details, no photos, unanswered reviews, a duplicate profile, or a profile that was never verified. Fix them one at a time, starting with the category and your name, address, and phone number — and the customer in your area finds you, not the business down the road.",
           "I check Business Profiles as part of my [local SEO](/services/local-seo) work, and I see the same mistakes in every trade — clinics, restaurants, workshops, agencies, shops. None of them needs a big budget to fix. Work through them one at a time, starting with the category and your name, address, and phone number.",
         ],
       },
