@@ -35,15 +35,15 @@ export const services: Service[] = [
     faqs: [
       {
         q: "How long does SEO take to work?",
-        a: "Most sites see meaningful movement in three to six months. SEO compounds — early work on technical health and content keeps paying long after it's done. If you are asking does SEO work for small business, the honest answer is yes — when the site, the content and the local signals all point the same way, and you give it a few months.",
+        a: "Most sites see meaningful movement in three to six months. SEO compounds — early work on technical health and content keeps paying long after it's done. If you are asking whether SEO works for a small business, the honest answer is yes — when the site, the content and the local signals all point the same way, and you give it a few months.",
       },
       {
         q: "Do you guarantee first-page rankings?",
-        a: "No, and you should be skeptical of anyone who does. Rankings depend on competition and search engines I don't control. What I guarantee is transparent work and honest reporting of what's happening. If you are working out how to choose SEO services in Lahore, start with that honesty: ask what is tracked, and what is guaranteed. The same honesty applies if you ask what does an SEO service include: the audit, the fixes, the content and the reporting — and a plain answer when something is not working.",
+        a: "No, and you should be skeptical of anyone who does. Rankings depend on competition and search engines I don't control. What I do promise is transparent work and honest reporting of what's happening. If you are working out how to choose SEO services in Lahore, start with that honesty: ask what is tracked, and how it is reported. The same honesty applies if you ask what does an SEO service include: the audit, the fixes, the content and the reporting — and a plain answer when something is not working.",
       },
       {
         q: "Will my website need changes?",
-        a: "Almost certainly — technical fixes and content improvements are where most SEO gains come from. I'll explain every change and why it matters before anything goes live. And if you are wondering how do I know if SEO is working, look at enquiries and calls from search, not just positions — I report those numbers plainly every month.",
+        a: "Almost certainly — technical fixes and content improvements are where most SEO gains come from. I'll explain every change and why it matters before anything goes live. And if you are wondering how to tell whether SEO is working, look at enquiries and calls from search, not just positions — I report those numbers plainly every month.",
       },
     ],
   },
@@ -74,15 +74,15 @@ export const services: Service[] = [
       "Clinics and dentists, restaurants and cafes, salons, shops, plumbers, electricians, lawyers, schools and coaching centres, estate agents and home-service businesses that take customers in person or visit them at home. It is local SEO for small business Lahore owners who serve a neighbourhood, not a country. That is local SEO services for small business work: profile, website and reviews, done by one person. It fits a business in DHA, Gulberg, Johar Town, Model Town, Bahria Town, Wapda Town, Cantt or Faisal Town, and it works the same way for businesses in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan that serve customers in a specific area. — local SEO services in Lahore Pakistan businesses use when their customers are nearby. The same work fits businesses across the country — local SEO services in Pakistan for shops and clinics that serve customers in one city, not the whole country.",
     faqs: [
       {
-        q: "How long does SEO take to work?",
+        q: "How long does local SEO take to work?",
         a: "I look at local work on the map first, not the website rankings. Once your profile is complete, your details match everywhere, and reviews start coming in steadily, I usually see calls and direction requests pick up within a few months. The map trusts a profile that stays active, so I keep posting, replying to reviews, and tidying the details every month instead of treating it as a one-off job.",
       },
       {
-        q: "Do you guarantee first-page rankings?",
+        q: "Do you guarantee the top spot on the map?",
         a: "I don't. Nobody can promise you the top of the map, because Google weighs your profile against every other business nearby, and that changes every week. What I do promise is straight reporting: I show you the calls, direction requests, and profile views your listing brings in, so you can see for yourself whether the work is paying. If a local business wants the top spot, I show them what the strongest listing nearby is doing that they are not, and I work through that gap with them.",
       },
       {
-        q: "Will my website need changes?",
+        q: "Will my website need changes for local SEO?",
         a: "Often, yes — but only the pages that help the map listing. I add the areas you serve, written the way customers nearby actually search, and I make sure your name, phone, and hours match the profile exactly. I explain each change first, and nothing goes live without you knowing why it is there.",
       },
     ],
