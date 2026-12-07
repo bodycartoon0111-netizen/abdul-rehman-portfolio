@@ -1503,7 +1503,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Content habits that keep rankings",
         paragraphs: [
-          "WordPress makes publishing easy, and that is where most sites quietly decay. Old posts go stale, links break, and pages that once ranked slip because nobody looked at them for two years.",
+          "[WordPress makes publishing easy](/services/wordpress), and that is where most sites quietly decay. Old posts go stale, links break, and pages that once ranked slip because nobody looked at them for two years.",
           "I keep four habits. First, update the pages that already rank before writing new ones. A post from two years ago with outdated screenshots and dead links will lose to a fresher competitor. Second, fix broken links when you find them, and redirect any URL you change — a 301 redirect from the old URL to the new one, not a dead end. Third, publish steadily rather than in bursts. One good post a month for a year builds more than ten posts in a week followed by silence. Fourth, check Search Console once a month: which pages bring clicks, which searches bring them, and which pages Google is struggling to index.",
         ],
       },
