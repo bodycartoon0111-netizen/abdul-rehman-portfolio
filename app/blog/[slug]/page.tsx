@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, getPostSlugs, blogPosts } from "@/data/blog";
-import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd, buildPersonJsonLd } from "@/lib/seo";
+import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd, buildFaqPageJsonLd, buildPersonJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import Breadcrumbs from "@/components/sections/Breadcrumbs";
 const CtaBand = dynamic(() => import("@/components/sections/CtaBand"));
@@ -111,7 +111,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
   const articleLd = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     "@id": pageUrl,
     headline: post.title,
     description: post.metaDescription,
@@ -130,10 +130,37 @@ export default async function BlogPostPage({ params }: PageProps) {
     { name: post.title, path: `/blog/${post.slug}` },
   ]);
 
+  // Blog-post FAQ sections are stored as one section headed
+  // "Frequently asked questions" whose paragraphs alternate
+  // "Q: "... / "A: "... strings. Find it by heading — it is not
+  // always the last section. Markdown links in answers are stripped
+  // to plain text before emitting JSON-LD.
+  const stripFaqMarkdown = (text: string) =>
+      text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+  const faqSection = post.sections.find(
+    (section) => section.heading === "Frequently asked questions",
+    );
+  const faqEntries: Array<{ question: string; answer: string }> = [];
+  if (faqSection) {
+    for (let i = 0; i + 1 < faqSection.paragraphs.length; i += 2) {
+      const question = faqSection.paragraphs[i];
+      const answer = faqSection.paragraphs[i + 1];
+      if (question.startsWith("Q: ") && answer.startsWith("A: ")) {
+        faqEntries.push({
+          question: stripFaqMarkdown(question.slice(3).trim()),
+          answer: stripFaqMarkdown(answer.slice(3).trim()),
+        });
+      }
+    }
+  }
+  const faqLd =
+      faqEntries.length > 0 ? buildFaqPageJsonLd(faqEntries) : null;
+
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
       <JsonLd data={articleLd} />
       <JsonLd data={breadcrumbLd} />
+      {faqLd && <JsonLd data={faqLd} />}
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
