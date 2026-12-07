@@ -286,7 +286,7 @@ export function buildOfferCatalogJsonLd(
 
 /** Blog hub — a Blog with an ItemList of all blog posts. */
 export function buildBlogJsonLd(
-  posts: Array<{ slug: string; title: string }>,
+  posts: Array<{ slug: string; title: string; publishedAt?: string; updatedAt?: string }>,
 ): Record<string, unknown> {
   return {
     ...baseContext(),
@@ -314,6 +314,8 @@ export function buildBlogJsonLd(
           url: absoluteUrl(`/blog/${post.slug}`),
           headline: post.title,
           name: post.title,
+          ...(post.publishedAt ? { datePublished: post.publishedAt } : {}),
+          ...(post.updatedAt ? { dateModified: post.updatedAt } : {}),
         },
       })),
     },
