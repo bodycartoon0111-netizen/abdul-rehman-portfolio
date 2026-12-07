@@ -116,6 +116,7 @@ export function buildPersonJsonLd(): Record<string, unknown> {
     "@type": "Person",
     name: BRAND_NAME,
     url: absoluteUrl("/"),
+    image: absoluteUrl("/images/abdul-rehman.webp"),
     email: BRAND_EMAIL,
     jobTitle: "SEO Specialist & Full-Stack Web Developer",
     description: TAGLINE,
