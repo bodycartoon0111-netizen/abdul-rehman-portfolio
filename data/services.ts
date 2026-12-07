@@ -22,6 +22,7 @@ export const services: Service[] = [
       { text: "Internal linking architecture", href: "/services/technical-seo" },
       { text: "Local SEO and Google Business Profile setup", href: "/services/local-seo" },
       { text: "Plain-language monthly reporting" },
+      { text: "SEO pricing explained — retainer vs one-time, and how to tell a fair quote", href: "/blog/seo-services-cost-guide" },
     ],
     technologies: [
       "Google Search Console",
