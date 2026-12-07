@@ -33,6 +33,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@abdulrehman_tec",
+    creator: "@abdulrehman_tec",
     title: "Contact SEO Consultant Lahore, Pakistan | Abdul Rehman",
     description: "Contact SEO consultant Lahore for SEO, Google & Meta Ads, websites or AI automation. Every message gets a reply within one business day.",
     images: [
