@@ -103,7 +103,7 @@ export const services: Service[] = [
       { text: "Keyword research and negative-list management — the unglamorous work a PPC expert Lahore businesses rely on me for every week", href: "/services/keyword-research" },
       { text: "Ad copy and asset testing program — written by a Google Ads consultant Pakistan advertisers brief directly, and tested the way the best PPC consultant would: against revenue, not clicks" },
       { text: "Landing page recommendations, with the reasoning behind each one — part of Google Ads PPC management Lahore clients can follow", href: "/services/web-development" },
-      { text: "Bid and budget strategy from a Google Ads expert Lahore businesses deal with directly" },
+      { text: "Bid and budget strategy from a Google Ads expert Lahore businesses deal with directly", href: "/blog/google-ads-budget-guide" },
       { text: "Bi-weekly optimization and reporting from a freelance Google Ads consultant Lahore clients deal with directly, and a PPC expert in Lahore you can ask about any number in the report" },
     ],
     technologies: [
