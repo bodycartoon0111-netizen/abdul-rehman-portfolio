@@ -114,6 +114,7 @@ export function buildPersonJsonLd(): Record<string, unknown> {
   return {
     ...baseContext(),
     "@type": "Person",
+    "@id": absoluteUrl("/#person"),
     name: BRAND_NAME,
     url: absoluteUrl("/"),
     image: absoluteUrl("/images/abdul-rehman.webp"),
