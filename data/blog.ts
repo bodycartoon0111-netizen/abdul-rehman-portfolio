@@ -2499,12 +2499,6 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
         ],
       },
       {
-        heading: "About the author",
-        paragraphs: [
-          "Abdul Rehman is a freelance SEO specialist based in Lahore, working with clients worldwide. He helps businesses grow with SEO, Google and Meta Ads, websites, and AI automation. He works in five steps — Discover, Strategy, Build, Launch, Optimize — and checks every site in Google Search Console, GA4 and Screaming Frog. He won't promise page-one rankings — anyone who guarantees that is selling something. Consultations are available in English and Roman Urdu."
-        ],
-      },
-      {
         heading: "Frequently asked questions",
         paragraphs: [
           "Q: How long does real estate SEO take?",
