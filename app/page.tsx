@@ -62,7 +62,7 @@ export default function HomePage() {
                             </p>
                             <div className="mt-5 flex flex-wrap items-center gap-3">
                 <Link
-                  href="/contact"
+                  href="/contact" prefetch={false}
                   className="group inline-flex items-center gap-2 rounded-full bg-pine px-7 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-white transition-transform hover:scale-[1.03]"
                 >
                   Get a Free SEO Audit
