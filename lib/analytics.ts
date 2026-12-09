@@ -43,6 +43,12 @@ export function trackEvent(
       window.gtag("event", name, params);
       return;
     }
+    // gtag stub not loaded yet: queue the event so gtag.js picks it up
+    // when it loads, instead of dropping it silently.
+    if (typeof window !== "undefined") {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(["event", name, params]);
+    }
     // Fallback: only log in development so production stays silent.
     if (process.env.NODE_ENV === "development") {
       console.debug(`[analytics] ${name}`, params);
