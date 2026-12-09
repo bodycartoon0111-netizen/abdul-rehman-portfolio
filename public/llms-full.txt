@@ -89,4 +89,4 @@
 
 ## Full page list
 
-- [Sitemap (63 URLs)](https://abdulrehmantech.com/sitemap.xml)
+- [Sitemap (64 URLs)](https://abdulrehmantech.com/sitemap.xml)
