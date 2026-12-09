@@ -14,10 +14,10 @@ import {
 } from "@/lib/seo";
 import { HeroVisual } from "@/components/hero/HeroVisual";
 import TrustStrip from "@/components/sections/TrustStrip";
-import ValueProps from "@/components/sections/ValueProps";
+const ValueProps = dynamic(() => import("@/components/sections/ValueProps"));
 const ServicesExplorer = dynamic(() => import("@/components/sections/ServicesExplorer"));
 const SelectedWork = dynamic(() => import("@/components/sections/SelectedWork"));
-import IndustryExplorer from "@/components/sections/IndustryExplorer";
+const IndustryExplorer = dynamic(() => import("@/components/sections/IndustryExplorer"));
 const ProcessSection = dynamic(() => import("@/components/sections/ProcessSection"));
 import ProofSection from "@/components/sections/ProofSection";
 import CredentialsBlock from "@/components/sections/CredentialsBlock";
