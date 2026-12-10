@@ -9,7 +9,7 @@ export const services: Service[] = [
     slug: "seo",
     name: "SEO",
     tagline: "Get found on Google by customers who are ready to buy.",
-    description: "Technical audits, on-page optimization, local SEO and content that ranks in Lahore and across Pakistan.",
+    description: "I handle the technical audits, on-page fixes, local SEO and content that get your site found — in Lahore and across Pakistan.",
     problem:
       "SEO is the work that gets your site found when customers search for what you do. I handle it myself — technical audits, on-page fixes, local SEO and content — for businesses in Lahore and across Pakistan, on WordPress and Shopify. Your site ranks for the searches your customers type, and the enquiries that follow are the measure of it.",
     solution:
@@ -53,7 +53,7 @@ export const services: Service[] = [
     slug: "local-seo",
     name: "Local SEO",
     tagline: "Get found on Google Maps by customers near you in Lahore.",
-    description: "Google Business Profile setup and optimization, Maps ranking, local keywords, reviews and NAP consistency for Lahore businesses.",
+    description: "I set up and optimize your Google Business Profile, work on your Maps ranking and local keywords, and keep your reviews and NAP details consistent — for Lahore businesses.",
     problem:
       "Local SEO puts your business on the map when someone nearby searches for what you do. A half-finished profile, mismatched details or few recent reviews sends that customer to the next listing. I do the work myself for clinics, restaurants, salons, shops and trades across DHA, Gulberg, Johar Town, Model Town, Bahria Town, Wapda Town, Cantt and Faisal Town.",
     solution:
@@ -222,7 +222,7 @@ export const services: Service[] = [
   {
     slug: "app-development",
     name: "App Development",
-    tagline: "iOS app development services and Android app development services — from idea to App Store.",
+    tagline: "One codebase, both phones — from idea to App Store.",
     description: "You deal with me from scoping to store submission, and I build one codebase that ships to both phones, so you pay for one build instead of two.",
     problem:
       "App ideas stall when agencies quote enterprise prices or deliver code nobody can maintain. As a freelance developer I build one codebase, one person, and a scope you can afford to finish — for startups and small business owners. Ask how long it takes and I will answer straight after scoping, because a rushed date helps no one.",
@@ -351,7 +351,7 @@ export const services: Service[] = [
     slug: "shopify",
     name: "Shopify",
     tagline: "High-converting Shopify stores, built to sell.",
-    description: "Shopify store development Pakistan: conversion-tuned Shopify stores with a fast custom theme, checkout optimization and pixel tracking.",
+    description: "Conversion-tuned Shopify stores with a fast custom theme, checkout optimization and pixel tracking — built for Pakistan.",
     problem:
       "Generic themes and app overload make stores slow and same-looking. Checkout friction, weak product pages and blind tracking kill sales you earned. I look at the store with you, find what is costing sales, and fix the funnel, not just the theme. You deal with me directly from the first call to launch — small business, startup, or ecommerce brand.",
     solution:
@@ -393,8 +393,8 @@ export const services: Service[] = [
   {
     slug: "performance-marketing",
     name: "Performance Marketing",
-    tagline: "Ecommerce performance marketing services — full-funnel paid growth across Google, Meta, and beyond, managed as one P&L.",
-    description: "A Performance marketing agency Pakistan brands can reach directly: Google and Meta managed as one P&L, with unified tracking, shared creative learnings and plain-language reporting.",
+    tagline: "Full-funnel paid growth across Google, Meta, and beyond — managed as one P&L.",
+    description: "Google and Meta managed as one P&L, with unified tracking, shared creative learnings and plain-language reporting — one person you can reach directly.",
     problem:
       "Performance marketing should report profit, not channel ROAS: Google reports a ROAS, Meta reports a ROAS, and nobody reports profit. I run it in Lahore, Karachi and Islamabad as one owner, one P&L — one person accountable for every rupee of ad spend, treating your budget like my own money. The question I answer is simple: did it make money?",
     solution:
