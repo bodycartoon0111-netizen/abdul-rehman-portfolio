@@ -37,6 +37,17 @@ export const defaultMetadata: Metadata = {
     template: "Abdul Rehman — %s",
   },
   description: TAGLINE,
+    keywords: [
+      "Freelance SEO Specialist",
+      "SEO Services in Lahore",
+      "SEO Expert Pakistan",
+      "Digital Marketing Pakistan",
+      "Google Ads Pakistan",
+      "Meta Ads Pakistan",
+      "Web Development Lahore",
+      "AI Automation Pakistan",
+      ], 
+  robots: { index: true, follow: true },
   authors: [{ name: BRAND_NAME }],
   creator: BRAND_NAME,
   openGraph: {
@@ -84,6 +95,17 @@ export function pageMetadata(
   return {
     title,
     description,
+        robots: { index: true, follow: true },
+    keywords: [
+      "Freelance SEO Specialist",
+      "SEO Services in Lahore", 
+      "SEO Expert Pakistan",
+      "Digital Marketing Pakistan",
+      "Google Ads Pakistan",
+      "Meta Ads Pakistan",
+      "Web Development Lahore",
+      "AI Automation Pakistan",
+    ],
     alternates: { canonical: url },
     openGraph: { type: "website",
       siteName: BRAND_NAME,
@@ -143,7 +165,12 @@ export function buildWebsiteJsonLd(): Record<string, unknown> {
     url: absoluteUrl("/"),
     description: TAGLINE,
     inLanguage: "en",
-    publisher: buildPersonJsonLd(),
+        publisher: {
+          "@type": "Organization",
+          "@id": absoluteUrl("/#organization"),
+          name: "AbdulRehman Tech",
+          url: absoluteUrl("/"),
+        },
         };
 }
 
