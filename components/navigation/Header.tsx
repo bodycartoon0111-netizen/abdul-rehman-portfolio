@@ -39,7 +39,7 @@ export function Header() {
         <nav
           aria-label="Primary"
           className={cn(
-            "flex w-full max-w-5xl items-center justify-between gap-4 rounded-pill border bg-white/80 backdrop-blur-xl",
+            "flex w-full max-w-5xl items-center justify-between gap-4 rounded-pill border bg-white",
             "transition-[padding,box-shadow,border-color,background-color] duration-[var(--duration-base)] ease-[var(--ease-out-soft)]",
             scrolled
               ? "border-line py-2.5 pl-5 pr-2.5 shadow-[var(--shadow-soft)]"
