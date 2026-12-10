@@ -217,6 +217,7 @@ export function buildLocalBusinessJsonLd(
   return {
     ...baseContext(),
     "@type": ["LocalBusiness", "ProfessionalService"],
+    "@id": absoluteUrl("/#local-business"),
     name: "Abdul Rehman — Digital Growth Services",
         description: TAGLINE,
     url: absoluteUrl(pagePath),
