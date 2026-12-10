@@ -88,7 +88,26 @@ export default async function ServiceDetailPage({ params }: PageProps) {
   const relatedProjects = projects.filter(
     (p) => p.relatedServices.includes(slug) || p.services.includes(slug)
   );
-  const otherServices = services.filter((s) => s.slug !== slug).slice(0, 3); const relatedPost = slug === "local-seo" ? { href: "/blog/local-vs-national-vs-international-seo", label: "Local SEO vs National SEO vs International SEO: What Does Your Business Need?" } : slug === "ai-automation" ? { href: "/blog/ai-automation-small-businesses", label: "AI Automation for Small Business: How It Can Save Time and Operating Costs" } : { href: "/blog/technical-seo-checklist-for-websites", label: "Technical SEO Checklist: 30 Things Every Website Should Get Right" };
+  const otherServices = services.filter((s) => s.slug !== slug).slice(0, 3); const relatedPost =
+    slug === "local-seo"
+      ? { href: "/blog/local-vs-national-vs-international-seo", label: "Local SEO vs National SEO vs International SEO: What Does Your Business Need?" }
+      : slug === "ai-automation"
+        ? { href: "/blog/ai-automation-small-businesses", label: "AI Automation for Small Business: How It Can Save Time and Operating Costs" }
+        : slug === "seo"
+          ? { href: "/blog/how-to-choose-seo-specialist", label: "How to Choose an SEO Specialist for Your Business" }
+          : slug === "google-ads"
+            ? { href: "/blog/google-ads-budget-guide", label: "How Much to Spend on Google Ads: A Practical Budget Guide" }
+            : slug === "meta-ads"
+              ? { href: "/blog/google-ads-vs-meta-ads", label: "Google Ads vs Meta Ads: Which Platform Is Better for Your Business?" }
+              : slug === "web-development"
+                ? { href: "/blog/seo-friendly-website", label: "How to Build an SEO-Friendly Website From Day One" }
+                : slug === "wordpress"
+                  ? { href: "/blog/wordpress-seo", label: "WordPress SEO: The Complete Optimization Checklist for Business Websites" }
+                  : slug === "shopify"
+                    ? { href: "/blog/shopify-seo", label: "Shopify SEO: How to Get More Organic Traffic Without Paying for Every Click" }
+                    : slug === "performance-marketing"
+                      ? { href: "/blog/performance-marketing", label: "Performance Marketing: Ads That Pay Back" }
+                      : { href: "/blog/technical-seo-checklist-for-websites", label: "Technical SEO Checklist: 30 Things Every Website Should Get Right" };
 
   return (
     <main className="mx-auto max-w-6xl px-6 py-10">
