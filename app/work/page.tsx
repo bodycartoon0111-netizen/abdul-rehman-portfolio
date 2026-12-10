@@ -88,15 +88,15 @@ export default function WorkPage() {
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">Every project shipped. Every one documented honestly.</p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
           A selection of projects across Pakistan and beyond — each one shipped, each one
-          documented honestly — SEO success stories small business owners can check, and digital marketing success stories beside them. Open a case study to see the challenge, the strategy, and the
-          decisions behind the build. I write these up as SEO project case studies, and I keep a digital marketing results portfolio here too. This page is my SEO portfolio — my freelance SEO portfolio and freelance digital marketing portfolio in one place — with SEO case studies, digital marketing case studies and freelance SEO case studies, including a web design case study. I also keep web development project examples and digital marketing project examples here — a freelance web developer portfolio as well as an SEO one. I keep the same work as my digital marketing portfolio and web development portfolio, so one page covers the lot. These are real projects from my{" "}
+          documented honestly. Open a case study to see the challenge, the strategy, and the
+          decisions behind the build. I write each one up the same way: the problem I was given, what I tried, and what happened next. These are real projects from my{" "}
           <Link
             href="/services"
             className="font-semibold text-neutral-900 underline decoration-neutral-300 underline-offset-2 transition hover:decoration-neutral-900"
           >
             digital marketing services
           </Link>
-          : packaging e-commerce, a property portal, web apps and business websites — SEO case study examples, digital marketing case study examples, website case studies and web development case studies, including an ecommerce SEO case study. They are SEO work examples, website portfolio examples and SEO portfolio examples in my own words, showing what I actually did. The set includes an ecommerce website case study among them, so you can compare the work side by side. Want the
+          : packaging e-commerce, a property portal, web apps and business websites. Each one shows what I actually did, in my own words, so you can compare the work side by side. Want the
           same thinking on your project?{" "}
           <Link
             href="/contact"
