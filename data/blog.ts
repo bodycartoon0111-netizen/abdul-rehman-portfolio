@@ -2834,7 +2834,286 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
           "Q: Should I hire a freelancer or an agency in Pakistan?",
           "A: It depends on the size of the job. A freelancer fits a small local business, at PKR 40,000 to PKR 80,000 a month. A small agency fits a business that needs a team — steady content, many pages, more than one city — at PKR 80,000 to PKR 150,000 a month. A specialist agency fits competitive markets and larger sites, at PKR 150,000 to PKR 300,000 a month. Match the provider to the job.",
           "Q: What does local SEO cost in Pakistan?",
-          "A: Local SEO starts from around PKR 25,000 a month. That covers what matters most for a business serving customers in one area: the Google Business Profile, accurate business details everywhere they appear, and genuine reviews. For many small businesses, this is the right place to start — it is where the fastest wins live.",
+          "A: Local SEO starts from around PKR 25,000 a month. That covers what matters most for a business serving customers in one area: the Google Business Profile, accurate business details everywhere they appear, and genuine reviews. For many small businesses, this is the right place to start — it is where the fastest wins           "A: Local SEO starts from around PKR 25,000 a month. That covers what matters most for a business serving customers in one area: the Google Business Profile, accurate business details everywhere they appear, and genuine reviews. For many small businesses, this is the right place to start — it is where the fastest wins live.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "why-i-stopped-counting-backlinks",
+    image: "/images/blog/blog-why-i-stopped-counting-backlinks.jpg",
+    title: "Why I Stopped Counting Backlinks and Started Watching Mentions",
+    excerpt:
+      "I checked 1,447 supposed backlinks to my own site. Only 11 were real dofollow links. Here is what actually moves visibility now — and what I do instead.",
+    publishedAt: "2026-12-10",
+    readingMinutes: 9,
+    tags: ["SEO", "Link Building", "AI Search"],
+    category: "SEO",
+    sample: false,
+    metaTitle: "Why I Stopped Counting Backlinks | Abdul Rehman",
+    metaDescription:
+      "I checked 1,447 supposed backlinks to my own site. Only 11 were real dofollow links. Here is what actually moves visibility now — and what I do instead.",
+    sections: [
+      {
+        heading: "1. The number I believed",
+        paragraphs: [
+          "A few weeks ago I told myself I had built 150 backlinks to my own site. I had a sheet to prove it. Rows and rows of domains, about 1,447 of them, collected over months of profile signups and directory submissions. The sheet looked like work. It looked like progress.",
+          "Then I asked a simple question: how many of these are actual links?",
+          "Not mentions. Not a profile that exists somewhere. A real `<a>` tag, on a real page, pointing at my site, that a search engine can follow. I ran the check on 7 December 2026, and the answer embarrassed me. It also changed how I think about off-page SEO, which is why I am writing this down instead of building another 150 rows.",
+        ],
+      },
+      {
+        heading: "2. What the audit actually found",
+        paragraphs: [
+          "The sheet had about 1,447 domain rows. Only 197 of them even had a URL written in. Of those, 184 were unique. I checked each one live. 110 loaded. 74 were dead or errored.",
+          "Then the part that mattered: only 21 pages had a real link to my site. 11 dofollow, 10 nofollow. Every single one of the 21 was a profile page — the kind of page a directory creates when you sign up. Fifteen more pages mentioned my domain as plain text, with no link at all. The free guest-post tab had 4 URLs out of 99 that were real. The paid guest-post tab had 0 out of 100.",
+          "So the honest count was 11 dofollow profile links. Not 150. Google Search Console said the same thing in its own way: external links total, zero, in the Links report that week. My sheet said 150. Reality said 11, and all 11 were the weakest kind of link there is.",
+          "I had spent months collecting rows. I had not built authority. There is a difference, and the difference cost me months.",
+        ],
+      },
+      {
+        heading: "3. Why a profile link barely counts",
+        paragraphs: [
+          "A profile link is a link, technically. It sits on a page that exists. But think about what that page is. It is a user profile on a directory or a forum, one of thousands, with no content, no visitors, and no reason for anyone to link to it. It passes almost nothing.",
+          "Search engines have known this for years. A link from a page nobody reads, on a site that hands out the same link to everyone who signs up, is the weakest signal in the book. Eleven of them did not move my rankings. My site sat at 16 clicks in 28 days while I believed I had 150 links working for me.",
+          "The other thing a profile link does not do: it does not put my name in front of a person. Nobody finds a freelancer through a directory profile. Nobody reads a profile page and decides to hire someone. The link was built for a crawler, and the crawler barely noticed it. That is the whole problem with counting links instead of counting attention.",
+        ],
+      },
+      {
+        heading: "4. What changed while I was counting",
+        paragraphs: [
+          "While I was adding rows to a sheet, search changed under me. AI answers now sit on top of a large share of searches, and they do not work like the old ten blue links. An AI answer names brands. It cites pages that support what it says. And the thing that decides whether your brand gets named is, increasingly, whether the web already talks about you — not how many profile links you collected.",
+          "Ahrefs ran the numbers on 75,000 brands in May 2025. Branded web mentions correlated with AI Overview visibility at 0.664. Branded anchor text came in at 0.527. Backlinks sat at 0.218. Read that again: a mention of your brand on someone else's page was about three times as strongly linked to showing up in AI answers as a backlink was.",
+          "This is not a theory about the future. It is already how the December 2026 search picture looks. Google shipped a spam update on 8 December 2026, and a core update was announced for December but had not started when I checked on 9 December. The direction of both is the same: real content, real reputation, real mentions. The profile-link game was already weak. The AI layer made it weaker, because an AI answer cannot cite a profile page that says nothing.",
+          "I also learned something from my own Search Console that week. The new generative AI report, which started showing clicks from AI Overviews and AI Mode on 1 December, is the first place a small site owner can see whether AI answers send them anything at all. I checked mine. The numbers were small, and I wrote about what [AI search actually looks like from the inside](/blog/ai-search-vs-google-search) rather than guessing. The point is the same: the scoreboard moved, and I was still playing the old game.",
+        ],
+      },
+      {
+        heading: "5. Where mentions actually come from",
+        paragraphs: [
+          "If mentions matter more than links now, the next question is where they come from. AirOps looked at 21,311 brand mentions across GPT-5, Claude Sonnet 4.5 and Perplexity Sonar in October 2025. 85% of the mentions in AI answers came from sites the brand does not own. Nearly 90% of those came from listicles, comparisons, or reviews.",
+          "Say it plainly: AI answers mostly repeat what other people wrote about you. A list that ranks the best options in your field. A comparison of two tools. A review someone wrote. Your own website is the last place the answer looks. That is uncomfortable if you spent your time on your own site and your own profiles. It is also a clear instruction: get named, by other people, in real articles.",
+          "Digital PR is now the top-rated link tactic among working SEOs for exactly this reason. In a survey of 518 SEO professionals, 48.6% picked digital PR first. Not directories. Not bulk outreach. Real stories, real data, real articles that other sites want to reference. A mention in one good article does more for AI visibility than a hundred profile links, because the mention is the thing the AI can actually use.",
+        ],
+      },
+      {
+        heading: "6. What I do instead now",
+        paragraphs: [
+          "I stopped adding rows to the sheet. Here is what replaced it.",
+          "First, guest-post articles. Not profile links — full articles, on real blogs, about things I actually know. I approved a first-ten plan for my own site: BloggingCage first, with a 2,741-word article on SEO for SaaS startups, then Simplilearn, with a 972-word piece on AI automation for small businesses. One link in the body, one in the author bio. The article has to be worth reading on its own, or the mention is worthless. That is the whole test.",
+          "Second, I write from my own numbers. This post is an example. The audit numbers above are mine, from my own sheet, checked live. A survey from Ahrefs or AirOps gives a claim its spine. My own numbers give it a voice nobody else can copy. When I wrote about [what SEO services actually cost in Pakistan](/blog/seo-services-cost-pakistan), I did the same thing — published market bands, labelled as market bands, not my rates, not a guess. Real numbers beat clever phrases every time.",
+          "Third, I check before I count. Every link I build or buy into gets three questions: does the page load, does the link exist in the HTML, and does the page actually mention my brand in a sentence a person would read? If the answer to any of the three is no, it is not a link. It is a row in a sheet.",
+          "None of this is fast. A real article takes a day. A profile signup takes a minute. That is why the sheet filled up and the rankings did not move. The fast work was the worthless work.",
+        ],
+      },
+      {
+        heading: "7. How I check a link before I count it",
+        paragraphs: [
+          "This is the routine now, and it takes five minutes per link. It would have saved me months if I had done it from the start.",
+          "Open the page. Not the domain — the exact URL. If it does not load, the link does not exist. Then look at the page source and search for your domain. If it appears only as plain text, with no `<a>` tag around it, it is a mention, not a link. Count it as a mention — mentions have value now, as Section 4 showed — but do not count it as a backlink. Then read the page. If it is a profile with a username and nothing else, note it as a profile link and move on. It is the weakest kind.",
+          "Then check whether the page itself has any standing. Does it rank for anything? Does anyone link to it? A link from a page with no authority passes almost no authority. You do not need a paid tool for this. Search the page's title in Google. If it does not show up anywhere, neither will your link.",
+          "I run this on my own work now. My [off-page SEO service](/services/off-page-seo) is built around it: articles and mentions first, profiles last, and nothing counted until it is verified live. If a client asked me to show them 150 links, I would rather show them 11 real ones and the articles behind them than a sheet full of rows that do not load.",
+        ],
+      },
+      {
+        heading: "8. If someone offers to sell you links",
+        paragraphs: [
+          "Someone will offer you 100 backlinks for a fixed price. They will show you a sheet that looks like mine did. Here is what to ask before you pay.",
+          "Ask for five live URLs, not a spreadsheet. Open them. Run the check from Section 7. If three of the five do not load, or are bare profiles, the other 95 are the same. Ask where the links will appear — a real article, or a profile? If the answer is vague, it is a profile. Ask what the anchor text will be. If every link uses the same money keyword, that is a footprint, not a strategy.",
+          "And ask what happens after a Google update. The December 2026 spam update is live as I write this. Spammy link schemes are what it targets. A bulk profile package bought in November is exactly the kind of thing that stops working in December, and the seller will not be there to explain why your traffic fell.",
+          "The honest version costs more and takes longer: one good article, on a real site, that names your brand in a sentence. If you run [performance marketing](/blog/performance-marketing) or paid ads, you already know this logic — you pay for the placement that people actually see. Organic works the same way now. Pay for attention, not rows.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Q: How many backlinks does a small site actually need?",
+          "A: There is no number. My site had 11 real dofollow links and 16 clicks in 28 days, and the links were not the reason for the clicks — the homepage ranking at position 6.0 was. A site needs enough real mentions and links from real pages that its pages can rank. For most small businesses that means a handful of good articles and a few genuine mentions, not hundreds of profiles. If someone sells you a number, they are selling you a sheet.",
+          "Q: Are profile backlinks worthless?",
+          "A: Not worthless — just weak. A profile on a real directory can help a search engine confirm your business exists, and a nofollow profile link is still a mention of your brand. What they are not is a ranking strategy. Eleven of them moved nothing for me. Build them if they take two minutes and the directory is real, then stop and write something worth citing instead.",
+          "Q: What is a brand mention, exactly?",
+          "A: Your brand name written on someone else's page, with or without a link. \\"AbdulRehman Tech\\" in a list of SEO freelancers is a mention. A link with no surrounding text is a link without a mention. AI answers use mentions to decide which brands to name, which is why a mention in a listicle can now matter more than a link on a profile. The strongest case is both: your name in a real sentence, with a link behind it.",
+          "Q: How do I get mentioned without paying for links?",
+          "A: Publish something other sites want to reference. My own path is guest-post articles on real blogs, plus posts built on my own numbers — the audit in this article, the pricing bands in my cost post. Data gets cited. Opinions get ignored. If you have a result, a price range, or a mistake you can document, write it up. Then pitch it to one editor, not a hundred directories. One yes beats a hundred signups.",
+          "Q: How long before this shows up in rankings?",
+          "A: Weeks to months, and I will not give you a number I cannot stand behind. My own Pakistan cost post was published on 9 December 2026 and was not indexed the next day — Google put it in a priority crawl queue and said it could take days to weeks. Mentions work the same way. They accumulate, then a page moves. If anyone promises movement in seven days, they are           "A: Weeks to months, and I will not give you a number I cannot stand behind. My own Pakistan cost post was published on 9 December 2026 and was not indexed the next day — Google put it in a priority crawl queue and said it could take days to weeks. Mentions work the same way. They accumulate, then a page moves. If anyone promises movement in seven days, they are selling you a sheet.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "custom-software-development-cost-2026",
+    image: "/images/blog/blog-custom-software-development-cost-2026.jpg",
+    title: "What Custom Software Actually Costs in 2026",
+    excerpt:
+      "Custom software in 2026 falls into four price lanes, from DIY at $0–100 a month to agency builds at $75K and up. Here are the published bands — and what moves a job between them.",
+    publishedAt: "2026-12-10",
+    readingMinutes: 8,
+    tags: ["Custom Software", "Pricing", "Web Development"],
+    category: "Web Development",
+    sample: false,
+    metaTitle: "What Custom Software Actually Costs in 2026 | Abdul Rehman",
+    metaDescription:
+      "Custom software in 2026 falls into four price lanes, from DIY at $0–100 a month to agency builds at $75K and up. Here are the published bands — and what moves a job between them.",
+    sections: [
+      {
+        heading: "1. The four lanes, before anything else",
+        paragraphs: [
+          "When a client asks me what custom software costs, I do not give them a number. I show them four lanes, and we work out which one their job sits in. The lanes come from Entropy's June 2026 cost guide, and they are published market bands — not my rates, and not a quote for your job.",
+          "Lane one is do-it-yourself: $0 to $100 a month. Lane two is a freelancer: $5,000 to $50,000 for the build. Lane three is expert-supervised AI: $25,000 to $75,000. Lane four is an agency: $75,000 to $500,000 and up. That is a wide spread, and it is honest. The same idea — \"we need software that does this\" — can genuinely cost $50 a month or $200,000, depending on what \"this\" turns out to be. The rest of this post is about what pushes a job from one lane into the next, so you can tell which lane you are in before anyone quotes you a price.",
+        ],
+      },
+      {
+        heading: "2. Lane one: do it yourself, $0–100 a month",
+        paragraphs: [
+          "This lane is real software, just built from parts that already exist. A no-code tool, a form builder, a spreadsheet with automations, an off-the-shelf app with a paid plan. The monthly cost is the subscription, usually under $100, and the build cost is your own time.",
+          "It fits when the job is small and standard: tracking jobs, taking bookings, sending reminders, keeping a simple record that more than one person needs to see. If the work already looks like a form plus a list plus a notification, you probably do not need custom software at all, and I will tell you that before I sell you any. The limit is the edge cases. The moment the job needs a rule the tool does not have — a specific approval step, a calculation only your business does, a connection to a system with no integration — the DIY lane stops, and you are paying in workarounds. Workarounds have a cost too, just not one that shows up on an invoice. I have seen a business run on five tools taped together for a year, and the monthly bill was small while the hours lost were not.",
+        ],
+      },
+      {
+        heading: "3. Lane two: a freelancer, $5,000–$50,000",
+        paragraphs: [
+          "A freelancer builds the thing for you, one person, from scratch or from a framework. The range is wide because the jobs are wide. A simple internal tool with a handful of screens and one database sits near the bottom. A customer-facing product with logins, payments, and a mobile view sits near the top.",
+          "What changes from the DIY lane is ownership. You own the code and the decisions, and you have one person to call when it breaks. What does not change is capacity: one person can only do so much at once, and a job that needs design, code, testing, and support at the same time will take longer with one person than with a team. That is not a flaw. It is the trade, and it is why the lane costs what it costs. My own [custom software work](/services/custom-software) sits in this lane: one person, accountable for the build, with the client able to see what was done each week. If you are hiring in this lane, the check that matters most is the same one I use for hiring anyone — I wrote it down in my guide to [choosing an SEO specialist](/blog/how-to-choose-seo-specialist), and it applies to developers just as well: ask who does the work, ask to see it, and ask what happens when something breaks.",
+        ],
+      },
+      {
+        heading: "4. Lane three: expert-supervised AI, $25,000–$75,000",
+        paragraphs: [
+          "This is the newest lane, and the one most likely to be oversold to you. The name is Entropy's: expert-supervised AI. It means an AI-assisted build with an expert in charge of the result — the AI drafts code and the expert checks it, fixes it, and owns it. It is not a button you press and a product comes out. It is a faster way for a skilled person to work, and the price reflects that: more than a freelancer working alone, less than a full agency team.",
+          "It fits when the job is too big for one person working the slow way, but too defined for a team. A working product with a clear scope, where the main cost is writing and checking a lot of straightforward code. It does not fit when the job is mostly judgement — unusual rules, tricky integrations, a workflow nobody has written down yet. AI is fast at the parts that are already clear, and it is no help at all with the parts that are not. Anyone who quotes you the bottom of this lane for a job nobody has scoped yet is quoting you a hope, not a price. The scope comes first, whatever the lane.",
+        ],
+      },
+      {
+        heading: "5. Lane four: an agency, $75,000–$500,000 and up",
+        paragraphs: [
+          "An agency gives you a team: someone on design, someone on code, someone on testing, someone managing the project. The price reflects all of those people, plus the overhead of keeping them coordinated. The bottom of the lane is a small team on a defined product. The top is a large system with several teams, compliance requirements, and a launch that cannot slip.",
+          "What the extra money buys is cover. If one person is away, the work continues. If the design needs a second opinion, there is someone to give it. If the launch date is fixed, there are enough hands to hold it. What it does not buy is certainty. A big team on a vague brief produces a big version of the same confusion a freelancer would have produced, only more expensive. The agencies that earn their price are the ones that argue with you about the scope before they quote. The ones that nod at everything and send a number are the ones to walk away from, whatever the lane.",
+        ],
+      },
+      {
+        heading: "6. Why the same job lands in different lanes",
+        paragraphs: [
+          "Two businesses can describe the same software and get quotes in different lanes, and both quotes can be honest. The difference is usually one of four things.",
+          "The first is scope: how many screens, how many user types, how many rules. A tool with one user type and five screens is a different job from a tool with three user types and forty screens, even if both are \"a booking system\". The second is integrations: every system the software has to talk to — payments, SMS, an existing database, a courier — adds work, and a system with no proper connection adds more work than one with a clean one. The third is data: moving old records into a new system, cleaning them, and checking they still mean the same thing is a job on its own, and it is the job most often left out of a quote. The fourth is who uses it: software your own team uses can be rough at the edges; software your customers use cannot.",
+          "I read price bands the same way I read the ones in my Pakistan SEO cost post — most businesses there pay PKR 30,000 to PKR 100,000 a month, and the band only makes sense once you know what sits inside it. A band is a starting point for a conversation, not a price tag. If a quote does not say which of these four things it covers, it is not a quote yet. It is a number.",
+        ],
+      },
+      {
+        heading: "7. The questions I ask before anyone quotes",
+        paragraphs: [
+          "Before I talk price with a client, I ask them to describe the job in plain words, and I keep asking until the description stops changing. What does it do, who uses it, what happens first, what happens when something goes wrong. If the client cannot describe it plainly, the build will not be plain either, and the price will move while the work is happening. That movement is where most custom software budgets die — not in the quote, but in the three extra features discovered in month two.",
+          "Then I ask what already exists. Is there a spreadsheet doing this job today? A paper form? An old system? The current way of doing the job is the best specification there is, because it already contains all the edge cases. Then I ask what happens after launch: who fixes it when it breaks, who adds the next feature, who pays for hosting. Software without an answer to that question is a product with no future, and a quote that ends at launch is a quote that ends too early. A [website](/services/web-development) has the same shape — the build is the middle of the story, not the end of it — and the running cost is part of the price, not an afterthought.",
+        ],
+      },
+      {
+        heading: "8. How to read a quote without getting fooled",
+        paragraphs: [
+          "A good quote reads like a list of work, not a single number. It names the screens, the integrations, the data move, the testing, and the support after launch. It says who owns the code when the job ends — you should — and what happens if you want to leave. It says what is not included, in the same plain language as what is included. The quotes that fool people are the ones that hide all of that behind one round number and a deadline.",
+          "Compare quotes by scope, not by price. Two quotes at the same price can be two completely different jobs, and the cheaper one is often the one that left the hard parts out. Ask each provider to put in writing what happens in the first month, what you will be able to use at each stage, and how you will know the work is done. Ask to see something they built that still runs today, and ask who maintains it. If you want a straight answer about what custom software would involve for your business, [message me](/contact) and tell me what the software has to do, in your own words. I will tell you plainly which lane it sits in, and whether you need custom software at all.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Q: How much does custom software cost in 2026?",
+          "A: The published market bands from Entropy, June 2026, are: DIY $0–100 a month; a freelancer $5,000–$50,000; expert-supervised AI $25,000–$75,000; an agency $75,000–$500,000 and up. Those are market bands, not my rates and not a quote. Where your job lands depends on scope, integrations, data, and who uses it — Section 6 sets out the four things that move a job between lanes.",
+          "Q: Is the cheapest lane a false economy?",
+          "A: Not always. If the job is small and standard, DIY at under $100 a month is the right answer, and I would say so before selling you a build. It becomes a false economy when the job has rules the tool cannot express and you end up paying in workarounds and lost hours. The test is simple: if you are taping tools together to do one job, the cheap lane is costing you more than the price shows.",
+          "Q: Why do two quotes for the same software differ so much?",
+          "A: Because they are rarely quotes for the same software. One includes the data move, the testing, and the support after launch; the other does not. One counted the integrations; the other assumed they would be simple. Ask each provider to list the work in writing — screens, integrations, data, testing, support — and compare those lists, not the totals. The difference is almost always in the lines that are missing.",
+          "Q: Does AI make custom software cheap now?",
+          "A: It makes some of it faster, not all of it cheap. The expert-supervised AI lane ($25,000–$75,000 in the June 2026 bands) is AI-assisted work with an expert in charge — faster drafting, same need for checking, scoping, and judgement. AI is fast at the parts that are already clear. It does not scope a job, untangle a workflow nobody has written down, or own the result when something breaks. A quote that promises an AI-built product for a fraction of the lane, with no scope attached, is a hope, not a price.",
+          "Q: What should a quote include before I sign?",
+          "A: The screens and user types, the integrations, the data move, the testing, the support after launch, who owns the code, and what is not included — all in plain language. It should also say what you can use at each stage and how you will know the work is done. If a quote is one number and a deadline, it is not a quote yet. Ask for the list, and           "A: The screens and user types, the integrations, the data move, the testing, the support after launch, who owns the code, and what is not included — all in plain language. It should also say what you can use at each stage and how you will know the work is done. If a quote is one number and a deadline, it is not a quote yet. Ask for the list, and compare lists, not totals.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "freelancer-vs-agency-pricing-surveys-2026",
+    image: "/images/blog/blog-freelancer-vs-agency-pricing-surveys-2026.jpg",
+    title: "Freelancer or Agency? What the 2026 Pricing Surveys Actually Say",
+    excerpt:
+      "Ahrefs surveyed 439 SEO providers: the most common retainer is $500–$1,000 a month, the average is $2,917. Here is what those numbers actually mean for your choice.",
+    publishedAt: "2026-12-10",
+    readingMinutes: 8,
+    tags: ["SEO", "Pricing", "Freelancer vs Agency"],
+    category: "SEO",
+    sample: false,
+    metaTitle: "Freelancer or Agency? 2026 Pricing Surveys | Abdul Rehman",
+    metaDescription:
+      "Ahrefs surveyed 439 SEO providers: the most common retainer is $500–$1,000 a month, the average is $2,917. Here is what those numbers actually mean for your choice.",
+    sections: [
+      {
+        heading: "1. The question behind the question",
+        paragraphs: [
+          "Freelancer or agency is the wrong place to start. The real question is what you are buying: one person's time, or a team's. A freelancer sells you the person doing the work, direct and accountable. An agency sells you a team, cover when someone is away, and a process. Both can be good. Both can be bad. The price tells you which shape you are buying, not whether it is good.",
+          "This post uses one survey to put numbers on that choice: Ahrefs surveyed 439 SEO providers for its December 2026 pricing roundup. Everything with a dollar figure in it comes from that survey, and I label it as survey data throughout. None of it is my rate. My own rates are not in this post, and a survey average is not a quote for your site in any case — it is a picture of the market, and the market is wide.",
+        ],
+      },
+      {
+        heading: "2. What the survey actually counted",
+        paragraphs: [
+          "439 providers. That is the sample: freelancers, small agencies, and larger agencies, all selling SEO, all asked what they charge. Ahrefs published the spread, not just the average, which is what makes the survey useful. An average on its own hides everything. A spread tells you where most providers actually sit, and how far the top stretches from the middle.",
+          "Keep the sample in mind when you read the numbers below. 439 providers is a real sample, but it is not your market. It includes providers in cheap markets and expensive ones, beginners and veterans, local SEO and national campaigns. Your quote will sit somewhere in that spread, and where it sits depends on your site, your city, and your competition — the same three things that decide the price in my guide to [what SEO services cost](/blog/seo-services-cost-guide). The survey tells you the shape of the market. Your site tells you where you land in it.",
+        ],
+      },
+      {
+        heading: "3. The most common retainer, and what the average hides",
+        paragraphs: [
+          "The most common monthly retainer in the survey is $500 to $1,000 a month. That is where the largest group of providers sits. The average retainer is $2,917 a month — nearly three times the top of the most common band. Both numbers are true, and the gap between them is the interesting part.",
+          "An average gets pulled up by the expensive end. A handful of providers charging $10,000 a month drag the average far above where most providers actually charge. The most common band tells you what a typical provider charges. The average tells you the market has a long, expensive tail. If someone quotes you $2,900 a month and tells you it is \"the average\", they are technically right and practically misleading you. The typical provider charges $500 to $1,000. The question is not whether $2,900 is average. It is whether the work justifies $2,900 for your site, and that question has nothing to do with the survey.",
+        ],
+      },
+      {
+        heading: "4. What freelancers charge, on average",
+        paragraphs: [
+          "Freelancers in the survey average about $1,350 a month. That sits above the most common band, which tells you the freelancer group itself has a spread — some charging a few hundred, some charging several thousand. A freelancer is one person, so the price is one person's time, and one person's time varies a lot with experience.",
+          "Here is what that number does not tell you. It does not tell you whether the freelancer at $1,350 is better than the one at $700. It does not tell you whether either of them is right for your site. A freelancer charging $700 for a small local business with ten pages may be fairly priced, and a freelancer charging $2,000 for the same job may be overpriced — or the $2,000 one may be doing twice the work. The number to compare is not the monthly fee. It is the work: what happens each month, who does it, and how you will know it happened. I wrote down the checks I use before hiring anyone in my guide to [choosing an SEO specialist](/blog/how-to-choose-seo-specialist), and the price question sits at the end of that list, not the start of it.",
+        ],
+      },
+      {
+        heading: "5. Local SEO's own number",
+        paragraphs: [
+          "Local SEO averages $1,557 a month in the survey — higher than the freelancer average, lower than the overall average. That makes sense once you think about what local work is. It is a narrower job than national SEO — one area, one map, one set of pages — but it is steady work: the profile, the reviews, the listings, the local pages, kept current every month. It is also the work most small businesses actually need, which is why it has its own number instead of being folded into the general average.",
+          "The figure is useful as a sense-check, not as a price. A clinic in one neighbourhood and a multi-branch business in five cities both buy \"local SEO\" and they are not buying the same amount of work. My Pakistan cost post puts the local end of the same question in rupees — most businesses in Pakistan pay PKR 30,000 to PKR 100,000 a month for SEO, with local SEO starting from around PKR 25,000 — and the same warning applies there: the band only makes sense once you know what sits inside it. A local quote that does not name the profile, the pages, and the review routine is not a local SEO quote. It is a number.",
+        ],
+      },
+      {
+        heading: "6. The hourly figure, and when it fits",
+        paragraphs: [
+          "The survey's average hourly rate is $111 an hour. Hourly pricing fits a particular kind of job: a defined piece of work with a finish line. An audit. A second opinion on a proposal. A plan your own team will carry out. You pay for the hours, you keep the output, and the engagement ends.",
+          "It fits badly for the work most businesses actually buy, which is ongoing: content, fixes, reporting, month after month. An hourly rate on an open-ended job is a meter running with no destination, and it rewards slowness instead of results. That is why most providers sell the ongoing work as a retainer and keep hourly for the one-off jobs. If someone offers you hourly for a twelve-month campaign, ask them what the monthly total looks like, and compare that total with the retainer bands in Section 3. The hourly number is only honest when the hours are capped and the deliverable is named.",
+        ],
+      },
+      {
+        heading: "7. What the survey cannot tell you",
+        paragraphs: [
+          "No survey knows your site. It does not know how many pages you have, how broken they are, how competitive your searches are, or whether your customers are in one neighbourhood or a whole country. Those four things decide your price more than any survey average, and they are the same four things I ask about before I talk numbers with anyone. My [SEO services](/services/seo) start with an audit for exactly this reason: the plan is built on what your site actually shows, not on a template, and the price follows the plan.",
+          "The survey also cannot tell you who does the work. A $1,000 retainer from a freelancer who does the work himself is a different purchase from a $1,000 retainer from an agency where a junior does it and a manager reports it. Same number, different job. And it cannot tell you what happens when you stop: whether the pages, the content, and the accounts stay yours, or whether you are renting them. Those are the questions that decide whether a cheap quote is cheap or expensive, and no survey answers them. You have to ask them yourself, of each provider, in plain words.",
+        ],
+      },
+      {
+        heading: "8. How I would choose",
+        paragraphs: [
+          "If I were choosing, I would start with the size of the job, not the size of the provider. A small business with one site and one clear goal usually fits a freelancer: one person, direct, accountable, at the freelancer's price. A bigger site that needs content, technical work, and outreach at the same time usually needs a team, and that is what the agency price pays for. The wrong choice is the one that does not match the job — a freelancer drowning in a job that needs a team, or an agency charging a team price for a job one person could do.",
+          "Then I would ask the same four questions of every candidate. Who exactly will work on my account, and can I meet them? What happens in the first month, in plain words? What does the monthly report show — calls, forms, orders, or just rankings? And what do I keep if I leave? The answers to those four settle the choice far better than any survey figure, because they are about your site and your money, not about 439 strangers. If you want a straight answer about what SEO would involve for your business, [message me](/contact) with what you sell and what one customer is worth to you. I will tell you plainly which shape fits, and whether I am the right person for it.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Q: Should I hire a freelancer or an agency for SEO?",
+          "A: It depends on the size of the job. A small business with one site and one clear goal usually fits a freelancer — one person, direct and accountable. A bigger site that needs content, technical work, and outreach at the same time usually needs a team. The Ahrefs survey of 439 providers puts freelancers at about $1,350 a month on average, but the price is the last thing to compare. Ask who does the work, what happens each month, and what you keep if you leave — those answers settle the choice.",
+          "Q: What is a fair monthly retainer for SEO?",
+          "A: The survey's most common band is $500–$1,000 a month, and its average is $2,917. The gap is the point: the average is pulled up by expensive providers, so the typical provider charges $500–$1,000. Whether a quote in either range is fair for you depends on your site, your market, and the work listed in the proposal — compare the work, not the number.",
+          "Q: Why is the average retainer so much higher than the most common one?",
+          "A: Because an average is dragged up by the expensive end of the market. A few providers charging $10,000 a month pull the $2,917 average far above the $500–$1,000 band where most providers sit. The most common band tells you what a typical provider charges; the average tells you the market has a long, expensive tail. A quote of $2,900 is not \"average\" in the sense of typical — it is near the top of the spread.",
+          "Q: Is $111 an hour a fair rate for an SEO freelancer?",
+          "A: It is the survey average for hourly work, and it is fair for a defined one-off job — an audit, a second opinion, a plan. It fits badly for open-ended monthly work, where an hourly meter rewards slowness. If someone offers hourly for a campaign, ask what the monthly total looks like and compare it with the $500–$1,000 most-common retainer band. Hourly is only honest when the hours are capped and the deliverable is named.",
+          "Q: How do I compare a freelancer's quote with an agency's quote?",
+          "A: Compare the work, not the price. Ask both to put in writing what happens in the first month, what happens every month after that, who actually does the work, how success is measured, and what you keep if you stop. A $1,000 freelancer retainer and a $1,000 agency retainer can be two completely different jobs. The cheaper total is often the one that left the hard parts out — and the dearer one is sometimes the one doing twice the work.",
         ],
       },
     ],
