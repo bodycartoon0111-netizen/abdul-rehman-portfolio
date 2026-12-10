@@ -240,10 +240,10 @@ export default function AboutPage() {
               </Reveal>
               <Reveal>
                 <p>
-                  Today I work the full loop as a freelance SEO consultant for startups, as a freelance SEO consultant for B2B businesses, and as a freelance digital marketing consultant for startups. The same person who plans your keyword strategy
+                  Today I work the full loop — for startups and for B2B businesses. The same person who plans your keyword strategy
                   builds your landing pages, wires your conversion tracking, manages your ad
                   spend, and automates your follow-up. Fewer handoffs, fewer excuses, one
-                  accountable owner for growth. Why hire a freelance SEO consultant instead of an agency? Because my freelance SEO consultant approach to client work is simple: you talk to the person doing the work: I work as an independent SEO consultant, and as a freelance SEO consultant Lahore for small business owners, I keep every engagement one-to-one — that is what an SEO consultant for growing businesses looks like. I will not claim to be the best freelance SEO consultant Lahore has — fit matters more than superlatives.
+                  accountable owner for growth. Why hire a freelancer instead of an agency? Because the work is simple: you talk to the person doing the work. I work independently, and I keep every engagement one-to-one — that is what it looks like when the person doing the work is the person you hired. I will not claim to be the best in Lahore — fit matters more than superlatives.
                 </p>
               </Reveal>
             </div>
@@ -390,7 +390,7 @@ export default function AboutPage() {
           />
           <div className="mx-auto mt-8 max-w-2xl text-center text-[17px] leading-relaxed text-ink">
             <p>
-              As a Lahore based SEO consultant, I work across DHA, Gulberg, Johar Town, Model Town, Bahria Town, Wapda Town, Cantt and Faisal Town — an SEO consultant in Lahore Pakistan clients can meet face to face, and an SEO consultant Lahore Pakistan freelancer for remote work. Across Pakistan, I work as a freelance SEO consultant in Pakistan, remotely with teams in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan — as an SEO consultant in Pakistan freelancer clients hire directly, and as a freelance SEO consultant Lahore businesses can meet in person. As a Lahore freelance SEO consultant, I am an SEO expert in Lahore Pakistan businesses hire directly — an SEO expert Lahore clients can meet in person, not just over email. I also work as a freelance SEO expert for service businesses — consultation available in English and Roman Urdu.
+              I am based in Lahore, and I work across DHA, Gulberg, Johar Town, Model Town, Bahria Town, Wapda Town, Cantt and Faisal Town — clients here can meet me face to face, and remote work is no different. Across Pakistan, I work remotely with teams in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan — clients hire me directly, and Lahore businesses can meet me in person. I also work with service businesses — consultation available in English and Roman Urdu.
             </p>
           </div>
         </Container>
