@@ -45,6 +45,9 @@
 - [Fast Website SEO Next.js: Speed That Actually Ranks](https://abdulrehmantech.com/blog/fast-website-seo-nextjs): Fast website SEO with Next.js: server rendering, Core Web Vitals, image optimization, and the speed fixes Next.js cannot do on its own.
 - [Performance Marketing: Ads That Pay Back](https://abdulrehmantech.com/blog/performance-marketing): Performance marketing explained: tracking, landing pages, Google and Meta Ads testing, funnels, and how paid ads and SEO work together for steady growth.
 - [SEO Services Cost in Pakistan: What Businesses Actually Pay](https://abdulrehmantech.com/blog/seo-services-cost-pakistan): What do SEO services cost in Pakistan? Published monthly ranges for freelancers and agencies, one-time audit prices, and how to compare quotes fairly.
+- [Why I Stopped Counting Backlinks and Started Watching Mentions](https://abdulrehmantech.com/blog/why-i-stopped-counting-backlinks): I checked 1,447 supposed backlinks to my own site. Only 11 were real dofollow links. Here is what actually moves visibility now — and what I do instead.
+- [What Custom Software Actually Costs in 2026](https://abdulrehmantech.com/blog/custom-software-development-cost-2026): Custom software in 2026 falls into four price lanes, from DIY at $0–100 a month to agency builds at $75K and up. Here are the published bands — and what moves a job between them.
+- [Freelancer or Agency? What the 2026 Pricing Surveys Actually Say](https://abdulrehmantech.com/blog/freelancer-vs-agency-pricing-surveys-2026): Ahrefs surveyed 439 SEO providers: the most common retainer is $500–$1,000 a month, the average is $2,917. Here is what those numbers actually mean for your choice.
 
 ## Pages
 - [Home](https://abdulrehmantech.com/)
@@ -89,4 +92,4 @@
 
 ## Full page list
 
-- [Sitemap (64 URLs)](https://abdulrehmantech.com/sitemap.xml)
+- [Sitemap (67 URLs)](https://abdulrehmantech.com/sitemap.xml)
