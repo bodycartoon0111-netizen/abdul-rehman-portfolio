@@ -23,6 +23,7 @@ export const services: Service[] = [
       { text: "Local SEO and Google Business Profile setup", href: "/services/local-seo" },
       { text: "Plain-language monthly reporting" },
       { text: "SEO pricing explained — retainer vs one-time, and how to tell a fair quote", href: "/blog/seo-services-cost-guide" },
+      { text: "SEO cost in Pakistan — published monthly bands for freelancers and agencies", href: "/blog/seo-services-cost-pakistan" },
     ],
     technologies: [
       "Google Search Console",
