@@ -97,11 +97,7 @@ export const services: Service[] = [
     problem:
       "Google Ads management services in Pakistan that start with tracking, not spending. Intent-based Search and Performance Max campaigns, conversion-focused landing pages, and budgets that grow only behind proven cost-per-acquisition numbers — run by me, a Google Ads consultant Lahore businesses work with directly.",
     solution:
-      "As your Google Ads consultant, I run Google Ads like a P&L — the way a PPC consultant should: tight keyword intent, aggressive negative lists, conversion
- tracking you can actually trust, and landing pages built to close. Every rupee is traced back to revenue, and budgets flow to what converts cheapest.
- That is what small business owners, startups, local businesses and service businesses get from me — the same hands-on setup, no handover. It covers
- campaign setup, lead generation, quality leads, more sales and more conversions, for ecommerce stores, online stores, B2B companies and SaaS companies.
- I also run audits, Google Shopping Ads, Performance Max campaigns, remarketing and YouTube advertising — each one tied back to the revenue it brings in.",
+      "As your Google Ads consultant, I run Google Ads like a P&L — the way a PPC consultant should: tight keyword intent, aggressive negative lists, conversion tracking you can actually trust, and landing pages built to close. Every rupee is traced back to revenue, and budgets flow to what converts cheapest. That is what small business owners, startups, local businesses and service businesses get from me — the same hands-on setup, no handover. It covers campaign setup, lead generation, quality leads, more sales and more conversions, for ecommerce stores, online stores, B2B companies and SaaS companies. I also run audits, Google Shopping Ads, Performance Max campaigns, remarketing and YouTube advertising — each one tied back to the revenue it brings in.",
     deliverables: [
       { text: "Account, tracking, and waste audit by a Google Ads audit consultant" },
       { text: "Campaign architecture (Search, Performance Max, remarketing) — Google Ads services Lahore businesses get from a PPC management consultant, with a written reason for every change", href: "/services/performance-marketing" },
@@ -144,11 +140,7 @@ export const services: Service[] = [
     problem:
       "Meta Ads management services in Pakistan that start with creative, not boosting. Full-funnel Facebook and Instagram campaigns — prospecting, retargeting and retention as one system — with creative testing, Conversions API tracking, and a clear kill-or-scale rule for every ad — the Facebook Ads Pakistan businesses ask for when boosting stops working. Run by me, a Meta Ads consultant Lahore businesses work with directly.",
     solution:
-      "As your Meta Ads consultant, I run creative-led testing, broad-but-disciplined targeting, Conversions API tracking done correctly, and funnels that warm
- cold traffic into buyers. Creative does the targeting now — so the testing program is the strategy, and that is the work of a Meta Ads expert. That is
- what small business owners, startups, local businesses and service businesses get from one person, not a team — the same one-person service, no handover.
- It covers campaign setup, lead generation, quality leads, more sales and app installs, for ecommerce stores, online stores and B2B companies. I also run
- audits and remarketing, alongside Facebook Ads and Instagram Ads work — each campaign judged on the sales and enquiries it brings in.",
+      "As your Meta Ads consultant, I run creative-led testing, broad-but-disciplined targeting, Conversions API tracking done correctly, and funnels that warm cold traffic into buyers. Creative does the targeting now — so the testing program is the strategy, and that is the work of a Meta Ads expert. That is what small business owners, startups, local businesses and service businesses get from one person, not a team — the same one-person service, no handover. It covers campaign setup, lead generation, quality leads, more sales and app installs, for ecommerce stores, online stores and B2B companies. I also run audits and remarketing, alongside Facebook Ads and Instagram Ads work — each campaign judged on the sales and enquiries it brings in.",
     deliverables: [
       { text: "Pixel, Conversions API, and tracking setup — checked by a Facebook and Instagram Ads expert Lahore brands can reach directly" },
       { text: "Audience and full-funnel strategy — the plan a Meta Ads specialist draws up before a rupee is spent", href: "/services/performance-marketing" },
