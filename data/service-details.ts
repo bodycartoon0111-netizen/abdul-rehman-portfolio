@@ -325,6 +325,7 @@ serviceArea: {
         href: "/services/meta-ads",
         suffix: " for full-funnel coverage.",
       },
+      { prefix: "Choosing between the two channels first? Read ", anchor: "SEO vs Google Ads", href: "/blog/seo-vs-google-ads", suffix: ".", },
       {
         prefix: "",
         anchor: "Read the blog",
