@@ -203,7 +203,7 @@ export const services: Service[] = [
       "Vercel",
     ],
     idealFor:
-      "I work as a freelance web developer for businesses that need their website to act like a salesperson, not a brochure — affordable web development services for small business owners, and website development services for startups launching their first site. After launch I offer website maintenance services for small business — small fixes, updates and checks, done by the same person who built the site, so nothing drifts.",
+      "I work as a freelance web developer for businesses that need their website to act like a salesperson, not a brochure — affordable web development services for small business owners, and website development services for startups launching their first site. After launch I offer website maintenance services for small business — small fixes, updates and checks, done by the same person who built the site, so nothing drifts. On website development cost in pakistan, the honest answer is that it depends on pages, features and how ready your content is — which is also why how much does a website cost in pakistan has no single number until the scope is clear, so the first step is always a conversation about what the site must do.",
     faqs: [
       {
         q: "How long does a website take?",
