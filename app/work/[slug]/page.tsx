@@ -60,6 +60,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
+const serviceLinkBySlug: Record<string, { prefix: string; anchor: string; href: string; suffix: string }> = { "ecofold-packaging": { prefix: "Store work like this sits inside my ", anchor: "Shopify development", href: "/services/shopify", suffix: " service.", }, zproperty: { prefix: "Listings platforms like this are ", anchor: "web development", href: "/services/web-development", suffix: " work first, SEO second.", }, "calculadora-matematica": { prefix: "Tools like this are ", anchor: "web development", href: "/services/web-development", suffix: " builds — fast pages people can actually use.", }, avexent: { prefix: "Workflow work like this sits inside my ", anchor: "AI automation", href: "/services/ai-automation", suffix: " service.", }, "digital-clause": { prefix: "Visibility work like this is my ", anchor: "SEO services in Lahore", href: "/services/seo", suffix: " in practice.", }, thekedar: { prefix: "Local work like this sits inside my ", anchor: "local SEO services in Lahore", href: "/services/local-seo", suffix: ".", }, };
 export default async function CaseStudyPage({ params }: PageProps) {
   const { slug } = await params;
   const project = projects.find((p) => p.slug === slug);
@@ -205,6 +206,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
         </ol>
       </section>
 
+      {serviceLinkBySlug[slug] && (<p className="mt-6 max-w-4xl leading-relaxed text-neutral-700">{serviceLinkBySlug[slug].prefix}<Link href={serviceLinkBySlug[slug].href} className="font-semibold text-neutral-900 underline">{serviceLinkBySlug[slug].anchor}</Link>{serviceLinkBySlug[slug].suffix}</p>)}
       {/* Technology */}
       <section aria-labelledby="technology-heading" className="mt-14 max-w-4xl">
         <h2 id="technology-heading" className="text-3xl font-bold tracking-tight text-neutral-900">
