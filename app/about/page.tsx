@@ -163,11 +163,11 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={0.16}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-                  I&apos;m Abdul Rehman, a freelance SEO consultant in Lahore. I do{" "}
+                  I&apos;m Abdul Rehman, a freelance <Link href="/services/seo" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">SEO consultant in Lahore</Link>. I do{" "}
                   <Link href="/services" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">
                     SEO, performance marketing, and websites I build myself
                   </Link>{" "}
-                  — then automate the work so it keeps running when nobody&apos;s watching. One person, no agency layers, no handoffs: when the person running your ads can also rewrite the landing page, tracking gets fixed in hours, not sprints.{" "}
+                  — then automate the work so it keeps running when nobody&apos;s watching. If you are still deciding who to hire, the checklist in <Link href="/blog/how-to-choose-seo-specialist" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">how to choose an SEO specialist</Link> is the one I would use on me. One person, no agency layers, no handoffs: when the person running your ads can also rewrite the landing page, tracking gets fixed in hours, not sprints.{" "}
                   <Link href="/contact" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">
                     Start a project
                   </Link>.
