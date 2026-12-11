@@ -416,6 +416,7 @@ serviceArea: {
         href: "/services/google-ads",
         suffix: " for intent-led coverage.",
       },
+      { prefix: "Meta runs as part of ", anchor: "performance marketing", href: "/blog/performance-marketing", suffix: ", not on its own.", },
       {
         prefix: "",
         anchor: "Read the blog",
