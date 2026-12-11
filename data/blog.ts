@@ -2959,7 +2959,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "1. The four lanes, before anything else",
         paragraphs: [
-          "When a client asks me what custom software costs, I do not give them a number. I show them four lanes, and we work out which one their job sits in. The lanes come from Entropy's June 2026 cost guide, and they are published market bands — not my rates, and not a quote for your job.",
+          "When a client asks me what custom software costs, I do not give them a number. I show them four lanes, and we work out which one their job sits in. The lanes come from [Entropy's June 2026 cost guide](https://entropyand.co/blog/custom-software-development-cost-2026), and they are published market bands — not my rates, and not a quote for your job.",
           "Lane one is do-it-yourself: $0 to $100 a month. Lane two is a freelancer: $5,000 to $50,000 for the build. Lane three is expert-supervised AI: $25,000 to $75,000. Lane four is an agency: $75,000 to $500,000 and up. That is a wide spread, and it is honest. The same idea — \"we need software that does this\" — can genuinely cost $50 a month or $200,000, depending on what \"this\" turns out to be. The rest of this post is about what pushes a job from one lane into the next, so you can tell which lane you are in before anyone quotes you a price.",
         ],
       },
@@ -2996,7 +2996,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
         paragraphs: [
           "Two businesses can describe the same software and get quotes in different lanes, and both quotes can be honest. The difference is usually one of four things.",
           "The first is scope: how many screens, how many user types, how many rules. A tool with one user type and five screens is a different job from a tool with three user types and forty screens, even if both are \"a booking system\". The second is integrations: every system the software has to talk to — payments, SMS, an existing database, a courier — adds work, and a system with no proper connection adds more work than one with a clean one. The third is data: moving old records into a new system, cleaning them, and checking they still mean the same thing is a job on its own, and it is the job most often left out of a quote. The fourth is who uses it: software your own team uses can be rough at the edges; software your customers use cannot.",
-          "I read price bands the same way I read the ones in my Pakistan SEO cost post — most businesses there pay PKR 30,000 to PKR 100,000 a month, and the band only makes sense once you know what sits inside it. A band is a starting point for a conversation, not a price tag. If a quote does not say which of these four things it covers, it is not a quote yet. It is a number.",
+          "I read price bands the same way I read the ones in my [Pakistan SEO cost post](/blog/seo-services-cost-pakistan) — most businesses there pay PKR 30,000 to PKR 100,000 a month, and the band only makes sense once you know what sits inside it. A band is a starting point for a conversation, not a price tag. If a quote does not say which of these four things it covers, it is not a quote yet. It is a number.",
         ],
       },
       {
