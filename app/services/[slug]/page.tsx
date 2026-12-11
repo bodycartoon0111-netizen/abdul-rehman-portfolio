@@ -109,6 +109,8 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                       ? { href: "/blog/performance-marketing", label: "Performance Marketing: Ads That Pay Back" }
           : slug === "custom-software"
             ? { href: "/blog/custom-software-development-cost-2026", label: "What Custom Software Actually Costs in 2026" }
+                        : slug === "app-development"
+                          ? { href: "/blog/custom-software-development-cost-2026", label: "What Custom Software Actually Costs in 2026" }
                       : { href: "/blog/technical-seo-checklist-for-websites", label: "Technical SEO Checklist: 30 Things Every Website Should Get Right" };
 
   return (
