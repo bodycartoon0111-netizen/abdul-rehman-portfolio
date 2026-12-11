@@ -788,8 +788,8 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Start by finding out which problem you actually have",
         paragraphs: [
-          "\"Why is my website not ranking?\" is the question I hear most. The frustrating part is that there is rarely one answer. A site can be invisible for fifteen different reasons, and the fix for one does nothing for the others. So before you buy more content or more links, work out which problem you have.",
-          "The first check takes one minute. Search Google for `site:yourdomain.com`, using your own address. If you see your pages, Google has your site and your problem is ranking, not discovery. If you see nothing, or only a page or two, Google has not added your site yet, or something told it not to. That one search decides which half of this list matters to you.",
+          "\"Why is my website not ranking?\" is the question I hear most. The frustrating part is that there is rarely one answer. A site can be invisible for fifteen different reasons, and the fix for one does nothing for the others. So before you buy more content or more links, work out which problem you have. The same list answers the other version of the question — why is my website not showing on google at all — because not showing and not ranking are usually the same fifteen problems at different depths.",
+          "The first check takes one minute. Search Google for `site:yourdomain.com`, using your own address. If you see your pages, Google has your site and your problem is ranking, not discovery. If you see nothing, or only a page or two, Google has not added your site yet, or something told it not to. That one search decides which half of this list matters to you. AI answers are now part of that picture too — see [AI SEO in 2027](/blog/ai-seo-2027).",
           "Then open Google Search Console. It is free, and its Pages report and URL inspection tool answer most of the questions below directly. Work through the fifteen problems in order. The early ones are the ones that hide a site completely, and they are also the ones people miss most often.",
         ],
       },
