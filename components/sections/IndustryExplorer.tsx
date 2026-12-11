@@ -26,6 +26,7 @@ export default function IndustryExplorer() {
           lede="Pick yours — see the typical problems, the services that fix them, and related work."
           align="center"
         />
+        <p className="mx-auto mt-6 max-w-2xl text-center text-lg leading-relaxed text-muted">Each industry has its own page: <Link href="/industries/ecommerce" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">e-commerce</Link>, <Link href="/industries/real-estate" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">real estate</Link>, <Link href="/industries/healthcare" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">healthcare</Link>, <Link href="/industries/home-services" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">home services</Link>, <Link href="/industries/saas-startups" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">SaaS</Link> and <Link href="/industries/education" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">education</Link> — the problems I usually find, and the services that fix them.</p>
 
         <Reveal className="mt-12">
           <div className="flex flex-wrap justify-center gap-2.5" role="tablist" aria-label="Industries">
