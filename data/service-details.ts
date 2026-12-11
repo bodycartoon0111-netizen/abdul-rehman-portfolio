@@ -202,6 +202,7 @@ serviceArea: {
         href: "/services/seo",
         suffix: " — this page covers the Maps and nearby-search part.",
       },
+      { prefix: "Property is the clearest example — see ", anchor: "real estate SEO", href: "/blog/real-estate-seo", suffix: ".", },
       {
         prefix: "My ",
         anchor: "local, national and international SEO guide",
