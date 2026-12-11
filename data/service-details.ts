@@ -512,12 +512,14 @@ serviceArea: {
         href: "/services/wordpress",
         suffix: ".",
       },
+      { prefix: "Platform choice first: ", anchor: "Shopify vs WordPress", href: "/blog/shopify-vs-wordpress", suffix: ".", },
       {
         prefix: "Selling online? See ",
         anchor: "Shopify development",
         href: "/services/shopify",
         suffix: ".",
       },
+      { prefix: "Or pair the site with a companion ", anchor: "app development", href: "/services/app-development", suffix: " build.", },
       {
         prefix: "",
         anchor: "Read the blog",
