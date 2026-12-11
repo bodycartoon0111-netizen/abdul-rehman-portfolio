@@ -450,7 +450,7 @@ serviceArea: {
       "Built for startups: website development services for startups and web development services for startups — including web development services for startups Pakistan founders can afford — with a site that sells from day one",
       "For B2B, SaaS and service businesses: website development services for B2B, web development services for SaaS and web development services for service businesses — one consultant, one accountable build",
       "For shops: ecommerce website development, web development services for ecommerce and website development services for online stores — product pages, checkout and search that actually work",
-      "If you are looking for a web development company for small business, you get the consultant directly — custom website development Pakistan and custom web development services Lahore, without the agency layers",
+      "If you are looking for a web development company for small business, you get the consultant directly — custom website development Pakistan and custom web development services Lahore, without the agency layers. Unlike a web development agency, there is no account manager between you and the build",
     ],
     process: [
       {
@@ -483,7 +483,7 @@ serviceArea: {
     snippet:
       "Website development services Pakistan for small businesses that need a site that sells, not one that just sits there. Business website development Pakistan owners can update themselves, from a consultant in Lahore — affordable web development services for small business, and the best web development services for small business is the one that loads fast, ranks well and turns visitors into enquiries. If you are looking for the best web development company Pakistan has, start with the work: fast pages, honest SEO and a site your team can update.",
     serviceArea: {
-      heading: "Web Development Services in Lahore, Pakistan", text: "Web development services Pakistan are what I build from my Lahore studio — business website development services Lahore, business website development Lahore, website development services for small business Lahore and custom web development services Lahore. Web development company Lahore clients find me through search, and I work like a website development company in Lahore, with one difference: you talk to the person building your site. For the rest of the country I offer affordable web development services Pakistan, working remotely in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan — web development services in Lahore Pakistan, without the agency layers.",
+      heading: "Web Development Services in Lahore, Pakistan", text: "Web development services Pakistan are what I build from my Lahore studio — business website development services Lahore, business website development Lahore, website development services for small business Lahore and custom web development services Lahore. Clients looking for a web development company in lahore find me through search, and I work like a website development company in Lahore, with one difference: you talk to the person building your site. For the rest of the country I offer affordable web development services Pakistan, working remotely in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan — web development services in Lahore Pakistan, without the agency layers.",
     },
     heroLinks: [
       {
