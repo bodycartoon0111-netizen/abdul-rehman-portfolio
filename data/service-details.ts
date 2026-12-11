@@ -64,7 +64,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     strategy:
-      "SEO is treated as a compounding asset, not a checklist. The strategy starts with a full technical and competitive audit, then prioritizes the pages closest to revenue — service and location pages first, supporting content second. Every change is tracked against rankings, traffic, and enquiries so the work stays accountable. I run it as an SEO consultant in Lahore Pakistan clients can message directly — one person, one plan, reported plainly. When people compare the best seo expert in lahore, the honest test is simple: a real audit, a clear plan, and reporting you can check.",
+      "SEO is treated as a compounding asset, not a checklist. The strategy starts with a full technical and competitive audit, then prioritizes the pages closest to revenue — service and location pages first, supporting content second. The same plan covers ai seo services — structuring pages so AI Overviews and chat answers can cite them, not only classic search results. Every change is tracked against rankings, traffic, and enquiries so the work stays accountable. I run it as an SEO consultant in Lahore Pakistan clients can message directly — one person, one plan, reported plainly. When people compare the best seo expert in lahore, the honest test is simple: a real audit, a clear plan, and reporting you can check.",
     strategyPoints: [
       "Technical foundation first: crawlability, speed, and index hygiene before anything else — where top SEO services Lahore work begins",
       "Keyword mapping by intent — commercial pages target commercial terms",
@@ -90,7 +90,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       {
         title: "Compound",
         description:
-          "Authority building and continuous refinement, with monthly reporting tied to rankings, traffic, and leads.",
+          "Authority building and continuous refinement, with monthly reporting tied to rankings, traffic, and leads. On seo vs social media marketing, the honest answer is that social rents attention while search captures people already looking to buy, so the budget follows your buyers.",
       },
     ],
     metaTitle: "SEO Services in Lahore | SEO Expert Pakistan — Free Audit",
@@ -100,7 +100,7 @@ problemsHeading: "SEO Problems We Solve in Lahore",
     solutionHeading: "SEO Services in Lahore — The Solution",
     faqHeading: "Frequently Asked Questions About SEO in Lahore",
     snippet:
-        "SEO services in Lahore cover technical audits, on-page optimization, local SEO and content — the work that gets a business found on Google by customers in Lahore who are ready to buy. As a consultant, I do the work myself, and every change is tracked against rankings, traffic and enquiries. If you are looking to hire SEO expert in Lahore, you will work directly with me — no handover, no juniors. That is the difference between hiring an seo agency in lahore and working directly with the person doing the work.",
+        "SEO services in Lahore cover technical audits, on-page optimization, local SEO and content — the work that gets a business found on Google by customers in Lahore who are ready to buy. As a consultant, I do the work myself, and every change is tracked against rankings, traffic and enquiries. If you are looking to hire SEO expert in Lahore, you will work directly with me — no handover, no juniors. That is the difference between hiring an seo agency in lahore and working directly with the person doing the work. If you are wondering what is the difference between seo and sem: SEO earns visibility over time, SEM buys it with ads, and I will tell you plainly which one your budget needs first.",
 serviceArea: {
   heading: "SEO Services Across Pakistan",
   text: "Work is in person in Lahore, from SEO services in DHA Lahore to SEO services in Gulberg Lahore, and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan. As an SEO expert in Pakistan, businesses can reach me directly, and I consult in English and Roman Urdu.",
