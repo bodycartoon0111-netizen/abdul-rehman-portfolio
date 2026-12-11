@@ -1812,7 +1812,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
         heading: "Links and trust: who vouches for the site?",
         paragraphs: [
           "The last part of the audit looks outward. Who links to the site, and what do those links say? A link from a real site in your field, pointing at a useful page, is worth more than a dozen links from directories nobody reads. I look for the opposite, too: links from sites that have nothing to do with the business, links that all use the exact same anchor text, and links pointing at pages that no longer exist.",
-          "Broken backlinks deserve a fix. If other sites link to a page that now returns a 404, that trust is wasted. A redirect to the closest live page recovers it. I also check the internal version of the same problem: links inside the site that point at dead pages, and pages that link out to sites that no longer exist. Both are small, both are common, and both are easy to miss without a crawl.",
+          "Broken backlinks deserve a fix. If other sites link to a page that now returns a 404, that trust is wasted. A redirect to the closest live page recovers it. I also check the internal version of the same problem: links inside the site that point at dead pages, and pages that link out to sites that no longer exist. Both are small, both are common, and both are easy to miss without a crawl. Link counts are the part I audit differently now — [why I stopped counting backlinks](/blog/why-i-stopped-counting-backlinks).",
         ],
       },
       {
