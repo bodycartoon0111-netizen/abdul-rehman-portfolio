@@ -1048,7 +1048,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "On-page SEO is the work you control completely",
         paragraphs: [
-          "On-page SEO is everything you can change on the page itself — the title, the headings, the content, the images, the links and the schema. Off-page SEO depends on other people, and technical SEO depends on the platform, but on-page is the part I can change today, on any site. And the pages that rank best are usually the ones where someone took the time to get it right.",
+          "On-page SEO is everything you can change on the page itself — the title, the headings, the content, the images, the links and the schema. Off-page SEO depends on other people, and technical SEO depends on the platform, but on-page is the part I can change today, on any site. And the pages that rank best are usually the ones where someone took the time to get it right. That holds wherever you sell: how to do on page seo in pakistan is the same work, page by page, with the searches your own customers type.",
           "This guide walks through the page-level work in the order I do it on an audit: first the search the page is for, then the title and description, then the headings and content, then the images, links, and schema. My [SEO audit](/services/seo-audit) runs the same checks, and my [SEO services](/services/seo) cover the fixes when a site has hundreds of pages to work through.",
         ],
       },
@@ -1063,7 +1063,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       {
         heading: "Write a title that says what the page is",
         paragraphs: [
-          "The title tag is the headline of the search result, and it is the first thing a searcher reads. Google's own guidance is simple: give every page a unique title, keep it descriptive and concise, and do not stuff it with keywords. Keep it under roughly 60 characters so it does not get cut off in the results.",
+          "The title tag is the headline of the search result, and it is the first thing a searcher reads. [Google's own guidance](https://developers.google.com/search/docs/appearance/title-link) is simple: give every page a unique title, keep it descriptive and concise, and do not stuff it with keywords. Keep it under roughly 60 characters so it does not get cut off in the results.",
           "Put the main subject near the front, in the words the searcher uses — I check this first on every page I audit. \"On-Page SEO Guide: How to Optimize a Page\" says what the page is in the first words. \"Home\" or \"Services | Company Name\" says nothing, and those are the titles I still find on live sites every week. The title and the visible H1 do not have to be identical, but they should describe the same page — a title that promises one thing and an H1 that says another confuses both the reader and Google.",
         ],
       },
