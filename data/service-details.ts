@@ -112,6 +112,7 @@ serviceArea: {
         href: "/services/local-seo",
         suffix: ".",
       },
+      { prefix: "Authority here means mentions, not counts — ", anchor: "why I stopped counting backlinks", href: "/blog/why-i-stopped-counting-backlinks", suffix: ".", },
       {
         prefix: "Work with an ",
         anchor: "SEO consultant in Lahore",
