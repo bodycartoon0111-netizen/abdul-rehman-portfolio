@@ -3227,6 +3227,107 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       },
     ],
   },
+  {
+    slug: "how-to-rank-in-chatgpt",
+    image: "/images/blog/blog-how-to-rank-in-chatgpt.jpg",
+    title: "How to Rank in ChatGPT: Get Your Business Cited in AI Answers",
+    excerpt:
+      "How to rank in ChatGPT and get your business cited in AI answers: allow the crawler, answer questions plainly, build mentions, and test the prompts buyers ask.",
+    publishedAt: "2026-12-12",
+    readingMinutes: 9,
+    tags: ["ChatGPT SEO", "AI Search", "GEO"],
+    category: "AI SEO",
+    sample: false,
+    metaTitle: "How to Rank in ChatGPT | Abdul Rehman",
+    metaDescription:
+      "How to rank in ChatGPT and get your business cited in AI answers: allow the crawler, answer questions plainly, build mentions, and test the prompts buyers ask.",
+    sections: [
+      {
+        heading: "1. What \"ranking\" in ChatGPT actually means",
+        paragraphs: [
+          "There is no position one in ChatGPT. Nobody scrolls a list. A person asks a question, gets one written answer, and your business is either named in that answer or it is not. When people ask me how to rank in ChatGPT, that is the honest starting point: you are not chasing a slot, you are trying to become one of the sources the answer trusts enough to quote.",
+          "ChatGPT search reads live web pages and shows citations under its answers. So the work has two halves. First, your pages have to be reachable and readable by its crawler. Second, once read, your page has to be the clearest, most specific answer to the question being asked. Most businesses fail on the second half, not the first.",
+          "I have written before about [how AI search differs from Google search](/blog/ai-search-vs-google-search). This post is narrower. It is the practical checklist I run when a business wants to show up in ChatGPT answers, and the same logic covers Perplexity further down.",
+        ],
+      },
+      {
+        heading: "2. Let the crawler in first",
+        paragraphs: [
+          "Before any content work, check that ChatGPT can actually reach your site. OpenAI documents its crawlers openly, including OAI-SearchBot, which is the one tied to search citations. The [OpenAI crawler documentation](https://developers.openai.com/api/docs/bots) lists each bot and what it does, and it explains how robots.txt rules apply to them.",
+          "Open your robots.txt and look. If a previous developer blocked every bot they did not recognise, OAI-SearchBot may be locked out, and no amount of good content will get you cited. The same goes for a firewall or bot-protection setting that challenges every non-browser visitor. I have seen a well-written site stay invisible in AI answers for months because of one line in a config file nobody remembered adding.",
+          "While you are there, check the basics Google cares about too, because they overlap: pages that load fast, one clear topic per page, and no important content hidden behind scripts. AI crawlers are less patient than Googlebot. If your pricing, services, or location only appear after heavy JavaScript runs, assume the crawler never saw them.",
+        ],
+      },
+      {
+        heading: "3. Answer the question in the first lines",
+        paragraphs: [
+          "ChatGPT reads a page looking for a fact it can lift. If your page opens with three paragraphs of company history before it says what you do, where you do it, and who it is for, the model moves on to a competitor who said it in the first two sentences.",
+          "Write the way you would answer a customer on WhatsApp. Short answer first, detail after. A page about a service should say what the service is, who it suits, what area you cover, and what happens next — near the top, in plain words. Headings should match the questions people actually ask, because those questions are what gets typed into ChatGPT, usually as full sentences.",
+          "This is also where specifics beat claims. \"We are a leading provider of quality solutions\" tells the model nothing it can quote. \"We repair split AC units in Lahore, same-day visits in DHA and Gulberg, gas refill included in the visit\" is a sentence an answer can use. Every page on your site should contain a few sentences like that: concrete, checkable, and clearly yours.",
+        ],
+      },
+      {
+        heading: "4. Mentions matter as much as your own pages",
+        paragraphs: [
+          "Here is the part business owners resist. ChatGPT does not only read your website. When it recommends businesses, it leans on what the wider web says about you — directories, review sites, articles, forums, and other people's pages that mention your name next to your service and city.",
+          "A business mentioned consistently across the web looks real. A business that exists only on its own homepage looks like a claim. This is why the old work still counts: a complete Google Business Profile, accurate listings, genuine reviews, and the occasional article or interview where your name appears in context. My post on [AI SEO in 2027](/blog/ai-seo-2027) covers how this fits the bigger shift; the short version is that authority built for Google carries straight into AI answers.",
+          "Consistency is the quiet detail. Same business name, same phone number, same city, everywhere. If three sites list three different names for you, the model cannot be sure they are one business, and it will recommend the competitor it is sure about.",
+        ],
+      },
+      {
+        heading: "5. Structure helps the model read you",
+        paragraphs: [
+          "You do not need special AI markup. Google has said plainly in its [AI features guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) that no special schema or text files are required for its AI features, and the same common sense applies here. What helps is ordinary, clean structure.",
+          "One H1 that says what the page is. Headings in order. Short paragraphs. Lists where a list is genuinely clearer, like steps or inclusions. Tables for comparisons. An FAQ section with real questions and direct answers — the format at the end of this post is the one I use, because question-and-answer pairs are exactly the shape ChatGPT is trying to produce.",
+          "Dates matter too. A page updated recently, with the date shown, reads as current. A page with no date and prices from three years ago reads as abandoned, and models prefer fresh sources when the question is about who to hire today.",
+        ],
+      },
+      {
+        heading: "6. How to rank in Perplexity",
+        paragraphs: [
+          "Perplexity works differently enough to deserve its own section. It is a search engine first: it reads live pages for every question, writes an answer, and numbers its sources so readers can click through. That citation habit makes it the easiest AI tool to audit, because you can see exactly which pages it chose and which it ignored.",
+          "The ranking factors rhyme with ChatGPT's — crawlable pages, plain answers, real mentions — with two differences worth knowing. First, Perplexity leans hard on recent, specific pages, so a fresh guide that answers one question thoroughly often beats a famous homepage that answers it vaguely. Second, it cites more sources per answer, which means a smaller business has more chances to be one of them.",
+          "If you want a quick test, ask Perplexity the questions your buyers ask, with your city in them, and read the source list. If competitors appear and you do not, open their cited pages and compare honestly: clearer answer, fresher date, more specific detail? That gap is your to-do list, written by the tool itself.",
+        ],
+      },
+      {
+        heading: "7. Test the prompts your buyers actually ask",
+        paragraphs: [
+          "Do not guess whether you are visible. Ask. Once a month, open ChatGPT and Perplexity and run the questions a buyer would type: best option in your city, how much it costs, who is reliable, how to choose. Write down whether you are named, which competitors are, and which pages get cited.",
+          "Keep the list short and consistent — ten prompts, same wording each month — so you can see movement instead of noise. Answers vary between sessions, so treat one result as a sample, not a verdict. The trend over three months tells you more than any single screenshot.",
+          "When a competitor keeps appearing, study the cited page, not the competitor's whole site. Usually the reason is boring: their page answers the exact question, states their area, and carries recent reviews or a recent date. Match that standard on your own page and you have done most of what can be done. The rest is the classic authority work covered in my [SEO services](/services/seo).",
+        ],
+      },
+      {
+        heading: "8. What not to waste money on",
+        paragraphs: [
+          "A few warnings, because this space attracts shortcuts. Nobody can sell you a guaranteed ChatGPT ranking; there is no position to buy. Tools that promise to stuff your site with hundreds of AI-written pages usually create thin content that neither Google nor ChatGPT trusts. And paying for fake mentions on sites nobody reads fools no model for long.",
+          "Be careful with your own content too. If every page sounds like it was written by the same template — same openers, same filler, no specifics — readers notice, and so do the systems deciding what to quote. Write like a person who does the work. That is not a slogan; it is the practical difference between a page that gets cited and one that gets skipped.",
+        ],
+      },
+      {
+        heading: "9. Want me to check how ChatGPT sees your business?",
+        paragraphs: [
+          "If you are not sure whether AI answers mention you at all, I can run the prompt test with you and show you exactly where you stand against competitors. Reach me through the [contact page](/contact) with your business name, city, and main service, and I will reply with honest next steps. If you are still deciding who to hire for this work, my guide on [how to choose an SEO specialist](/blog/how-to-choose-seo-specialist) is the checklist I would use on me.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Q: How long does it take to show up in ChatGPT answers?",
+          "A: There is no fixed timeline. Crawler access fixes can show results within weeks, because the pages were already good and simply unreachable. Building mentions and authority takes months, the same as classic SEO. Anyone promising a date is guessing.",
+          "Q: Does ranking on Google help me rank in ChatGPT?",
+          "A: Yes. Pages that rank well on Google tend to be clear, specific, and trusted, which is what AI tools look for too. The two are not identical, but strong classic SEO is the foundation both stand on.",
+          "Q: Do I need special schema or an llms.txt file?",
+          "A: No. Google has said its AI features need no special markup or files, and OpenAI's documentation focuses on crawler access, not extra formats. Clean structure and plain answers do the work.",
+          "Q: Can a small local business appear in ChatGPT answers?",
+          "A: Yes, often more easily than a big brand, because local questions reward specific local detail: your area, your hours, your reviews, your name mentioned on local sites. A complete Google Business Profile and consistent listings carry a lot of weight.",
+          "Q: What should I fix first?",
+          "A: Check crawler access in robots.txt, then rewrite your main service page so the first lines answer who, what, and where. Those two steps cost nothing and remove the most common reasons for being invisible.",
+        ],
+      },
+    ],
+  },
 ];
   export function getPostBySlug(slug: string): BlogPost | undefined {
     return blogPosts.find((p) => p.slug === slug);
