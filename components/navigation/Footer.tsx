@@ -38,11 +38,11 @@ const COMPANY = [
 ] as const;
 
 const LATEST_NOTES = [
+  { label: "Website Development Cost in Pakistan", href: "/blog/website-development-cost-pakistan" },
   { label: "How to Rank in ChatGPT", href: "/blog/how-to-rank-in-chatgpt" },
   { label: "Facebook Ads Cost in Pakistan", href: "/blog/facebook-ads-cost-pakistan" },
   { label: "Google Business Profile in Pakistan", href: "/blog/google-business-profile-pakistan" },
   { label: "Why I Stopped Counting Backlinks", href: "/blog/why-i-stopped-counting-backlinks" },
-  { label: "Freelancer or Agency? 2026 Pricing Surveys", href: "/blog/freelancer-vs-agency-pricing-surveys-2026" },
   ] as const;
 
 const LEGAL = [
