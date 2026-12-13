@@ -125,6 +125,18 @@ export default async function BlogPostPage({ params }: PageProps) {
       .slice(0, 6)
       .map((r) => r.post); const serviceHref = post.category === "AI Automation" ? "/services/ai-automation" : post.category === "Paid Ads" ? "/services/performance-marketing" : "/services/seo"; const serviceLabel = post.category === "AI Automation" ? "AI automation services" : post.category === "Paid Ads" ? "Performance marketing services" : "SEO services";
 
+  const chronological = [...blogPosts].sort(
+    (a, b) =>
+      a.publishedAt.localeCompare(b.publishedAt) ||
+      a.slug.localeCompare(b.slug),
+  );
+  const postIndex = chronological.findIndex((p) => p.slug === post.slug);
+  const prevPost = postIndex > 0 ? chronological[postIndex - 1] : null;
+  const nextPost =
+    postIndex >= 0 && postIndex < chronological.length - 1
+      ? chronological[postIndex + 1]
+      : null;
+
   const articleLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -305,6 +317,39 @@ export default async function BlogPostPage({ params }: PageProps) {
             ))}
           </div>
         </section>
+      )}
+
+      {(prevPost || nextPost) && (
+        <nav aria-label="More posts" className="mt-16 grid gap-6 sm:grid-cols-2">
+          {prevPost ? (
+            <Link
+              href={`/blog/${prevPost.slug}`}
+              className="group block rounded-2xl border border-neutral-200 bg-white p-6 transition hover:border-pine hover:bg-pine"
+            >
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-neutral-600 group-hover:text-white">
+                Previous post
+              </p>
+              <p className="mt-2 text-lg font-bold text-neutral-900 group-hover:text-white">
+                {prevPost.title}
+              </p>
+            </Link>
+          ) : (
+            <span aria-hidden="true" />
+          )}
+          {nextPost && (
+            <Link
+              href={`/blog/${nextPost.slug}`}
+              className="group block rounded-2xl border border-neutral-200 bg-white p-6 text-right transition hover:border-pine hover:bg-pine"
+            >
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-neutral-600 group-hover:text-white">
+                Next post
+              </p>
+              <p className="mt-2 text-lg font-bold text-neutral-900 group-hover:text-white">
+                {nextPost.title}
+              </p>
+            </Link>
+          )}
+        </nav>
       )}
 
       <div className="mt-16">
