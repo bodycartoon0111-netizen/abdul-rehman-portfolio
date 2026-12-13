@@ -37,6 +37,14 @@ const COMPANY = [
   { label: "Contact", href: "/contact" },
 ] as const;
 
+const LATEST_NOTES = [
+  { label: "How to Rank in ChatGPT", href: "/blog/how-to-rank-in-chatgpt" },
+  { label: "Facebook Ads Cost in Pakistan", href: "/blog/facebook-ads-cost-pakistan" },
+  { label: "Google Business Profile in Pakistan", href: "/blog/google-business-profile-pakistan" },
+  { label: "Why I Stopped Counting Backlinks", href: "/blog/why-i-stopped-counting-backlinks" },
+  { label: "Freelancer or Agency? 2026 Pricing Surveys", href: "/blog/freelancer-vs-agency-pricing-surveys-2026" },
+  ] as const;
+
 const LEGAL = [
   { label: "Privacy Policy", href: "/privacy" },
   { label: "Terms of Use", href: "/terms" },
@@ -200,6 +208,22 @@ export function Footer() {
             </ul>
           </div>
         </div>
+
+        {/* Latest notes */}
+        <nav aria-label="Latest notes" className="mt-14 border-t border-line pt-8">
+          <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
+            Latest notes
+          </h2>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+            {LATEST_NOTES.map((note) => (
+              <li key={note.href}>
+                <Link href={note.href} className={linkClass}>
+                  {note.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         {/* Legal row */}
         <div className="mt-14 flex flex-col gap-4 border-t border-line pt-8 sm:flex-row sm:items-center sm:justify-between">
