@@ -5,7 +5,6 @@
 > for businesses worldwide. No agency layers, no handoffs.
 
 ## Services
-
 - [SEO](https://abdulrehmantech.com/services/seo): Get found on Google by customers who are ready to buy.
 - [Local SEO](https://abdulrehmantech.com/services/local-seo): Get found on Google Maps by customers near you in Lahore.
 - [Google Ads](https://abdulrehmantech.com/services/google-ads): Search and Performance Max campaigns engineered for profit, not clicks.
@@ -17,6 +16,45 @@
 - [Shopify](https://abdulrehmantech.com/services/shopify): High-converting Shopify stores, built to sell.
 - [Performance Marketing](https://abdulrehmantech.com/services/performance-marketing): Ecommerce performance marketing services — full-funnel paid growth across Google, Meta, and beyond, managed as one P&L.
 - [AI Automation](https://abdulrehmantech.com/services/ai-automation): AI workflows that remove busywork and follow up like clockwork.
+- [SEO Audit](https://abdulrehmantech.com/services/seo-audit): A full check of what is holding your site back, in the order to fix it.
+- [Keyword Research](https://abdulrehmantech.com/services/keyword-research): Keywords your buyers actually type, mapped to pages that can rank.
+- [Technical SEO](https://abdulrehmantech.com/services/technical-seo): Crawlability, speed, indexing and structure — the base rankings stand on.
+- [Off-Page SEO](https://abdulrehmantech.com/services/off-page-seo): Mentions and links that vouch for your site, built the honest way.
+
+## Blog
+- [Facebook Ads Cost in Pakistan: What You Actually Pay For](https://abdulrehmantech.com/blog/facebook-ads-cost-pakistan)
+- [How to Rank in ChatGPT: Get Your Business Cited in AI Answers](https://abdulrehmantech.com/blog/how-to-rank-in-chatgpt)
+- [Google Business Profile in Pakistan: Set It Up Right, Then Rank on Maps](https://abdulrehmantech.com/blog/google-business-profile-pakistan)
+- [Freelancer or Agency? What the 2026 Pricing Surveys Actually Say](https://abdulrehmantech.com/blog/freelancer-vs-agency-pricing-surveys-2026)
+- [What Custom Software Actually Costs in 2026](https://abdulrehmantech.com/blog/custom-software-development-cost-2026)
+- [Why I Stopped Counting Backlinks and Started Watching Mentions](https://abdulrehmantech.com/blog/why-i-stopped-counting-backlinks)
+- [SEO Services Cost in Pakistan: What Businesses Actually Pay](https://abdulrehmantech.com/blog/seo-services-cost-pakistan)
+- [Performance Marketing: Ads That Pay Back](https://abdulrehmantech.com/blog/performance-marketing)
+- [Fast Website SEO Next.js: Speed That Actually Ranks](https://abdulrehmantech.com/blog/fast-website-seo-nextjs)
+- [Real Estate SEO: Get Found by Property Buyers First](https://abdulrehmantech.com/blog/real-estate-seo)
+- [How Much Does SEO Cost? Pricing Models, ROI & Fair Quotes](https://abdulrehmantech.com/blog/seo-services-cost-guide)
+- [Google Business Profile Mistakes That Cost You Customers (And How to Fix Them)](https://abdulrehmantech.com/blog/google-business-profile-mistakes)
+- [The Complete Digital Growth Strategy for Small Business: SEO, Ads, Website & Automation](https://abdulrehmantech.com/blog/digital-growth-strategy-small-business)
+- [AI Automation for Small Business: How It Can Save Time and Operating Costs](https://abdulrehmantech.com/blog/ai-automation-small-businesses)
+- [AI Search vs Google Search: How SEO Is Changing for Businesses](https://abdulrehmantech.com/blog/ai-search-vs-google-search)
+- [AI SEO in 2027: What Is Changing and What I Tell Businesses to Do Now](https://abdulrehmantech.com/blog/ai-seo-2027)
+- [SEO Audit Guide: How to Find and Fix the Problems Holding Your Website Back](https://abdulrehmantech.com/blog/seo-audit-guide)
+- [How Much to Spend on Google Ads: A Practical Budget Guide](https://abdulrehmantech.com/blog/google-ads-budget-guide)
+- [Google Ads vs Meta Ads: Which Platform Is Better for Your Business?](https://abdulrehmantech.com/blog/google-ads-vs-meta-ads)
+- [WordPress SEO: The Complete Optimization Checklist for Business Websites](https://abdulrehmantech.com/blog/wordpress-seo)
+- [Shopify SEO: How to Get More Organic Traffic Without Paying for Every Click](https://abdulrehmantech.com/blog/shopify-seo)
+- [SEO for Ecommerce Websites: A Practical Growth Strategy](https://abdulrehmantech.com/blog/seo-for-ecommerce-websites)
+- [Local SEO vs National SEO vs International SEO: What Does Your Business Need?](https://abdulrehmantech.com/blog/local-vs-national-vs-international-seo)
+- [On-Page SEO Guide: How to Optimize a Page for Google and Users](https://abdulrehmantech.com/blog/on-page-seo-guide)
+- [How to Build an SEO-Friendly Website From Day One](https://abdulrehmantech.com/blog/seo-friendly-website)
+- [Why Is My Website Not Ranking on Google: 15 SEO Problems to Check](https://abdulrehmantech.com/blog/why-website-not-ranking)
+- [Technical SEO Checklist: 30 Things Every Website Should Get Right](https://abdulrehmantech.com/blog/technical-seo-checklist-for-websites)
+- [Keyword Research for Small Business: How to Do It So It Actually Brings Customers](https://abdulrehmantech.com/blog/keyword-research-that-brings-customers)
+- [SEO for Small Businesses: A Practical Guide to Getting Found on Google](https://abdulrehmantech.com/blog/seo-for-small-businesses)
+- [How Long Does SEO Take to Show Results? A Realistic Timeline](https://abdulrehmantech.com/blog/how-long-does-seo-take)
+- [How to Choose an SEO Specialist for Your Business](https://abdulrehmantech.com/blog/how-to-choose-seo-specialist)
+- [SEO vs Google Ads: Which One Should Your Business Invest In First?](https://abdulrehmantech.com/blog/seo-vs-google-ads)
+- [Shopify vs WordPress: The Right Store for Pakistan — and for Selling Worldwide](https://abdulrehmantech.com/blog/shopify-vs-wordpress)
 
 ## Pages
 
@@ -24,10 +62,11 @@
 - [Services](https://abdulrehmantech.com/services)
 - [About](https://abdulrehmantech.com/about)
 - [Work](https://abdulrehmantech.com/work)
+- [Process](https://abdulrehmantech.com/process)
 - [Contact](https://abdulrehmantech.com/contact)
 - [Blog](https://abdulrehmantech.com/blog)
-- [Full page list (67 URLs)](https://abdulrehmantech.com/sitemap.xml)
-- [Full site map for AI (all 67 URLs with descriptions)](https://abdulrehmantech.com/llms-full.txt)
+- [Full page list (70 URLs)](https://abdulrehmantech.com/sitemap.xml)
+- [Full site map for AI (all 70 URLs with descriptions)](https://abdulrehmantech.com/llms-full.txt)
 
 ## Contact
 
