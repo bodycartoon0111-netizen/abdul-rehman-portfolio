@@ -4,6 +4,7 @@ import { Fragment } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { services } from "@/data/services";
+import { blogPosts } from "@/data/blog";
 import { getServiceDetail } from "@/data/service-details";
 import { projects } from "@/data/projects";
 import {
@@ -88,7 +89,11 @@ export default async function ServiceDetailPage({ params }: PageProps) {
   const relatedProjects = projects.filter(
     (p) => p.relatedServices.includes(slug) || p.services.includes(slug)
   );
-  const otherServices = services.filter((s) => s.slug !== slug).slice(0, 3); const relatedPost =
+  const selfIndex = services.findIndex((s) => s.slug === slug);
+  const otherServices = [
+    ...services.slice(selfIndex + 1),
+    ...services.slice(0, selfIndex),
+  ].slice(0, 6); const relatedPost =
     slug === "local-seo"
       ? { href: "/blog/local-vs-national-vs-international-seo", label: "Local SEO vs National SEO vs International SEO: What Does Your Business Need?" }
       : slug === "ai-automation"
@@ -112,6 +117,31 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                         : slug === "app-development"
                           ? { href: "/blog/custom-software-development-cost-2026", label: "What Custom Software Actually Costs in 2026" }
                       : { href: "/blog/technical-seo-checklist-for-websites", label: "Technical SEO Checklist: 30 Things Every Website Should Get Right" };
+  const relatedCategories: Record<string, string[]> = {
+    seo: ["SEO"],
+    "local-seo": ["Local SEO", "SEO"],
+    "google-ads": ["Paid Ads"],
+    "meta-ads": ["Paid Ads"],
+    "performance-marketing": ["Paid Ads", "SEO"],
+    "ai-automation": ["AI SEO", "SEO"],
+    "web-development": ["Web Development", "SEO"],
+    wordpress: ["Web Development", "SEO"],
+    shopify: ["Web Development", "SEO"],
+    "custom-software": ["Web Development"],
+    "app-development": ["Web Development"],
+  };
+  const relatedPosts = [
+    relatedPost,
+    ...blogPosts
+      .filter(
+        (p) =>
+          (relatedCategories[slug] ?? ["SEO"]).includes(p.category) &&
+          `/blog/${p.slug}` !== relatedPost.href,
+      )
+      .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+      .slice(0, 2)
+      .map((p) => ({ href: `/blog/${p.slug}`, label: p.title })),
+  ];
 
   return (
     <main className="mx-auto max-w-6xl px-6 py-10">
@@ -382,7 +412,14 @@ export default async function ServiceDetailPage({ params }: PageProps) {
         <h2 id="other-services-heading" className="text-2xl font-bold tracking-tight text-neutral-900">
           Other services
         </h2>
-        <p className="mb-2 text-sm leading-relaxed text-neutral-700">Related reading: <Link href={relatedPost.href} prefetch={false} className="font-semibold text-neutral-900 underline">{relatedPost.label}</Link></p><div className="mt-6 flex flex-wrap gap-3">
+        <p className="mb-2 text-sm font-semibold text-neutral-900">Related reading</p>
+        <ul className="mb-2 list-disc space-y-1 pl-5 text-sm leading-relaxed text-neutral-700">
+          {relatedPosts.map((p) => (
+            <li key={p.href}>
+              <Link href={p.href} prefetch={false} className="font-semibold text-neutral-900 underline">{p.label}</Link>
+            </li>
+          ))}
+        </ul><div className="mt-6 flex flex-wrap gap-3">
           {otherServices.map((s) => (
             <Link
               key={s.slug}
