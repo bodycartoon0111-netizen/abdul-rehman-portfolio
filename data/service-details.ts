@@ -105,6 +105,11 @@ serviceArea: {
   heading: "SEO Services Across Pakistan",
   text: "Work is in person in Lahore, from SEO services in DHA Lahore to SEO services in Gulberg Lahore, and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan. As an SEO expert in Pakistan, businesses can reach me directly, and I consult in English and Roman Urdu. I also do seo for textile companies in pakistan, including exporters who need overseas buyers to find their fabric ranges and what their mill can actually produce.",
 },
+    introLinks: [
+      { prefix: "Most SEO work now has two audiences: Google, and the AI tools buyers ask before they open Google. I structure pages so both can use them — ", anchor: "how I get pages cited in ChatGPT answers", href: "/blog/how-to-rank-in-chatgpt", suffix: " explains what that takes." },
+      { prefix: "For a business that serves one area, the map listing usually matters more than the website, so I keep ", anchor: "the Google Business Profile setup", href: "/blog/google-business-profile-pakistan", suffix: " accurate and active alongside the site." },
+      { prefix: "And when the site itself is the problem, I work through ", anchor: "the technical SEO checklist", href: "/blog/technical-seo-checklist-for-websites", suffix: " before touching content, because content on a broken site earns nothing." },
+    ],
     heroLinks: [
       {
           prefix: "For Maps and nearby searches, see ",
@@ -131,6 +136,8 @@ serviceArea: {
         href: "/blog",
         suffix: ".",
       },
+      { prefix: "Need the site rebuilt first? See ", anchor: "web development that is SEO-ready from day one", href: "/services/web-development", suffix: "." },
+      { prefix: "Search is the slow channel, so I pair it with ", anchor: "AI automation for the follow-up", href: "/services/ai-automation", suffix: " once enquiries start coming in." },
   ],
   },
   "local-seo": {
@@ -222,6 +229,9 @@ serviceArea: {
         href: "/services",
         suffix: ".",
       },
+      { prefix: "Trades feel this first — ", anchor: "marketing for home services", href: "/industries/home-services", suffix: " shows the pattern." },
+      { prefix: "Review requests and missed-call replies can run themselves with ", anchor: "simple automation", href: "/services/ai-automation", suffix: ", as long as a person still answers the reviews." },
+      { prefix: "You work with me directly, not a team — ", anchor: "who you would be working with", href: "/about", suffix: " explains how." },
     ],
     introLinks: [
       {
@@ -230,6 +240,9 @@ serviceArea: {
         href: "/blog/local-vs-national-vs-international-seo",
         suffix: " to see which kind of SEO fits your business, and the steps for each — then keep reading for how I do the work.",
       },
+      { prefix: "If your profile is not set up yet, start with ", anchor: "Google Business Profile in Pakistan, step by step", href: "/blog/google-business-profile-pakistan", suffix: " — verification first, then categories, photos and services." },
+      { prefix: "The website behind the profile has to match it, so I fix ", anchor: "the local pages on your site", href: "/services/web-development", suffix: " at the same time, not months later." },
+      { prefix: "Most of this work is for owner-run firms, which is why ", anchor: "SEO for small businesses", href: "/blog/seo-for-small-businesses", suffix: " is written the way it is." },
       {
         prefix: "Reviews decide a lot of those calls. A business with recent, honest reviews and replies to each one looks open and trusted. A business with no reviews, or with reviews nobody answers, looks uncertain. I help you earn real reviews by asking at the right moment and making it easy for a happy customer to leave one, and I help you reply to the unhappy ones calmly, with facts. What I will not do is buy reviews, write them, or ask staff to leave them — fake reviews get removed, and they damage trust when they are found. The same plain rule applies to your details: one name, one address, one phone number, spelled the same way everywhere. My ",
         anchor: "local, national and international SEO guide",
@@ -308,6 +321,11 @@ serviceArea: {
       heading: "Google Ads Management Across Pakistan",
       text: "Google Ads management Pakistan-wide: work is in person in Lahore with a freelance Google Ads consultant, and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan. If you want to hire PPC consultant help in Lahore, or hire Google Ads expert help, consultation is available in English and Roman Urdu — from a Google Ads expert in Lahore Pakistan businesses can reach directly.",
     },
+    introLinks: [
+      { prefix: "Google catches people already searching; Meta has to earn the attention first. If you are choosing between them, ", anchor: "Google Ads vs Meta Ads", href: "/blog/google-ads-vs-meta-ads", suffix: " is the honest comparison." },
+      { prefix: "Running social alongside search? ", anchor: "What Facebook ads cost in Pakistan", href: "/blog/facebook-ads-cost-pakistan", suffix: " helps you split the budget without guessing." },
+      { prefix: "Clicks are wasted if enquiries sit unanswered, so I set up ", anchor: "instant lead follow-up", href: "/services/ai-automation", suffix: " where the volume justifies it." },
+    ],
     heroLinks: [
       {
         prefix: "Work with an ",
@@ -334,6 +352,8 @@ serviceArea: {
         href: "/blog",
         suffix: ".",
       },
+      { prefix: "The searches worth paying for come from ", anchor: "keyword research that starts with buyers", href: "/blog/keyword-research-that-brings-customers", suffix: ", not from a tool's first list." },
+      { prefix: "You deal with me directly — ", anchor: "who I am and how I work", href: "/about", suffix: " is on the about page." },
     ],
   },
   "meta-ads": {
@@ -399,6 +419,11 @@ serviceArea: {
       heading: "Meta Ads Services Across Pakistan",
       text: "Meta Ads services Pakistan-wide: work is in person in Lahore with a freelance Meta Ads consultant, and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan. If you want to hire Meta Ads expert help in Lahore, or hire Facebook Ads consultant help, consultation is available in English and Roman Urdu — from a Meta Ads expert in Lahore Pakistan businesses can reach directly, and a Facebook Ads consultant Pakistan businesses can brief directly.",
     },
+    introLinks: [
+      { prefix: "Before we talk budgets, it helps to know what the clicks actually cost here — ", anchor: "Facebook ads cost in Pakistan", href: "/blog/facebook-ads-cost-pakistan", suffix: " sets out how I work a test budget out from your margin." },
+      { prefix: "Ads only pay when the page behind them closes, so I build or fix ", anchor: "the landing page", href: "/services/web-development", suffix: " before scaling spend." },
+      { prefix: "And when enquiries come in faster than anyone can answer, ", anchor: "automated lead follow-up", href: "/services/ai-automation", suffix: " keeps them warm until a person replies." },
+    ],
     heroLinks: [
       {
         prefix: "Work with an ",
@@ -425,6 +450,8 @@ serviceArea: {
         href: "/blog",
         suffix: ".",
       },
+      { prefix: "Selling products rather than services? ", anchor: "E-commerce marketing", href: "/industries/ecommerce", suffix: " is where Meta usually earns its keep first." },
+      { prefix: "Comparing channels first? ", anchor: "How a Google Ads budget is set", href: "/blog/google-ads-budget-guide", suffix: " gives you the other side of the maths." },
     ],
   },
   "web-development": {
@@ -489,6 +516,11 @@ serviceArea: {
     serviceArea: {
       heading: "Web Development Services in Lahore, Pakistan", text: "Web development services Pakistan are what I build from my Lahore studio — business website development services Lahore, business website development Lahore, website development services for small business Lahore and custom web development services Lahore. Clients looking for a web development company in lahore find me through search, and I work like a website development company in Lahore, with one difference: you talk to the person building your site. For the rest of the country I offer affordable web development services Pakistan, working remotely in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan — web development services in Lahore Pakistan, without the agency layers.",
     },
+    introLinks: [
+      { prefix: "Speed is not a nice-to-have; it decides whether the visit becomes an enquiry. ", anchor: "How I make Next.js sites fast", href: "/blog/fast-website-seo-nextjs", suffix: " is the short version of that work." },
+      { prefix: "I also build pages AI tools can quote, because buyers ask them first now — ", anchor: "ranking in ChatGPT answers", href: "/blog/how-to-rank-in-chatgpt", suffix: " starts with structure most sites skip." },
+      { prefix: "Once the site brings enquiries in, ", anchor: "automating the follow-up", href: "/services/ai-automation", suffix: " stops them going cold overnight." },
+    ],
     heroLinks: [
       {
         prefix: "Work with an ",
@@ -528,6 +560,8 @@ serviceArea: {
         href: "/blog",
         suffix: ".",
       },
+      { prefix: "Schools and institutes are a regular build — see ", anchor: "websites and marketing for education", href: "/industries/education", suffix: "." },
+      { prefix: "The person building your site is the person you talk to: ", anchor: "about Abdul Rehman", href: "/about", suffix: "." },
     ],
   },
   "app-development": {
@@ -592,6 +626,13 @@ serviceArea: {
     { prefix: "", anchor: "backend and APIs", href: "/services/custom-software", suffix: " included, and the", },
     { prefix: "", anchor: "website", href: "/services/web-development", suffix: " to support it when you need one.", },
     { prefix: "", anchor: "Discuss your app idea", href: "/contact", suffix: ".", },
+    { prefix: "After launch, ", anchor: "automating follow-up and reporting", href: "/services/ai-automation", suffix: " is usually the first upgrade worth paying for." },
+    { prefix: "Getting installs is a marketing job, not a store listing, so I plan ", anchor: "paid campaigns for the launch", href: "/services/performance-marketing", suffix: " alongside the build." },
+  ],
+  heroLinks: [
+    { prefix: "For consumer apps, ", anchor: "Meta ads", href: "/services/meta-ads", suffix: " are usually where the first users come from." },
+    { prefix: "Learning apps are a regular case — ", anchor: "education products", href: "/industries/education", suffix: " shows how I approach them." },
+    { prefix: "Selling through the app as well? ", anchor: "A Shopify store", href: "/services/shopify", suffix: " often sits beside it." },
   ],
   deliverablesLead: "Everything an app development company in Pakistan should deliver — from scoping to store submission.",
   },
@@ -913,12 +954,20 @@ serviceArea: {
       heading: "AI Automation Services Across Pakistan",
       text: "Work is in person in Lahore — AI automation services Lahore teams can brief face to face, including AI workflow automation services Lahore businesses brief in person — and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan, where the same workflow automation services Pakistan businesses use are delivered the same way. AI automation services Karachi and AI automation services Islamabad clients get the same workflow-first build, and the AI agents for business Pakistan builds I deliver run on n8n automation services Pakistan work I set up in person or remotely. You work with a freelance AI automation consultant Pakistan businesses hire directly — no handover, no juniors — and the measure is the one the best AI automation services Pakistan are judged by: hours returned, not demos. Consultation available in English and Roman Urdu.",
     },
+    introLinks: [
+      { prefix: "Automation and AI search are the same shift from two sides: machines doing the repetitive work, and machines answering the buyer. ", anchor: "Getting cited in ChatGPT", href: "/blog/how-to-rank-in-chatgpt", suffix: " covers the second side." },
+      { prefix: "Most follow-up work starts with an ad enquiry, so I connect the workflow to ", anchor: "your Meta campaigns", href: "/services/meta-ads", suffix: " rather than leaving leads in a spreadsheet." },
+      { prefix: "The workflow needs somewhere clean to land, which is why I often fix ", anchor: "the website and its forms", href: "/services/web-development", suffix: " first." },
+    ],
     heroLinks: [
       { prefix: "Work with an ", anchor: "SEO consultant in Lahore", href: "/", suffix: " who automates what he measures.", },
       { prefix: "See all eleven ", anchor: "digital marketing services", href: "/services", suffix: ".", },
       { prefix: "Need a new system, not a workflow? See ", anchor: "custom software", href: "/services/custom-software", suffix: ".", },
       { prefix: "The search side of this shift is covered in ", anchor: "AI SEO in 2027", href: "/blog/ai-seo-2027", suffix: ".", },
       { prefix: "", anchor: "Read the blog", href: "/blog", suffix: ".", },
+      { prefix: "Admissions teams lose students to slow replies — ", anchor: "automation for education businesses", href: "/industries/education", suffix: " is built around that." },
+      { prefix: "For the search side in more depth, ", anchor: "AI search vs Google search", href: "/blog/ai-search-vs-google-search", suffix: " sets out what changed." },
+      { prefix: "One person builds and documents it all — ", anchor: "how I work", href: "/about", suffix: "." },
     ],
   },
 };
