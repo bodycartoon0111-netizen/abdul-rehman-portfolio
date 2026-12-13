@@ -16,6 +16,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const modified20261206 = new Date("2026-12-06");
   // Project details last changed 2026-12-05 (Digital Clause wording, round 2; other projects 2026-11-27).
   const modified20261205 = new Date("2026-12-05");
+    // Homepage, about, services hub, process, work and the 11 service pages
+    // revised 2026-12-11 (keyword application + internal/external linking).
+    // Bump this date whenever those pages are edited again.
+    const modified20261211 = new Date("2026-12-11");
+    // Blog index changes with every new post: derive from the newest
+    // publishedAt so lastmod can never go stale.
+    const blogLastModified = getPostSlugs()
+      .map((slug) => getPostBySlug(slug)?.publishedAt)
+      .filter((d): d is string => Boolean(d))
+      .sort()
+      .at(-1);
 
   const staticRoutes: {
     path: string;
@@ -23,9 +34,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" | "monthly" | "yearly";
     priority: number;
   }[] = [
-    { path: "", lastModified: modified20261206, changeFrequency: "weekly", priority: 1 },
-    { path: "/about", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/services", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
+    { path: "", lastModified: modified20261211, changeFrequency: "weekly", priority: 1 },
+    { path: "/about", lastModified: modified20261211, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/services", lastModified: modified20261211, changeFrequency: "monthly", priority: 0.8 },
     // Granular service pages (standalone page.tsx files, not in data/services).
     { path: "/services/seo-audit", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
     { path: "/services/keyword-research", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
@@ -38,9 +49,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/industries/home-services", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
     { path: "/industries/saas-startups", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
     { path: "/industries/education", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/process", lastModified: new Date("2026-12-06"), changeFrequency: "monthly", priority: 0.7 },
-    { path: "/work", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
-    { path: "/blog", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/process", lastModified: modified20261211, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/work", lastModified: modified20261211, changeFrequency: "monthly", priority: 0.7 },
+    { path: "/blog", lastModified: blogLastModified ? new Date(blogLastModified) : modified20261211, changeFrequency: "weekly", priority: 0.7 },
     { path: "/contact", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
     { path: "/privacy", lastModified: modified20261206, changeFrequency: "yearly", priority: 0.2 },
     { path: "/terms", lastModified: modified20261206, changeFrequency: "yearly", priority: 0.2 },
@@ -54,11 +65,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route.priority,
   }));
 
-  // Service pages: last edited 2026-12-06 with the service-details data.
+  // Service pages: last edited 2026-12-11 (keyword + linking batches).
   for (const s of services) {
     entries.push({
       url: `${base}/services/${s.slug}`,
-      lastModified: modified20261206,
+      lastModified: modified20261211,
       changeFrequency: "monthly",
       priority: 0.8,
     });
