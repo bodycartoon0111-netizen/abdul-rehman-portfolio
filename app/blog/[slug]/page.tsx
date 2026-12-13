@@ -109,7 +109,21 @@ export default async function BlogPostPage({ params }: PageProps) {
 
     const pageUrl = absoluteUrl(`/blog/${post.slug}`);
 
-  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2); const serviceHref = post.category === "AI Automation" ? "/services/ai-automation" : post.category === "Paid Ads" ? "/services/performance-marketing" : "/services/seo"; const serviceLabel = post.category === "AI Automation" ? "AI automation services" : post.category === "Paid Ads" ? "Performance marketing services" : "SEO services";
+  const related = blogPosts
+      .filter((p) => p.slug !== post.slug)
+      .map((p) => ({
+        post: p,
+        score:
+          (p.category === post.category ? 2 : 0) +
+          p.tags.filter((t) => post.tags.includes(t)).length,
+      }))
+      .sort(
+        (a, b) =>
+          b.score - a.score ||
+          b.post.publishedAt.localeCompare(a.post.publishedAt),
+      )
+      .slice(0, 6)
+      .map((r) => r.post); const serviceHref = post.category === "AI Automation" ? "/services/ai-automation" : post.category === "Paid Ads" ? "/services/performance-marketing" : "/services/seo"; const serviceLabel = post.category === "AI Automation" ? "AI automation services" : post.category === "Paid Ads" ? "Performance marketing services" : "SEO services";
 
   const articleLd = {
     "@context": "https://schema.org",
@@ -280,7 +294,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <h2 id="more-posts-heading" className="text-2xl font-bold tracking-tight text-neutral-900">
             More notes
           </h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2">
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((p) => (
               <Link key={p.slug} href={`/blog/${p.slug}`} className="group block rounded-2xl border border-neutral-200 bg-white p-6 transition hover:border-pine hover:bg-pine">
                 <h3 className="text-lg font-bold text-neutral-900 group-hover:text-white">
