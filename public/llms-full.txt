@@ -22,6 +22,7 @@
 - [Off-Page SEO](https://abdulrehmantech.com/services/off-page-seo): Mentions and links that vouch for your site, built the honest way.
 
 ## Blog
+- [Website Development Cost in Pakistan: What Actually Drives the Price](https://abdulrehmantech.com/blog/website-development-cost-pakistan): Website development cost in Pakistan depends on the type of site, pages, and features — not a fixed price list. Here is what drives the quote and how to brief a developer properly.
 - [Facebook Ads Cost in Pakistan: What You Actually Pay For](https://abdulrehmantech.com/blog/facebook-ads-cost-pakistan): Facebook ads in Pakistan have no fixed price. Here is what you actually pay for, the five things that move your cost, and how to set a test budget that makes sense.
 - [How to Rank in ChatGPT: Get Your Business Cited in AI Answers](https://abdulrehmantech.com/blog/how-to-rank-in-chatgpt): How to rank in ChatGPT and get your business cited in AI answers: allow the crawler, answer questions plainly, build mentions, and test the prompts buyers ask.
 - [Google Business Profile in Pakistan: Set It Up Right, Then Rank on Maps](https://abdulrehmantech.com/blog/google-business-profile-pakistan): How to set up and verify a Google Business Profile in Pakistan, rank on Google Maps in Lahore and beyond, and why your profile now feeds AI answers too.
@@ -93,4 +94,4 @@
 
 ## Full page list
 
-- [Sitemap (70 URLs)](https://abdulrehmantech.com/sitemap.xml)
+- [Sitemap (71 URLs)](https://abdulrehmantech.com/sitemap.xml)
