@@ -4,6 +4,7 @@ import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd, buildServiceJsonLd } fr
 import { JsonLd } from "@/components/seo/JsonLd";
 import Breadcrumbs from "@/components/sections/Breadcrumbs";
 import CtaBand from "@/components/sections/CtaBand";
+import IndustryCrossLinks from "@/components/sections/IndustryCrossLinks";
 
 const TITLE = "SEO for Schools | Education SEO Services Pakistan";
 const DESCRIPTION =
@@ -317,6 +318,8 @@ export default function EducationSeoPage() {
           </Link>
         </div>
       </section>
+
+      <IndustryCrossLinks currentSlug={SLUG} />
 
       <div className="mt-20">
         <CtaBand
