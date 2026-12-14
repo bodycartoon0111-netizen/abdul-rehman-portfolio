@@ -421,6 +421,7 @@ serviceArea: {
     },
     introLinks: [
       { prefix: "Before we talk budgets, it helps to know what the clicks actually cost here — ", anchor: "Facebook ads cost in Pakistan", href: "/blog/facebook-ads-cost-pakistan", suffix: " sets out how I work a test budget out from your margin." },
+      { prefix: "Meta Ads management for Lahore businesses that take orders on WhatsApp — I set the campaigns up, test the creative, and report ", anchor: "cost per real conversation", href: "/blog/facebook-ads-cost-pakistan", suffix: ", not per click." },
       { prefix: "Ads only pay when the page behind them closes, so I build or fix ", anchor: "the landing page", href: "/services/web-development", suffix: " before scaling spend." },
       { prefix: "And when enquiries come in faster than anyone can answer, ", anchor: "automated lead follow-up", href: "/services/ai-automation", suffix: " keeps them warm until a person replies." },
     ],
