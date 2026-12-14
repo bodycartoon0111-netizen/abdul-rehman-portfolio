@@ -9,16 +9,16 @@ import BlogHub from "@/components/blog/BlogHub";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "SEO for Beginners | Digital Marketing Blog",
+    absolute: "SEO & Digital Marketing Blog | Abdul Rehman, Lahore",
   },
   description:
-    "SEO for Beginners: practical SEO tips and digital marketing notes from my digital marketing blog — learn SEO from scratch, free.",
+    "Straight answers on SEO, Google and Meta Ads, and website costs in Pakistan — written from the work, not from a course. New notes every week.",
   alternates: { canonical: "/blog" },
   openGraph: {
     siteName: BRAND_NAME,
-    title: "SEO for Beginners | Digital Marketing Blog",
+    title: "SEO & Digital Marketing Blog | Abdul Rehman, Lahore",
     description:
-      "SEO for Beginners: practical SEO tips and digital marketing notes from my digital marketing blog — learn SEO from scratch, free.",
+      "Straight answers on SEO, Google and Meta Ads, and website costs in Pakistan — written from the work, not from a course. New notes every week.",
     url: absoluteUrl("/blog"),
     type: "website",
     images: [
@@ -35,8 +35,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@abdulrehman_tec",
     creator: "@abdulrehman_tec",
-    title: "SEO for Beginners | Digital Marketing Blog",
-    description: "SEO for Beginners: practical SEO tips and digital marketing notes from my digital marketing blog — learn SEO from scratch, free.",
+    title: "SEO & Digital Marketing Blog | Abdul Rehman, Lahore",
+    description: "Straight answers on SEO, Google and Meta Ads, and website costs in Pakistan — written from the work, not from a course. New notes every week.",
     images: [
       {
         url: absoluteUrl("/images/og-default.jpg"),
