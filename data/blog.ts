@@ -629,7 +629,7 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
   {
     slug: "technical-seo-checklist-for-websites",
     image: "/images/blog/blog-technical-seo-checklist-for-websites.jpg",
-    title: "Technical SEO Checklist: 30 Things Every Website Should Get Right",
+    title: "Technical SEO Checklist 2026: 30 Checks That Matter",
     titleHighlight: "30 Things Every Website Should Get Right",
     excerpt:
       "Technical SEO is the part of SEO nobody sees. It is the work that makes sure Google can reach, read and rank your pages — crawlability, speed, mobile, schema and indexing, checked in that order.",
@@ -638,9 +638,9 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
     tags: ["Technical SEO", "Checklist", "SEO"],
     category: "SEO",
     sample: false,
-    metaTitle: "Technical SEO Checklist: 30 Things Every Website Should Get Right",
+    metaTitle: "Technical SEO Checklist 2026: 30 Checks That Matter",
     metaDescription:
-      "A practical technical SEO checklist with 30 checks for crawlability, speed, mobile, schema and indexing — the fixes that keep your site visible.",
+      "The 30 technical checks I run before touching content: crawlability, speed, mobile, schema, indexing. Fix these first or the rest earns nothing.",
     sections: [
       {
         heading: "What this technical SEO checklist is for",
