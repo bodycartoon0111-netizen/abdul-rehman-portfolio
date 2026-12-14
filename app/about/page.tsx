@@ -9,17 +9,17 @@ import { absoluteUrl, BRAND_NAME, buildBreadcrumbJsonLd, buildLocalBusinessJsonL
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Freelance SEO Specialist Portfolio | Abdul Rehman",
+    absolute: "About Abdul Rehman | SEO & Digital Marketing in Lahore",
   },
   description:
-    "Hire freelance SEO consultant Lahore — this freelance SEO consultant portfolio shows my SEO work for small businesses and startups in Lahore, Pakistan.",
+    "I'm Abdul Rehman, a freelance SEO specialist in Lahore. I do the SEO, ads and website work myself — no agency layers, no hand-offs. Here's how I work.",
   alternates: { canonical: "/about" },
   openGraph: {
     siteName: BRAND_NAME,
     type: "website",
-    title: "Freelance SEO Specialist Portfolio | Abdul Rehman",
+    title: "About Abdul Rehman | SEO & Digital Marketing in Lahore",
     description:
-      "Hire freelance SEO consultant Lahore — this freelance SEO consultant portfolio shows my SEO work for small businesses and startups in Lahore, Pakistan.",
+      "I'm Abdul Rehman, a freelance SEO specialist in Lahore. I do the SEO, ads and website work myself — no agency layers, no hand-offs. Here's how I work.",
     url: absoluteUrl("/about"),
     images: [
       {
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Freelance SEO Specialist Portfolio | Abdul Rehman",
-    description: "Hire freelance SEO consultant Lahore — this freelance SEO consultant portfolio shows my SEO work for small businesses and startups in Lahore, Pakistan.",
+    title: "About Abdul Rehman | SEO & Digital Marketing in Lahore",
+    description: "I'm Abdul Rehman, a freelance SEO specialist in Lahore. I do the SEO, ads and website work myself — no agency layers, no hand-offs. Here's how I work.",
     images: [
       {
         url: absoluteUrl("/images/og-default.jpg"),
