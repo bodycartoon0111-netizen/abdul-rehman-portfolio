@@ -286,6 +286,7 @@ serviceArea: {
       "Tight ad groups with dedicated landing pages, never generic homepages — and Shopping feeds structured the way a Google Shopping Ads consultant would, so the right product shows for the right search",
       "Conversion tracking verified before scaling, so every decision is data-backed — the standard I hold as a Google Ads consultant for lead generation, where a form fill is the sale",
       "Negative keywords and search-term reviews as an ongoing discipline, not a one-time setup — the discipline that keeps a Google Ads consultant for service businesses from paying for tyre-kickers",
+      "Lead handling checked before scale — if enquiries from search land on WhatsApp or a phone nobody answers, I fix that path first, because the cheapest click is wasted on a missed conversation",
     ],
     process: [
       {
@@ -316,7 +317,7 @@ serviceArea: {
     solutionHeading: "Google Ads Management in Pakistan — The Solution",
     faqHeading: "Frequently Asked Questions About Google Ads in Pakistan",
     snippet:
-      "Google Ads management in Pakistan means building Search and Performance Max campaigns around buyer intent, verifying conversion tracking before spending at scale, and managing bids and budgets against real cost-per-acquisition numbers — the approach I take as a Google Ads consultant for small business owners, and as a PPC consultant for small business budgets: every rupee has to earn its place. The account stays in your name, and every change has a written reason. That is the standard a PPC consultant Lahore businesses hire should keep — and the one I keep as a Google Ads management consultant.",
+      "Google Ads management in Pakistan means building Search and Performance Max campaigns around buyer intent, verifying conversion tracking before spending at scale, and managing bids and budgets against real cost-per-acquisition numbers — the approach I take as a Google Ads consultant for small business owners, and as a PPC consultant for small business budgets: every rupee has to earn its place. The account stays in your name, and every change has a written reason. That is the standard a PPC consultant Lahore businesses hire should keep — and the one I keep as a Google Ads management consultant. I work in person in Lahore and brief in English or Roman Urdu, so nothing gets lost between the search term and the sales call.",
     serviceArea: {
       heading: "Google Ads Management Across Pakistan",
       text: "Google Ads management Pakistan-wide: work is in person in Lahore with a freelance Google Ads consultant, and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan. If you want to hire PPC consultant help in Lahore, or hire Google Ads expert help, consultation is available in English and Roman Urdu — from a Google Ads expert in Lahore Pakistan businesses can reach directly.",
@@ -384,6 +385,7 @@ serviceArea: {
       "Simple, non-overlapping audience structure that lets the algorithm learn — the structure I keep as an Instagram Ads consultant for small business accounts, where overlap wastes the budget",
       "Full-funnel thinking: prospecting, retargeting, and retention as one system — the shape I give it as a Meta Ads consultant for lead generation, where the enquiry is the sale",
       "Pixel and Conversions API setup verified so optimization has clean signal — the check a Meta Ads expert does before spending",
+      "WhatsApp-first reporting for Lahore businesses that take orders in chat — I count real conversations and orders, not platform-reported conversions, so the budget follows money instead of dashboards",
     ],
     process: [
       {
@@ -414,7 +416,7 @@ serviceArea: {
     solutionHeading: "Meta Ads Services in Pakistan — The Solution",
     faqHeading: "Frequently Asked Questions About Meta Ads in Pakistan",
     snippet:
-      "Meta Ads services in Pakistan cover Facebook and Instagram advertising — the work of a Facebook and Instagram Ads consultant: creative testing, audience strategy, Conversions API tracking, and full-funnel campaigns that turn attention into enquiries, calls and sales. The work is managed by one consultant, and every ad lives or dies by its numbers. That is the approach I take as a Meta Ads consultant for small business Lahore owners, where every rupee of creative testing has to earn its place. As a facebook ads expert in pakistan, I keep the same discipline on every account: test small, read the numbers, scale only what works. I also run tiktok ads pakistan campaigns for brands whose buyers scroll there first — the same small-test discipline, with creative made for the feed instead of borrowed from Facebook.",
+      "Meta Ads services in Pakistan cover Facebook and Instagram advertising — the work of a Facebook and Instagram Ads consultant: creative testing, audience strategy, Conversions API tracking, and full-funnel campaigns that turn attention into enquiries, calls and sales. The work is managed by one consultant, and every ad lives or dies by its numbers. That is the approach I take as a Meta Ads consultant for small business Lahore owners, where every rupee of creative testing has to earn its place. As a facebook ads expert in pakistan, I keep the same discipline on every account: test small, read the numbers, scale only what works. I also run tiktok ads pakistan campaigns for brands whose buyers scroll there first — the same small-test discipline, with creative made for the feed instead of borrowed from Facebook. Most of my Meta Ads work is for Lahore businesses whose enquiries land on WhatsApp, and consultation runs in English or Roman Urdu, whichever you think in.",
     serviceArea: {
       heading: "Meta Ads Services Across Pakistan",
       text: "Meta Ads services Pakistan-wide: work is in person in Lahore with a freelance Meta Ads consultant, and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan. If you want to hire Meta Ads expert help in Lahore, or hire Facebook Ads consultant help, consultation is available in English and Roman Urdu — from a Meta Ads expert in Lahore Pakistan businesses can reach directly, and a Facebook Ads consultant Pakistan businesses can brief directly.",
