@@ -44,66 +44,66 @@ export interface ServiceDetail {
 export const serviceDetails: Record<string, ServiceDetail> = {
   seo: {
     slug: "seo",
-    h1: "SEO Services in Lahore: SEO Services for Small Business — Rank Higher, Convert Better",
+    h1: "SEO Services in Lahore — Done by One Specialist, Reported Plainly",
       h1Highlight: "SEO Services in Lahore",
     problems: [
       {
         title: "Invisible on the searches that matter",
         description:
-          "Competitors capture the enquiries while your site sits on page three for the terms your customers actually type — the gap the best SEO services in Lahore are hired to close.",
+          "Competitors capture the enquiries while your site sits on page three for the terms your customers actually type.",
       },
       {
         title: "Technical issues silently leaking traffic",
         description:
-          "Slow pages, crawl errors, and missing structure quietly cap how much of your site search engines will even consider ranking — the hidden losses you hire SEO consultant Lahore expertise to find.",
+          "Slow pages, crawl errors and missing structure cap how much of your site search engines will even consider ranking.",
       },
       {
         title: "Content with no search strategy",
         description:
-          "Blog posts and pages published without keyword intent behind them — effort that never compounds into traffic, whether it is SEO services Johar Town Lahore businesses need or a city-wide content plan.",
+          "Pages published without search intent behind them — effort that never compounds into traffic.",
       },
     ],
     strategy:
-      "SEO is treated as a compounding asset, not a checklist. The strategy starts with a full technical and competitive audit, then prioritizes the pages closest to revenue — service and location pages first, supporting content second. That includes seo for b2b companies, where a single enquiry can be worth a contract, so the pages have to speak to buyers doing their homework, not casual browsers. The same plan covers ai seo services — structuring pages so AI Overviews and chat answers can cite them, not only classic search results. Every change is tracked against rankings, traffic, and enquiries so the work stays accountable. I run it as an SEO consultant in Lahore Pakistan clients can message directly — one person, one plan, reported plainly. When people compare the best seo expert in lahore, the honest test is simple: a real audit, a clear plan, and reporting you can check. For marketplace sellers, I also offer amazon seo services pakistan — listing titles, bullet points and backend search terms written so your products show up when buyers search inside Amazon, not only on Google.",
+      "The strategy starts with a full technical and competitive audit, then prioritises the pages closest to revenue — service and location pages first, supporting content second. Every important page is assigned the searches it should win, so no two pages chase the same query. Pages are also structured so AI Overviews and chat answers can cite them, alongside classic results. Every change is tracked against rankings, traffic and enquiries, so the work stays accountable. I do it myself, in Lahore, and you can message me directly — one person, one plan, reported plainly. For marketplace sellers I also do Amazon listing SEO: titles, bullet points and backend search terms written so products show up when buyers search inside Amazon, not only on Google.",
     strategyPoints: [
-      "Technical foundation first: crawlability, speed, and index hygiene before anything else — where top SEO services Lahore work begins",
+      "Technical foundation first: crawlability, speed and index hygiene before anything else",
       "Keyword mapping by intent — commercial pages target commercial terms",
       "Content built around topics your customers search, not around what you want to say",
-      "Authority built through genuine mentions and digital PR, never link schemes",
+      "Authority built through genuine mentions and digital PR — no link schemes, no bought links",
     ],
     process: [
       {
         title: "Audit",
         description:
-          "A deep technical, on-page, and competitive audit that finds exactly what is holding the site back — the first step of freelance SEO services Lahore businesses get from one person, not a team.",
+          "A deep technical, on-page and competitive audit. You get the findings in plain language, prioritised: what to fix first, and why.",
       },
       {
         title: "Foundation",
         description:
-          "Technical fixes, site architecture, and keyword mapping — the groundwork every later win depends on.",
+          "Technical fixes, site architecture and keyword mapping. This is groundwork — necessary, and mostly invisible in rankings at first.",
       },
       {
         title: "Build",
         description:
-          "On-page optimization and strategic content creation, rolled out in priority order by revenue impact.",
+          "On-page optimisation and content, rolled out in priority order. Pages closest to revenue first.",
       },
       {
         title: "Compound",
         description:
-          "Authority building and continuous refinement, with monthly reporting tied to rankings, traffic, and leads. On seo vs social media marketing, the honest answer is that social rents attention while search captures people already looking to buy, so the budget follows your buyers.",
+          "Authority building and continuous refinement, measured against rankings, traffic and enquiries, with a plain monthly report on all three.",
       },
     ],
-    metaTitle: "SEO Services in Lahore | SEO Expert Pakistan — Free Audit",
+    metaTitle: "SEO Services in Lahore | Freelance SEO Specialist — Abdul Rehman",
     metaDescription:
-      "SEO services for small business — SEO services in Lahore: technical audits, on-page SEO, local SEO and content that compound into rankings and enquiries.", ctaTitle: "Ready to hire SEO consultant Lahore?", ctaDescription: "If you want to hire SEO expert in Lahore, tell me about your goals and I'll reply with an honest assessment of what this service can — and can't — do for you.",
+      "SEO services in Lahore by one specialist, not an agency: technical audit, on-page fixes, content and authority, with plain monthly reporting on rankings and enquiries.", ctaTitle: "Tell me about your site", ctaDescription: "Tell me about your site and your goals, and I'll reply with an honest assessment of what SEO can — and can't — do for you.",
 problemsHeading: "SEO Problems We Solve in Lahore",
     solutionHeading: "SEO Services in Lahore — The Solution",
     faqHeading: "Frequently Asked Questions About SEO in Lahore",
     snippet:
-        "SEO services in Lahore cover technical audits, on-page optimization, local SEO and content — the work that gets a business found on Google by customers in Lahore who are ready to buy. As a consultant, I do the work myself, and every change is tracked against rankings, traffic and enquiries. If you are looking to hire SEO expert in Lahore, you will work directly with me — no handover, no juniors. That is the difference between hiring an seo agency in lahore and working directly with the person doing the work. If you are wondering what is the difference between seo and sem: SEO earns visibility over time, SEM buys it with ads, and I will tell you plainly which one your budget needs first.",
+        "If you are comparing SEO services in Lahore, here is the short version of how I work. I am Abdul Rehman, a freelance SEO specialist based in Lahore. When you hire me, I do the work myself — the audit, the fixes, the content plan, the reporting. There is no account manager passing messages and no junior learning on your site. Every change is tracked against rankings, traffic and enquiries, and reported plainly each month.",
 serviceArea: {
   heading: "SEO Services Across Pakistan",
-  text: "Work is in person in Lahore, from SEO services in DHA Lahore to SEO services in Gulberg Lahore, and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan. As an SEO expert in Pakistan, businesses can reach me directly, and I consult in English and Roman Urdu. I also do seo for textile companies in pakistan, including exporters who need overseas buyers to find their fabric ranges and what their mill can actually produce.",
+  text: "Work is in person across Lahore and remote in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan. Consultation in English and Roman Urdu. I also do SEO for textile companies and exporters who need overseas buyers to find what their mill produces, and Amazon listing SEO for marketplace sellers.",
 },
     introLinks: [
       { prefix: "Most SEO work now has two audiences: Google, and the AI tools buyers ask before they open Google. I structure pages so both can use them — ", anchor: "how I get pages cited in ChatGPT answers", href: "/blog/how-to-rank-in-chatgpt", suffix: " explains what that takes." },
@@ -148,7 +148,7 @@ serviceArea: {
       {
         title: "You do not show up on the map",
         description:
-          "A customer nearby searches for what you do, Google shows three businesses on Maps, and yours is not one of them. The call goes to a competitor. — the gap the best local SEO services in Lahore are hired to close.",
+          "A customer nearby searches for what you do, Google shows three businesses on Maps, and yours is not one of them. The call goes to a competitor.",
       },
       {
         title: "Your profile looks half-finished",
@@ -162,7 +162,7 @@ serviceArea: {
       },
     ],
     strategy:
-      "Local SEO is not a trick. It is the steady work of making one business easy for Google and customers to trust: a complete profile, the right category, clear service areas, consistent details, real photos, fresh posts and genuine reviews. I start with the profile, because that is what customers see first on Maps. If you are asking how does google business profile help local business, the short answer is that it is the listing customers see on Maps and in nearby searches — calls, directions and reviews all start there. Then I fix the website pages that support it, so the profile and the site tell the same story about where you work and what you do. I check what competitors in your area are doing — the categories they use, the reviews they answer, the photos they post — and I close the gaps that matter, one at a time. I do not chase every directory or add keywords to your business name, because that gets listings suspended and looks desperate to customers. The work is checked in Google Business Profile insights, Search Console and GA4, so we can see calls, direction requests and visits, and keep doing what works. That is what Google Maps ranking services Lahore businesses get from me: steady map visibility, not a one-off fix. That includes seo for salons in pakistan, where the profile photos, services list and reviews do most of the selling before anyone calls.",
+      "Local SEO is not a trick. It is the steady work of making one business easy for Google and customers to trust: a complete profile, the right category, clear service areas, consistent details, real photos, fresh posts and genuine reviews. I start with the profile, because that is what customers see first on Maps — calls, directions and reviews all start there. Then I fix the website pages that support it, so the profile and the site tell the same story. I check what competitors in your area are doing — the categories they use, the reviews they answer, the photos they post — and close the gaps that matter, one at a time. I do not chase every directory or stuff keywords into your business name. That gets listings suspended and looks desperate to customers.",
     strategyPoints: [
       "Profile first: claim, verify, and complete every field before anything else",
       "One consistent name, address and phone number everywhere customers find you",
@@ -173,7 +173,7 @@ serviceArea: {
       {
         title: "Check",
         description:
-          "I look at your profile, your website and your competitors in your area, and I check for duplicate listings, wrong categories and details that do not match. — the local SEO audit Lahore businesses start with before any monthly work.",
+          "Your profile, your website and your competitors in your area. I look for duplicate listings, wrong categories and details that do not match — before any monthly work starts.",
       },
       {
         title: "Fix the profile",
@@ -183,25 +183,25 @@ serviceArea: {
       {
         title: "Fix the website",
         description:
-          "Local pages and keywords for the areas you serve, with NAP details that match the profile and internal links that help customers find the right page. — Google Maps optimization services Pakistan businesses run alongside their website, not instead of it.",
+          "Local pages for the areas you serve, details that match the profile, and internal links that help customers find the right page.",
       },
       {
         title: "Keep it alive",
         description:
-          "Weekly posts, new photos, review replies and a monthly check of calls, direction requests and profile views, with the next fixes listed in plain language. — the steady rhythm a local SEO company Lahore businesses hire should keep.",
+          "Weekly posts, new photos, review replies and a monthly check of calls, direction requests and profile views, with the next fixes listed in plain language.",
       },
     ],
-    metaTitle: "Local SEO services Lahore | Google Maps & Reviews Expert",
+    metaTitle: "Local SEO Services in Lahore | Google Business Profile & Maps — Abdul Rehman",
     metaDescription:
-      "Local SEO services in Lahore: Google Business Profile setup, Maps ranking, local keywords, reviews and NAP consistency for DHA, Gulberg and Johar Town.",
+      "Local SEO in Lahore by a freelance specialist: Google Business Profile setup and optimisation, Maps visibility, reviews, citations and plain monthly reporting. No bought reviews, no page-one promises.",
     problemsHeading: "Local SEO Problems We Solve in Lahore",
     solutionHeading: "Local SEO Services in Lahore — The Solution",
     faqHeading: "Frequently Asked Questions About Local SEO in Lahore",
     snippet:
-      "Local SEO services in Lahore are the work of getting your business found on Google Maps and in nearby searches, by the customers who are closest and most ready to act. I do this work myself, as a consultant in Lahore, and I start from your profile and your website as they are — no shortcuts, no bought reviews, no promises about page one. Local SEO takes time: a complete, verified profile can start appearing within weeks, but competitive areas take longer, and the businesses that keep their profile fresh are the ones that hold their place. As a local seo freelancer, you deal with me directly — the same person who checks your profile also writes the posts and answers the reviews. The same work covers seo for gyms in pakistan — nearby searches, class timings and reviews kept current so trial bookings keep coming.",
+      "When someone nearby searches for what you do, Google answers with a map. The three businesses on that map get the calls. Local SEO is the work of getting your business into that group and keeping it there. I do this work myself, in Lahore, starting from your profile and website as they are — no shortcuts, no bought reviews, no promises about page one. A complete, verified profile can start appearing within weeks; competitive areas take longer, and the businesses that keep their profile fresh hold their place. You deal with me directly — the same person who checks your profile writes the posts and answers the reviews.",
     serviceArea: {
       heading: "Local SEO Services Across Pakistan",
-      text: "In Lahore, I work in person in DHA, Gulberg, Johar Town, Model Town, Bahria Town, Wapda Town, Cantt and Faisal Town — including local SEO services DHA Lahore clinics, restaurants and shops ask for first, and the near me SEO services Lahore customers search for when they need someone nearby. I also work remotely in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan — Google Maps SEO services Pakistan businesses use when their customers are nearby. I also do seo for travel agencies in pakistan, where reviews and accurate details matter because customers book with whoever looks trustworthy first. Consultation available in English and Roman Urdu.",
+      text: "I am based in Lahore and work in person across Lahore. I also work remotely with businesses in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan that serve customers in a specific area. Consultation in English or Roman Urdu.",
     },
     heroLinks: [
       {
@@ -218,10 +218,10 @@ serviceArea: {
         suffix: " explains which kind of SEO fits your business, and the steps for each.",
       },
       {
-        prefix: "Or read the ",
-        anchor: "local, national and international SEO guide",
-        href: "/blog/local-vs-national-vs-international-seo",
-        suffix: " to see which kind of SEO fits your business, and the steps for each.",
+        prefix: "New to this? Start with ",
+        anchor: "SEO for small businesses",
+        href: "/blog/seo-for-small-businesses",
+        suffix: " — written for owner-run firms.",
       },
       {
         prefix: "See all ",
@@ -235,28 +235,28 @@ serviceArea: {
     ],
     introLinks: [
       {
-        prefix: "I am Abdul Rehman, an SEO consultant in Lahore and a local SEO expert Lahore businesses call when their map listing stops bringing calls. Local SEO is the part of SEO that deals with place: when someone in DHA searches for a clinic, or someone in Gulberg searches for a restaurant, or someone in Johar Town searches for a plumber, Google answers with a map. The three businesses on that map get the calls. Local SEO is the work of getting your business into that group and keeping it there. It is not the same as ranking a website for a general search. Your website still matters — it needs to be fast, clear and easy to use when a customer taps through — but the profile is what most nearby customers see first, so that is where I start. Read my ",
+        prefix: "I am Abdul Rehman, a freelance SEO specialist based in Lahore. When a clinic, a restaurant or a plumber stops showing up on Maps, this is the work that fixes it. It is not the same as ranking a website for a general search. Your website still matters — it needs to be fast and clear when a customer taps through — but the Google Business Profile is what nearby customers see first, so that is where I start. Not sure which kind of SEO your business needs? My ",
         anchor: "local, national and international SEO guide",
         href: "/blog/local-vs-national-vs-international-seo",
-        suffix: " to see which kind of SEO fits your business, and the steps for each — then keep reading for how I do the work.",
+        suffix: " explains the difference.",
       },
       { prefix: "If your profile is not set up yet, start with ", anchor: "Google Business Profile in Pakistan, step by step", href: "/blog/google-business-profile-pakistan", suffix: " — verification first, then categories, photos and services." },
       { prefix: "The website behind the profile has to match it, so I fix ", anchor: "the local pages on your site", href: "/services/web-development", suffix: " at the same time, not months later." },
       { prefix: "Most of this work is for owner-run firms, which is why ", anchor: "SEO for small businesses", href: "/blog/seo-for-small-businesses", suffix: " is written the way it is." },
       {
-        prefix: "Reviews decide a lot of those calls. A business with recent, honest reviews and replies to each one looks open and trusted. A business with no reviews, or with reviews nobody answers, looks uncertain. I help you earn real reviews by asking at the right moment and making it easy for a happy customer to leave one, and I help you reply to the unhappy ones calmly, with facts. What I will not do is buy reviews, write them, or ask staff to leave them — fake reviews get removed, and they damage trust when they are found. The same plain rule applies to your details: one name, one address, one phone number, spelled the same way everywhere. My ",
-        anchor: "local, national and international SEO guide",
-        href: "/blog/local-vs-national-vs-international-seo",
-        suffix: " explains which kind of SEO fits your business, and the steps for each.",
+        prefix: "Reviews decide a lot of those calls. A business with recent, honest reviews — and a reply to each one — looks open and trusted. A business with no reviews, or reviews nobody answers, looks uncertain. I help you earn real reviews by asking at the right moment and making it easy for a happy customer to leave one, and I help you reply to the unhappy ones calmly, with facts. What I will not do is buy reviews, write them, or ask staff to leave them. Fake reviews get removed, and they damage trust when they are found. The same plain rule applies to your details: one name, one address, one phone number, spelled the same way everywhere Google finds you. See ",
+        anchor: "who you would be working with",
+        href: "/about",
+        suffix: " — and message me if you want your profile looked at with you.",
       },
       {
         prefix: "If you want me to look at your profile with you, ",
-        anchor: "book a free consultation",
+        anchor: "message me about your profile",
         href: "/contact",
         suffix: " and we can go through it together.",
       },
     ],
-    deliverablesLead: "Everything local SEO in Lahore should include — your profile, Maps, local keywords, reviews, citations and plain monthly reporting.",
+    deliverablesLead: "What is included — your profile, Maps visibility, local keywords, reviews, citations and plain monthly reporting.",
   },
   "google-ads": {
     slug: "google-ads",
