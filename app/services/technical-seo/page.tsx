@@ -10,9 +10,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import Breadcrumbs from "@/components/sections/Breadcrumbs";
 import CtaBand from "@/components/sections/CtaBand";
 
-const TITLE = "Technical SEO Services Pakistan | Faster, Crawlable Sites";
+const TITLE = "Technical SEO Services | Crawl, Speed & Indexing Fixes — Abdul Rehman";
 const DESCRIPTION =
-  "Technical SEO Services Pakistan: crawl, indexation, speed, Core Web Vitals and schema fixes so search engines can understand and rank your pages.";
+  "Pages Google cannot crawl cannot rank. I find and fix crawl, indexing, speed and structure faults on your site, then verify every change with before-and-after measurements.";
 const SLUG = "technical-seo";
 const NAME = "Technical SEO";
 
@@ -74,18 +74,18 @@ const problems = [
 const deliverables = [
   "Full technical crawl and indexation review, with crawl blocks, orphan pages and redirect chains listed.",
   "Internal linking repair, so every important page is reachable within a few clicks of the homepage.",
-  "Speed optimization for key pages, including image, script and server-side improvements that show in the measurements. For a shop, that speed work is mobile SEO optimization for ecommerce: a slow product page costs a sale, so product and checkout pages are measured first.",
-  "Core Web Vitals assessment and fixes for loading, interactivity and visual stability — Core Web Vitals audit services, in plain terms, with a Core Web Vitals consultant's eye on what actually moves the scores.",
-  "Mobile usability checks, covering the layouts and tap targets customers actually use. That is the hands-on part of mobile SEO audit services and mobile-first indexing audit services, checked on real phones, not just in a desktop simulator.",
-  "Structured data and schema setup for services, locations and articles, so search engines can read what each page is.",
-  "Sitemap and robots configuration, so search engines spend their crawl budget on the pages that matter. That work is crawl budget optimization services and crawl budget audit services: the budget goes to the pages that earn, not to filters and duplicates.",
+  "Speed optimization for key pages, including image, script and server-side improvements that show in the measurements. For a shop, product and checkout pages are measured first, because a slow product page costs a sale.",
+  "Core Web Vitals assessment and fixes for loading, interactivity and visual stability — whether the page arrives fast, reacts when tapped, and does not jump around while loading.",
+  "Mobile usability checks, covering the layouts and tap targets customers actually use, checked on real phones and not just in a desktop simulator.",
+  "Structured data and schema setup for services, locations and articles — a label in the code that states plainly what a page is, so Google does not have to guess.",
+  "Sitemap, robots and canonical configuration, so search engines spend their crawl attention on the pages that matter, not on filters and duplicates. A canonical tag says which of several similar URLs is the one that counts; when it points at the wrong page, the right page disappears.",
   "A post-fix verification report, showing the before-and-after measurements for every change made.",
 ];
 
 const strategyPoints = [
   "Fix what blocks crawling before anything else, because hidden pages cannot rank.",
-  "Spend crawl budget on the pages that bring enquiries, not on filters, tags and duplicates. That is where crawlability and indexation services Pakistan businesses need most are focused — on the pages that earn, not on filters and duplicates. On a big catalogue that means crawl budget optimization for large websites, and on a shop it means crawl budget optimization for ecommerce — the same rule, applied where the money is.",
-  "Measure speed on real mobile conditions, not only on a fast office connection. Website speed optimization services Pakistan and website speed optimization Lahore work is measured the same way: on the connections customers actually use. Small shops get the same treatment: a Core Web Vitals audit for small business looks at the same three scores, on the same real phones.",
+  "Spend crawl attention on the pages that bring enquiries, not on filters, tags and duplicates — the same rule, applied where the money is.",
+  "Measure speed on real mobile conditions, not only on a fast office connection — on the connections and handsets customers actually use.",
   "Use schema to state plainly what each page is, instead of leaving search engines to guess.",
   "Verify every fix after it is made, and keep the evidence, so the improvement is proven rather than assumed.",
 ];
@@ -94,17 +94,17 @@ const processSteps = [
   {
     title: "Crawl and baseline",
     description:
-      "The site is crawled and the current measurements are recorded — speed, indexation and structure — so every later improvement can be compared against them. The baseline covers technical SEO audit services Lahore work as well as technical SEO audit Lahore checks — the same crawl, read for the pages Lahore customers actually search for.",
+      "The site is crawled the way a search engine does and the current measurements are recorded — what is indexed, what is blocked, and how key pages measure — so every later improvement can be compared against them.",
   },
   {
     title: "Prioritise the faults",
     description:
-      "Faults are ordered by impact: crawl blocks and broken links first, then speed, then structure, with the reasoning written down. Technical SEO audit services Pakistan clients get the same ranked list, so the most expensive faults are fixed first. When the fault is duplicate or near-duplicate pages, that list includes canonical tag audit services, a canonical tag audit for ecommerce stores with filtered product pages, and canonical URL audit services — so the version Google keeps is the right one.",
+      "Faults are ordered by damage: crawl blocks and broken links first, because they hide whole pages; then indexation faults — canonicals, redirects, duplicates; then speed; then structure. The reasoning is written down, not just the list.",
   },
   {
     title: "Fix on the site",
     description:
-      "The agreed fixes are made directly on the site, whether that means code, configuration or content structure, with each change logged.",
+      "The agreed fixes are made directly on the site, whether that means code, configuration or content structure, with each change logged. Rendering and JavaScript issues are checked against what Google actually renders, not just what the browser shows you.",
   },
   {
     title: "Verify and report",
@@ -150,9 +150,9 @@ export default function TechnicalSeoPage() {
         <p className="text-xs font-bold uppercase tracking-[0.28em] text-pine">Service</p>
         <h1 className="mt-4 text-4xl font-black leading-[1.06] tracking-tight text-ink md:text-6xl">
           <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">
-            Technical SEO Services Pakistan
+            Technical SEO
           </span>{" "}
-          — Fast, Crawlable, Built to Rank
+          that fixes what search engines cannot reach
         </h1>
         <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">Crawlable, fast, structured — so your content ranks.</p>
         <p className="mt-4 text-xl font-medium text-neutral-700">
@@ -163,10 +163,10 @@ export default function TechnicalSeoPage() {
           <Link href="/services/seo" className="font-semibold text-neutral-900 underline">
             SEO services in Lahore
           </Link>{" "}
-          I offer: my technical SEO services make sure search engines can reach every page that matters, <Link href="/blog/technical-seo-checklist-for-websites" className="font-semibold text-neutral-900 underline">load it quickly</Link>, and understand what it is about. If you are wondering what is technical SEO, in plain terms it is this: the crawl, speed and structure work that lets content and links do their job. A brilliant article on a page Google cannot crawl might as well not exist, which is why I start with a technical SEO audit and technical SEO audit services that find the faults first. As a technical SEO consultant, I fix the foundations first — JavaScript SEO services, schema markup services and Next.js technical SEO services included — then prove each fix with measurements, so rankings are built on something solid rather than on hope. I work as a technical SEO agency and a technical SEO company for owners who want one person accountable for the foundations — and as a technical SEO agency for small business owners who need the same care on a smaller site. As a technical seo freelancer, you get that same work without an agency layer — the person who finds the faults is the person who fixes them.
+          I offer. If your pages are good but Google barely shows them, the problem is often underneath the content. A page Google cannot crawl cannot rank. A page that loads slowly on a customer's phone loses the visitor before your words get a chance. I find those faults, fix them on the site itself, and then measure again so you can see what changed. You work with me directly — Abdul Rehman, freelance SEO specialist in Lahore, working with businesses in Pakistan and worldwide. The person who finds the faults is the person who fixes them.
         </p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          Many websites in Pakistan are built to look good and never checked for the things search engines care about. Pages load slowly on the mobile connections most customers use, important pages sit behind broken links or JavaScript that crawlers cannot follow, and search engines are left to guess what each page is about because the structure gives them nothing to work with. The owner sees a finished website; Google sees a maze. Technical SEO is the work of clearing that maze, page by page, until the site is easy to crawl, quick to load and simple to understand. Owners often ask how to fix technical SEO issues when rankings stall, and how to do a technical SEO audit that actually finds the cause — the answer is a technical SEO audit checklist worked through in order, from crawl blocks to website crawl error fix services for the broken links and redirect chains underneath. Many of those same sites also need to know how to improve website speed on the mobile connections most customers use, because a page that loads slowly loses visitors before its content is ever read. That is why I also offer mobile SEO services and mobile SEO optimization services: most of your customers meet you on a phone first, so the phone experience has to be right. Speed is half of this work — see <Link href="/blog/fast-website-seo-nextjs" className="font-semibold text-neutral-900 underline">fast website SEO</Link>.
+          Many websites are built to look good and never checked for the things search engines care about. Pages load slowly on the mobile connections most customers use, important pages sit behind broken links or JavaScript that hides content until a script runs, and search engines are left to guess what each page is about. The owner sees a finished website; Google sees a maze. This work clears that maze, page by page, until the site is easy to crawl, quick to load and simple to understand. Most of your customers meet you on a phone first, so the phone experience has to be right — speed is half of this work, and <Link href="/blog/fast-website-seo-nextjs" className="font-semibold text-neutral-900 underline">fast website SEO</Link> explains how I approach it.
         </p>
         <div className="mt-8 flex flex-col gap-4 sm:flex-row">
           <Link
@@ -211,10 +211,10 @@ export default function TechnicalSeoPage() {
           The solution
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          The work is methodical rather than dramatic. It begins with a crawl of the live site, the same way a search engine would crawl it, and a check of what is actually indexed — crawlability and indexation services in practice, covering crawl blocks, orphan pages and the redirect chains that hide whole pages. From there the fixes are ordered by impact: crawl blocks and broken internal links first, because they hide whole pages; then speed, because it affects every visitor on every page; then structure — headings, titles, internal links and schema — because it tells search engines what each page means. Larger jobs may also need technical SEO migration services when a site moves or is rebuilt, log file analysis services when crawl budget is being wasted, and technical SEO implementation services to put every agreed fix in place. Every change is made on the site itself, not just recommended in a document, and every change is checked after it is made.
+          The work is methodical rather than dramatic. It begins with a crawl of the live site and a check of what is actually indexed — crawl blocks, orphan pages and the redirect chains that hide whole pages. From there the fixes are ordered by impact: crawl blocks and broken internal links first; then indexation faults; then speed; then structure — headings, titles, internal links and schema. Moving domains, changing platform or rebuilding a site is where rankings are most often lost quietly, so if a move is planned, the redirect map and URL inventory are prepared before launch and checked after, page by page for the URLs that earn. Every change is made on the site itself, not just recommended in a document, and every change is checked after it is made.
         </p>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          Speed deserves a word of its own, because it is where many Pakistan websites lose the most. Mobile connections vary, handsets vary, and a page that loads in two seconds on a fast office connection can take far longer on the connection a customer actually has. That speed work is website speed optimization services in practice, and it is measured on the pages that matter: the heaviest culprits — usually images, third-party scripts and unneeded code — are trimmed until the measurements improve. The same care applies to Core Web Vitals: alongside Core Web Vitals optimization services, loading, interactivity and visual stability are checked together, because a page that jumps around while it loads is a page visitors leave. For a shop, that same check is a Core Web Vitals audit for ecommerce: the product and checkout pages get measured first, because that is where a slow load costs a sale. If you want the full list I work through, my technical SEO checklist for 2026 is on the blog, and it is the same technical SEO checklist I use as a starting point on client sites.
+          Speed deserves a word of its own. Mobile connections vary, handsets vary, and a page that loads in two seconds on a fast office connection can take far longer on the connection a customer actually has. Speed is measured on the pages that matter: the heaviest culprits — usually images, third-party scripts and unneeded code — are trimmed until the measurements improve. Loading, interactivity and visual stability are checked together, because a page that jumps around while it loads is a page visitors leave. For a shop, product and checkout pages get measured first, because that is where a slow load costs a sale.
         </p>
       </section>
 
@@ -242,7 +242,7 @@ export default function TechnicalSeoPage() {
           Strategy
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          The strategy is to treat the site as a search engine sees it, not as its owner sees it. That means starting with access and ending with proof. A page that cannot be crawled is fixed before a page that merely needs a better title, because the first problem hides the page entirely while the second only weakens it. That order holds whether the site is a small business site, an ecommerce store, a startup, a WordPress build, a Shopify store or a large website with thousands of pages — technical SEO services for small business, technical SEO services for ecommerce, technical SEO services for startups, technical SEO services for WordPress, technical SEO services for Shopify and technical SEO services for large websites all start from the same crawl, then diverge where the platform demands it. The same order applies to speed: the heaviest pages are trimmed first, because they slow down the most visitors. And nothing is called finished until it has been measured again — a fix that has not been verified is only a guess. Businesses comparing the best technical SEO services Pakistan has to offer, or looking for affordable technical SEO services Pakistan, get the same discipline: the work is done, checked, and shown to have worked.
+          The strategy is to treat the site as a search engine sees it, not as its owner sees it. That means starting with access and ending with proof. A page that cannot be crawled is fixed before a page that merely needs a better title, because the first problem hides the page entirely while the second only weakens it. That order holds whatever the site is built on — the work starts from the same crawl, then diverges where the platform demands it. The same order applies to speed: the heaviest pages are trimmed first, because they slow down the most visitors. And nothing is called finished until it has been measured again — a fix that has not been verified is only a guess.
         </p>
         <ul className="mt-6 list-disc space-y-3 pl-6 text-neutral-700">
           {strategyPoints.map((point) => (
@@ -275,17 +275,17 @@ export default function TechnicalSeoPage() {
           Who this is for
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700 group-hover:text-white/85">
-          This service is for businesses whose websites have never had a technical check, and for owners who suspect the problem is the site rather than the content — pages that will not rank, a site that feels slow, or a redesign that looks finished but brings no extra traffic. It suits Lahore businesses on older WordPress or custom builds, Pakistan-wide sites with large page counts, and any owner planning new content who wants the foundations fixed before more pages are added. If the words on your site are good but the rankings are not, the cause is usually technical, and this is the work that finds it. Some clients come to me as a freelance technical SEO consultant; others as a freelance technical SEO consultant Pakistan businesses hire for a single audit; and ecommerce owners often need a technical SEO consultant for ecommerce, or a technical SEO consultant Pakistan based, to untangle a store that has grown faster than its structure. Lahore owners sometimes search for a technical SEO consultant Lahore — whoever you are, you work with me directly. WordPress owners ask me for canonical tag audit services for WordPress in particular — a plugin can stamp the wrong canonical on hundreds of pages before anyone notices, and I check every one of them.
+          This service is for owners whose content is fine but whose rankings are not; shops where product and checkout pages load slowly; sites that were redesigned and never recovered traffic; and anyone about to add lots of new pages on shaky foundations. If the words on your site are good but the rankings are not, the cause is usually technical, and this is the work that finds it. To start I need Search Console access and, for implementation, site or CMS access. If you only want the diagnosis first, that is the audit service linked above — this page is for getting the fixes done.
         </p>
       </section>
 
       {/* Service area */}
       <section aria-labelledby="service-area-heading" className="mt-16 max-w-4xl">
         <h2 id="service-area-heading" className="text-3xl font-bold tracking-tight text-neutral-900">
-          Technical SEO for Pakistan websites
+          Measured in real conditions
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-          Pakistan websites face conditions that make technical care matter more, not less. Many customers browse on mobile, on varied connections, and on handsets that are not the latest models — so a page that is merely fast on a desktop test can still be slow for the people it needs to reach. Search in Lahore and across Pakistan also leans heavily on local results, which means location pages and local structure need to be right, not just present. This service is built around those realities: speed is measured in the conditions customers actually experience, crawl and indexation are checked for the pages that serve local buyers, and the fixes are prioritised for the traffic a Pakistan business can genuinely win. That local focus is why the work covers technical SEO services Lahore and technical SEO services in Lahore Pakistan, as well as technical SEO services Karachi and technical SEO services Islamabad for businesses serving those cities. It also covers the specific fixes those cities search for: website crawl error fix services Pakistan, Core Web Vitals optimization Pakistan and Core Web Vitals optimization Lahore, so the pages local buyers land on are fast, crawlable and stable.
+          Many customers browse on mobile, on varied connections, and on handsets that are not the latest models — in Pakistan and in plenty of other markets too. A page that is merely fast on a desktop test can still be slow for the people it needs to reach. So speed is measured in the conditions customers actually experience, crawl and indexation are checked for the pages that earn, and fixes are prioritised for traffic the business can genuinely win. I am based in Lahore and work with businesses in Pakistan and worldwide; the technical checks do not change with the postcode, only the conditions they are measured in.
         </p>
       </section>
 
@@ -331,7 +331,7 @@ export default function TechnicalSeoPage() {
       <div className="mt-20">
         <CtaBand
           title="Ready to talk about Technical SEO?"
-          description="Tell me about your goals — whether you want to hire technical SEO expert help for one audit, or hire technical SEO expert Pakistan support for ongoing fixes — and I'll reply with an honest assessment of what this service can — and can't — do for you."
+          description="Tell me what your site is doing — pages not ranking, a slow store, a redesign that brought nothing — and I'll reply with an honest assessment of what technical work can and cannot do for it. No ranking promises; the measurements will speak."
         />
       </div>
     </main>
