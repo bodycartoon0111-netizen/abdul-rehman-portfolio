@@ -20,6 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // revised 2026-12-11 (keyword application + internal/external linking).
     // Bump this date whenever those pages are edited again.
     const modified20261211 = new Date("2026-12-11");
+  const modified20261216 = new Date("2026-12-16");
+  const modified20261218 = new Date("2026-12-18");
     // Blog index changes with every new post: derive from the newest
     // publishedAt so lastmod can never go stale.
     const blogLastModified = getPostSlugs()
@@ -34,13 +36,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" | "monthly" | "yearly";
     priority: number;
   }[] = [
-    { path: "", lastModified: modified20261211, changeFrequency: "weekly", priority: 1 },
+    { path: "", lastModified: modified20261218, changeFrequency: "weekly", priority: 1 },
     { path: "/about", lastModified: modified20261211, changeFrequency: "monthly", priority: 0.7 },
     { path: "/services", lastModified: modified20261211, changeFrequency: "monthly", priority: 0.8 },
     // Granular service pages (standalone page.tsx files, not in data/services).
-    { path: "/services/seo-audit", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/seo-audit", lastModified: modified20261216, changeFrequency: "monthly", priority: 0.8 },
     { path: "/services/keyword-research", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
-    { path: "/services/technical-seo", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/technical-seo", lastModified: modified20261216, changeFrequency: "monthly", priority: 0.8 },
     { path: "/services/off-page-seo", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.8 },
     // Industry pages (standalone page.tsx files).
     { path: "/industries/ecommerce", lastModified: modified20261206, changeFrequency: "monthly", priority: 0.7 },
@@ -69,7 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const s of services) {
     entries.push({
       url: `${base}/services/${s.slug}`,
-      lastModified: modified20261211,
+      lastModified: ["seo", "local-seo"].includes(s.slug) ? modified20261216 : modified20261211,
       changeFrequency: "monthly",
       priority: 0.8,
     });
