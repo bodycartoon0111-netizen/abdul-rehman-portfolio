@@ -74,6 +74,46 @@ const nextConfig: NextConfig = {
         destination: "/blog/performance-marketing",
         permanent: true,
       },
+      {
+        source: "/blog/choose-seo-consultant-pakistan-vs-agency",
+        destination: "/blog/how-to-choose-seo-specialist",
+        permanent: true,
+      },
+      {
+        source: "/blog/meta-ads-vs-google-ads-pakistan",
+        destination: "/blog/google-ads-vs-meta-ads",
+        permanent: true,
+      },
+      {
+        source: "/blog/ai-automation-small-marketing-teams-pakistan-workflows",
+        destination: "/blog/ai-automation-small-businesses",
+        permanent: true,
+      },
+      {
+        source: "/blog/technical-seo-checklist-2026-pakistani-websites",
+        destination: "/blog/technical-seo-checklist-for-websites",
+        permanent: true,
+      },
+      {
+        source: "/blog/ai-automation-small-marketing-team",
+        destination: "/blog/ai-automation-small-businesses",
+        permanent: true,
+      },
+      {
+        source: "/blog/ecommerce-seo-pakistan",
+        destination: "/blog/seo-for-ecommerce-websites",
+        permanent: true,
+      },
+      {
+        source: "/blog/how-long-does-seo-take-pakistan",
+        destination: "/blog/how-long-does-seo-take",
+        permanent: true,
+      },
+      {
+        source: "/blog/local-seo-lahore-google-business-profile-guide",
+        destination: "/blog/google-business-profile-pakistan",
+        permanent: true,
+      },
     ];
   },
 };
