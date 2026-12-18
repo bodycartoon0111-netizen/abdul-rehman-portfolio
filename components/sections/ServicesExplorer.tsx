@@ -89,7 +89,7 @@ export default function ServicesExplorer() {
 
           {/* Right: dynamic panel */}
           <Reveal delay={0.08}>
-            <article
+            <div
               key={active.slug}
               id={`service-panel-${active.slug}`}
               role="tabpanel"
@@ -192,7 +192,7 @@ export default function ServicesExplorer() {
                   Full details
                 </Link>
               </div>
-            </article>
+            </div>
           </Reveal>
         </div>
       </Container>
