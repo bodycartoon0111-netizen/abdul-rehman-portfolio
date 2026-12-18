@@ -53,7 +53,7 @@ export default function IndustryExplorer() {
         </Reveal>
 
         <Reveal delay={0.08} className="mx-auto mt-10 max-w-4xl">
-          <article
+          <div
             key={active.slug}
             role="tabpanel"
             aria-live="polite"
@@ -126,7 +126,7 @@ export default function IndustryExplorer() {
                 .
               </p>
             )}
-          </article>
+          </div>
         </Reveal>
       </Container>
     </section>
