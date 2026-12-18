@@ -58,12 +58,12 @@ export default function CredentialsBlock() {
           align="center"
         />
         <Reveal>
-          <dl className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
+          <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
             <Stat value={projects.length} label="Live projects" />
             <Stat value={services.length} label="Services offered" />
             <Stat value={technologyCount} label="Technologies" />
             <Stat value={industries.length} label="Industries served" />
-          </dl>
+          </div>
         </Reveal>
         <Reveal delay={0.1}>
           <p className="mx-auto mt-10 max-w-3xl text-center text-lg leading-relaxed text-muted-foreground">
