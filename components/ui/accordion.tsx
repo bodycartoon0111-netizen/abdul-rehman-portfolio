@@ -63,6 +63,7 @@ export function Accordion({ items, className, defaultOpen = -1 }: AccordionProps
               role="region"
               aria-labelledby={buttonId}
               aria-hidden={!open}
+              inert={!open}
               className={cn("accordion-panel", open && "is-open")}
               style={{
                 opacity: open ? 1 : 0,
