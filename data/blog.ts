@@ -2372,12 +2372,12 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
     excerpt:
       "SEO has no single price. This guide explains what drives the cost, how the common pricing models work, and how to judge a quote fairly — without a single price figure.",
     publishedAt: "2026-12-05",
-    updatedAt: "2026-12-06",
-    readingMinutes: 8,
+    updatedAt: "2026-12-20",
+    readingMinutes: 12,
     tags: ["SEO", "Pricing", "Small Business"],
     category: "SEO",
     sample: false,
-    metaTitle: "How Much Does SEO Cost? Pricing Models, ROI & Fair Quotes",
+    metaTitle: "How Much Does SEO Cost? What Drives the Price & How to Judge a Quote",
     metaDescription:
       "What drives the cost of SEO for a small business, how retainer and one-time pricing models work, and how to tell a fair quote from a bad one.",
     sections: [
@@ -2402,6 +2402,15 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
         ],
       },
       {
+        heading: "What a proper audit covers before anyone quotes",
+        paragraphs: [
+          "A quote without an audit is a guess. I say that in the first section of this post, and this is what the audit actually has to cover for the quote to mean anything.",
+          "First, the crawl: can search engines reach your important pages, and are they indexing the pages you want indexed — or pages you never meant to rank? Second, speed and mobile: does the site load fast on a real phone, on mobile data? Third, structure: does every important page sit a few clicks from the homepage, or is it buried behind filters and faceted URLs? Fourth, content: which pages exist, which are thin, and which questions have no page at all? Fifth, competitors: who ranks for the searches you want, and what are they doing that you are not? Sixth, the Business Profile: is it verified, complete, and consistent with the website?",
+          "That list is the basis of the quote. A provider who quotes without looking at any of it is a guess. And one more thing about the audit itself: read-only access to Search Console is enough for it. [Google's own guidance](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says that, and it also says no one can guarantee a #1 ranking — the same page, in plain words. If a provider asks for full access before they have explained what they will do, or guarantees a ranking, that is the moment to walk away.",
+          "My [SEO audit guide](/blog/seo-audit-guide) walks through the same checks in order, so you can see what a proper audit looks like before you pay for one.",
+        ],
+      },
+      {
         heading: "SEO pricing models explained: retainer vs one-time",
         paragraphs: [
           "SEO pricing models explained in plain terms: there are really only two shapes a proposal takes — a monthly retainer or a one-time project.",
@@ -2409,6 +2418,16 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
           "People often frame the choice as SEO cost vs PPC cost, and that comparison misses the point. Paid ads stop the moment you stop paying. SEO keeps working after the work is done, but it takes time to build. They are not two prices for the same thing — they are two different kinds of spending, and comparing them like-for-like will mislead you.",
           "The same comparison shows up as SEO cost vs Google Ads cost, and the honest answer is the same: ads buy speed, SEO buys compounding. Many businesses run both, and my [SEO vs Google Ads](/blog/seo-vs-google-ads) comparison walks through how to decide which one to start with. If you want the ads side in detail, the [Google Ads budget guide](/blog/google-ads-budget-guide) covers how budgets are actually built.",
           "If you are working out how to budget SEO for a startup, the model matters more than the number. Pick the shape of work you can sustain every month, and buy exactly that — a retainer you cannot sustain for six months is worse than a smaller one you can. Six months is not a random number — it is roughly how long the work takes to show, and I set out the month-by-month picture in my guide to [how long SEO takes](/blog/how-long-does-seo-take). And one more thing about models: a retainer with no reporting is a subscription, not a service. Whatever model you pick, the proposal should say what happens each month, who does the work, and how you will know it happened.",
+        ],
+      },
+      {
+        heading: "When SEO is the wrong first move",
+        paragraphs: [
+          "SEO is the right answer most of the time I get asked about it. Not every time. Saying so plainly is part of the job.",
+          "If you need enquiries this week, SEO is the wrong first move. It takes months to compound, and no honest provider will tell you otherwise. Ads bring visitors the day the campaign starts. That is what they are for. Run ads now, build SEO alongside them, and let the SEO take over the work gradually as it starts to bring its own enquiries. My comparison of [SEO vs Google Ads](/blog/seo-vs-google-ads) walks through that order properly.",
+          "If you cannot sustain a retainer for six months, do not sign one. A retainer you cancel in month three is worse than a smaller one you can keep, and worse than a one-time job you can finish. Start with an [SEO audit](/services/seo-audit) instead — one defined piece of work with a finish line — fix what it finds, and come back to a retainer when the budget is steady.",
+          "And if the site does not exist yet, do not buy SEO for it. Build the site first, properly, with the structure and speed right from day one. SEO on a site that has not been built is a conversation about a house with no foundations. Get the foundations in, then talk about ranking it.",
+          "The test is simple. If the business needs customers this week, start with ads. If the business can wait six months for compounding, start with SEO. If neither is true yet — no site, no steady budget — fix that first, and spend nothing on either until it is fixed.",
         ],
       },
       {
@@ -2440,6 +2459,15 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
         paragraphs: [
           "Do not compare prices; compare scope. Ask each provider to put in writing what happens in the first month, what happens every month after that, how success will be measured, and who actually does the work. Ask how they report, and ask to see a sample report. Ask what happens if you want to stop. For the freelancer-versus-agency split behind those quotes, see [what the 2026 pricing surveys actually say](/blog/freelancer-vs-agency-pricing-surveys-2026).",
           "Then check their own work: does their own website rank, is it fast, is it clear? A provider who cannot demonstrate their own craft is asking you to take it on faith. And remember that the cheapest proposal is rarely the cheapest outcome — work that does nothing costs you the fee and the months you lost. If you want a straight answer about what SEO services would involve for your business, [book a free consultation](/contact) — or message me on [WhatsApp on +92 371 4972789](https://wa.me/923714972789) — and ask the questions above. Bring another provider's proposal if you like; I will give you an honest second opinion, and if I am not the right fit, I will say so.",
+        ],
+      },
+      {
+        heading: "SEO cost in Pakistan: what actually changes",
+        paragraphs: [
+          "The drivers are the same everywhere — scope, competition, starting point. What changes in Pakistan is the shape of the market.",
+          "Most searches here are local first. A business in Lahore, Karachi, or Islamabad is usually found through Maps and local searches before anything national. That makes the Business Profile and local visibility a bigger share of the work than they would be for a business selling nationwide in a larger market. The competition is concentrated too — a few cities, a few trades, and the businesses that invest steadily pull away from the ones that do not.",
+          "The language mix matters as well. Customers search in English, in Roman Urdu, and in a mix of both, often on a phone, often with an area name in the phrase. A page written only for formal English searches misses the way people actually type. And most of the businesses asking are [small businesses](/blog/seo-for-small-businesses) — one shop, one clinic, one agency — so the work that pays back first is local: profile, reviews, area pages, and a fast site that works on a phone.",
+          "None of that changes the rule in this post: no figures here. The Pakistan numbers sit in my separate guide to [SEO services cost in Pakistan](/blog/seo-services-cost-pakistan), where the published market bands are labelled as market bands, not my prices. What this section gives you is the shape — local first, Maps-heavy, small-business budgets — so you can judge whether a quote fits your market, not someone else's.",
         ],
       },
       {
