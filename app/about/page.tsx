@@ -12,14 +12,14 @@ export const metadata: Metadata = {
     absolute: "About Abdul Rehman | SEO & Digital Marketing in Lahore",
   },
   description:
-    "I'm Abdul Rehman, a freelance SEO specialist in Lahore. I do the SEO, ads and website work myself — no agency layers, no hand-offs. Here's how I work.",
+    "I'm Abdul Rehman, a freelance SEO specialist based in Lahore, working worldwide. SEO, ads and websites done by one person — here's how I work.",
   alternates: { canonical: "/about" },
   openGraph: {
     siteName: BRAND_NAME,
     type: "website",
     title: "About Abdul Rehman | SEO & Digital Marketing in Lahore",
     description:
-      "I'm Abdul Rehman, a freelance SEO specialist in Lahore. I do the SEO, ads and website work myself — no agency layers, no hand-offs. Here's how I work.",
+      "I'm Abdul Rehman, a freelance SEO specialist based in Lahore, working worldwide. SEO, ads and websites done by one person — here's how I work.",
     url: absoluteUrl("/about"),
     images: [
       {
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "About Abdul Rehman | SEO & Digital Marketing in Lahore",
-    description: "I'm Abdul Rehman, a freelance SEO specialist in Lahore. I do the SEO, ads and website work myself — no agency layers, no hand-offs. Here's how I work.",
+    description: "I'm Abdul Rehman, a freelance SEO specialist based in Lahore, working worldwide. SEO, ads and websites done by one person — here's how I work.",
     images: [
       {
         url: absoluteUrl("/images/og-default.jpg"),
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const PHILOSOPHY = [
   {
     title: "Own the whole loop",
-    body: "Traffic without conversion is expense — and that is the SEO freelancer vs agency difference in one line: one person owns the whole loop, so nothing gets lost between teams. Conversion without traffic is a hobby. What does a freelance SEO consultant do, day to day? In my case, as an SEO consultant focused on measurable results, I find the broken thing, fix it, and measure whether it moved. As an SEO consultant who handles SEO end to end, I work the full loop — attract, convert, retain, automate — because fixing one link while the others break is how budgets die. That is how I judge SEO consultant client work and outcomes: did it move?",
+    body: "Traffic without conversion is expense. Conversion without traffic is a hobby. Day to day, I find the broken thing, fix it, and measure whether it moved — attract, convert, retain, automate — because fixing one link while the others break is how budgets die. That is how I judge the work: did it move?",
   },
   {
     title: "Boring beats clever",
-    body: "Fast pages, clear offers, honest tracking, consistent publishing. That is the point of working with a freelance SEO consultant for small business budgets: one person, one system, no agency overhead. The fundamentals compound; the clever hack expires. I'd rather build you something unsexy that works for five years — that is the work of a freelance SEO consultant for website growth, not a quick fix.",
+    body: "Fast pages, clear offers, honest tracking, consistent publishing. One person, one system, no agency overhead. I'd rather build you something unsexy that works for five years than chase a quick fix.",
   },
   {
     title: "Teach, don't mystify",
-    body: "You'll understand what I'm doing and why. No jargon walls, no black-box retainers. When you hire an SEO consultant who works directly with clients, you work with the person doing the work — no handoffs, no account managers. A client who understands the work makes better decisions — and better decisions grow businesses. If you are weighing independent SEO consultant vs in-house hire, start by talking to the person who will actually do the work.",
+    body: "You'll understand what I'm doing and why. No jargon walls, no black-box retainers. You work with the person doing the work — no handoffs, no account managers. A client who understands the work makes better decisions.",
   },
 ];
 
@@ -154,7 +154,7 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={0.08}>
                 <h1 id="about-heading" className="mt-4 text-4xl font-black leading-[1.06] tracking-tight text-ink md:text-6xl">
-                  Abdul Rehman — <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">Freelance SEO Specialist Portfolio</span>
+                  About <span className="bg-gradient-to-r from-pine-bright via-pine to-gold bg-clip-text text-transparent">Abdul Rehman</span>
                 </h1>
                 <p className="mt-4 text-2xl font-black leading-tight tracking-tight text-ink md:text-3xl">
                   Marketing brain.<br />
@@ -163,14 +163,7 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={0.16}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-                  I&apos;m Abdul Rehman, a freelance <Link href="/services/seo" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">SEO consultant in Lahore</Link>. I do{" "}
-                  <Link href="/services" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">
-                    SEO, performance marketing, and websites I build myself
-                  </Link>{" "}
-                  — then automate the work so it keeps running when nobody&apos;s watching. If you are still deciding who to hire, the checklist in <Link href="/blog/how-to-choose-seo-specialist" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">how to choose an SEO specialist</Link> is the one I would use on me. One person, no agency layers, no handoffs: when the person running your ads can also rewrite the landing page, tracking gets fixed in hours, not sprints.{" "}
-                  <Link href="/contact" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">
-                    Start a project
-                  </Link>.
+                  I&apos;m Abdul Rehman, a freelance SEO specialist based in Lahore, Pakistan, working with businesses worldwide. I help small and growing businesses get found on Google and turn that visibility into enquiries — and because I also build websites and run ads, the SEO doesn&apos;t stop at a report. If a page needs rewriting or tracking needs fixing, I do it myself instead of handing you a list. You deal with me directly, in English or Roman Urdu. <Link href="/contact" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">Start a project</Link>.
                 </p>
               </Reveal>
               <Reveal delay={0.24}>
@@ -224,26 +217,23 @@ export default function AboutPage() {
               <Reveal>
                 <h2 className="h2 text-balance">My Story — From Code to Growth</h2>
                 <p>
-                  My SEO consultant biography starts on the technology side — learning how websites are actually built,
+                  I started on the technology side — learning how websites are actually built,
                   not just how they look in a page builder — that is still how I approach <Link href="/services/web-development" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">building websites for clients</Link> today. Writing code teaches you something
                   marketing courses don&apos;t: everything on the web is changeable, measurable,
-                  and improvable. That is the short version of my freelance SEO consultant background and approach — I started in code and stayed close to it — and this SEO freelancer portfolio shows the work, not just the story.
+                  and improvable. I started in code and stayed close to it.
                 </p>
               </Reveal>
               <Reveal>
                 <p>
                   Then came the harder question: who finds the things I build? That led into
-                  SEO — the slow, compounding discipline of earning attention from search — and
-                  from there into paid acquisition — the work I now do as a freelance digital marketing consultant Lahore businesses hire directly — where every mistake has a price tag and
-                  every lesson is written in revenue. That paid side is now split between <Link href="/services/google-ads" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">Google Ads for buyers who are already searching</Link> and <Link href="/services/meta-ads" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">Meta Ads for creating the demand first</Link>. That is the SEO consultant about me version in one paragraph: I learned to build first, then learned to be found. Everything here is about freelance SEO consultant work done by one person, end to end — I work as an SEO consultant for content and technical SEO, so both sides sit with one person.
+                  SEO, and from there into paid acquisition, where you learn quickly what a click is worth when the budget is real. That paid side is now split between <Link href="/services/google-ads" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">Google Ads for buyers who are already searching</Link> and <Link href="/services/meta-ads" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">Meta Ads for creating the demand first</Link>. I learned to build first, then learned to be found.
                 </p>
               </Reveal>
               <Reveal>
                 <p>
                   Today I work the full loop — for startups and for B2B businesses. The same person who plans your keyword strategy
                   builds your landing pages, wires your conversion tracking, manages your ad
-                  spend, and automates your follow-up. The automation side has grown into its own service — <Link href="/services/ai-automation" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">AI workflows for follow-up and reporting</Link> — because that is where small teams lose the most hours. Fewer handoffs, fewer excuses, one
-                  accountable owner for growth. Why hire a freelancer instead of an agency? Because the work is simple: you talk to the person doing the work. I work independently, and I keep every engagement one-to-one — that is what it looks like when the person doing the work is the person you hired. I will not claim to be the best in Lahore — fit matters more than superlatives.
+                  spend, and automates your follow-up. The automation side has grown into its own service — <Link href="/services/ai-automation" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">AI workflows for follow-up and reporting</Link> — because that is where small teams lose the most hours. You talk to the person doing the work, and I keep every engagement one-to-one. I will not claim to be the best in Lahore — fit matters more than superlatives.
                 </p>
               </Reveal>
             </div>
@@ -257,7 +247,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Philosophy"
             title="What I believe about growth"
-            lede="Three convictions that shape every engagement — and every project in this freelance SEO expert portfolio."
+            lede="Three convictions that shape every engagement."
             align="center"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
@@ -292,7 +282,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Skills"
             title="Two disciplines, one operator"
-            lede="My SEO consultant experience and skills cover both sides — the work I do as a freelance SEO expert Lahore businesses hire directly, as an SEO consultant for ecommerce businesses, and as a freelance SEO consultant for online stores. The rare part isn't knowing both — it's knowing how they connect."
+            lede="Marketing and development are usually two different people. The rare part isn't knowing both — it's knowing how they connect."
             align="center"
           />
           <div className="mx-auto mt-14 grid max-w-4xl gap-6 md:grid-cols-3">
@@ -322,8 +312,8 @@ export default function AboutPage() {
         <Container>
           <SectionHeading
             eyebrow="Journey"
-            title="From curiosity to growth systems"
-            lede="Six stages, one direction — scroll to walk through my SEO consultant work history and my SEO consultant credentials and experience."
+            title="How the work developed"
+            lede="Six stages, one direction."
             align="center"
           />
           <div className="mx-auto mt-16 max-w-4xl">
@@ -340,7 +330,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Toolbox"
             title="The technology ecosystem"
-            lede="This freelance SEO specialist portfolio runs on the stack below — every tool earned its place by solving a real problem. Here's what each one is for."
+            lede="The stack below is what I actually work with — every tool earned its place by solving a real problem."
             align="center"
           />
           <div className="mt-14 space-y-10">
@@ -385,12 +375,12 @@ export default function AboutPage() {
         <Container>
           <SectionHeading
             eyebrow="Location"
-            title="Based in Lahore, Working Across Pakistan"
+            title="Based in Lahore, working worldwide"
             align="center"
           />
           <div className="mx-auto mt-8 max-w-2xl text-center text-[17px] leading-relaxed text-ink">
             <p>
-              I am based in Lahore, and I work across DHA, Gulberg, Johar Town, Model Town, Bahria Town, Wapda Town, Cantt and Faisal Town — clients here can meet me face to face, and remote work is no different. Across Pakistan, I work remotely with teams in Karachi, Islamabad, Rawalpindi, Faisalabad and Multan — clients hire me directly, and Lahore businesses can meet me in person. I also work with service businesses — consultation available in English and Roman Urdu. Education is one sector I work in often; <Link href="/industries/education" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">how I market schools and institutes</Link> is written up separately.
+              Lahore is home — clients here can meet me face to face. Most of my work is remote: businesses across Pakistan (Karachi, Islamabad, Rawalpindi, Faisalabad, Multan) and clients worldwide. Consultation is available in English and Roman Urdu. Education is one sector I work in often; <Link href="/industries/education" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">how I market schools and institutes</Link> is written up separately.
             </p>
           </div>
         </Container>
@@ -406,7 +396,7 @@ export default function AboutPage() {
           />
           <div className="mx-auto mt-8 max-w-2xl text-center text-[17px] leading-relaxed text-ink">
             <p>
-              If you want to hire freelance SEO consultant Lahore expertise, or an SEO consultant for local businesses, every engagement starts with a free SEO audit and a plain-language plan from Abdul Rehman SEO consultant Lahore. Lately that plan also covers AI search, because clients keep asking about <Link href="/blog/how-to-rank-in-chatgpt" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">showing up in ChatGPT answers</Link>. This Lahore SEO consultant portfolio is the short version. When you hire a freelance SEO consultant, you should get the person doing the work, not a handoff chain. My freelance SEO consultant services combine SEO, ads, websites and automation, and I work as a freelance SEO consultant for lead generation too — read how engagements combine on the{" "}
+              I start with what&apos;s actually broken or missing, fix it in order of impact, and measure whether it moved. You&apos;ll know what I&apos;m doing and why — no jargon walls, no black-box retainer. That plan also covers AI search now, because clients keep asking about <Link href="/blog/how-to-rank-in-chatgpt" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">showing up in ChatGPT answers</Link>. See how engagements combine on the{" "}
               <Link href="/services" className="font-semibold text-pine underline decoration-pine/40 underline-offset-4 hover:text-ink">
                 services page
               </Link>
@@ -427,7 +417,7 @@ export default function AboutPage() {
               <SectionHeading
                 eyebrow="Working with me"
                 title="Six rules I work by"
-                lede="Non-negotiables — and if you are wondering how to choose a freelance SEO consultant, start here. If any of these sound wrong for you, we're probably not a fit — and that's fine. To hire SEO consultant in Lahore support from the person who does the work, or to contact freelance SEO consultant Lahore help directly, start a project. I also work as an SEO consultant for coaches and consultants — the same six rules apply."
+                lede="Non-negotiables. If any of these sound wrong for you, we're probably not a fit — and that's fine."
                 align="left"
               />
               <Reveal delay={0.1} className="mt-8">
