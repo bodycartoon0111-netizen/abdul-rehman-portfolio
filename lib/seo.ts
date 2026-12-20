@@ -282,7 +282,7 @@ export function buildLocalBusinessJsonLd(
       longitude: 74.3587,
     },
     areaServed: [
-      "Lahore (DHA, Gulberg, Johar Town, Model Town, Bahria Town, Wapda Town, Cantt, Faisal Town)",
+      "Lahore",
       "Karachi",
       "Islamabad",
       "Rawalpindi",
