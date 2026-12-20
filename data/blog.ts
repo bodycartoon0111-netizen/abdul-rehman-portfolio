@@ -2709,8 +2709,8 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
     excerpt:
       "Performance marketing only works when results are tracked. The channels, tracking, landing pages and testing behind campaigns that grow and pay back.",
     publishedAt: "2026-12-05",
-    updatedAt: "2026-12-06",
-    readingMinutes: 12,
+    updatedAt: "2026-12-20",
+    readingMinutes: 16,
     tags: ["Performance Marketing", "Google Ads", "Meta Ads"],
     category: "Paid Ads",
     sample: false,
@@ -2758,12 +2758,40 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
         ],
       },
       {
+        heading: "The funnel in practice: ad, landing page, follow-up",
+        paragraphs: [
+          "A funnel is three steps, and most businesses only work on the first one. The ad gets the click. The landing page gets the enquiry. The follow-up gets the sale. A leak at any step wastes the money spent on the step before it.",
+          "The follow-up is where most of the money is lost, quietly. A visitor fills in a form at 11 in the morning and gets a reply the next day — by then they have called someone else. A visitor messages on WhatsApp and waits hours for an answer — by then the need has passed. Speed is not a nice extra here. It is the funnel. The businesses I see winning are the ones that answer fast, with a real person, and with the next step already clear: a call time, a visit, a quote.",
+          "The follow-up also needs the same honesty as the ad. If the ad promised a free consultation, the reply should book it, not ask the visitor to fill in another form. If the ad showed a price range, the reply should not pretend the price was never mentioned. Every extra step between the enquiry and the answer is a place where the visitor leaves.",
+          "Brand marketing is a different job from this one. Brand work buys memory — people knowing your name when they need you later. Performance work buys action now. A small business usually needs the second one first, because memory does not pay this month's bills. Once the performance system works — tracking honest, landing page matched, follow-up fast — brand work can sit on top of it. Not instead of it.",
+          "For stores, the same three steps apply with different names: the ad, the product page, and the checkout. My guide to [SEO for ecommerce websites](/blog/seo-for-ecommerce-websites) covers the product-page half of that funnel — the descriptions, the schema, and the details buyers check before they buy.",
+          "Source: Google Ads Help — [set up conversion tracking](https://support.google.com/adwords/answer/6095821).",
+        ],
+      },
+      {
         heading: "Budgets and testing: factors, not figures",
         paragraphs: [
           "Every business asks the same question: how much should I spend? The honest answer is that it depends — on your market, your margins, your goal, and what a customer is worth to you. This guide deliberately gives no figures, because a number printed without context would be meaningless. What matters is how the budget is managed, not how large it is. My [Google Ads budget guide](/blog/google-ads-budget-guide) walks through the factors that shape a budget, if you want the fuller version of that thinking.",
           "Start small and learn: a new campaign should begin with a test budget, a small set of audiences, and one clear goal — the first job is to learn what works, not to spend the most. The campaigns that waste money are the ones that start large, with no test, and no plan for what happens when the first results come in.",
           "The same approach works whatever the goal. Performance marketing for low budget campaigns is not a smaller version of a big campaign — it is a narrower one: one audience, one offer, one landing page, and the discipline to stop what does not work. Performance marketing for new product launches flips that around: the first job is learning, not selling — which message lands, which audience responds, which offer gets a reaction. Performance marketing for holiday campaigns has a deadline built in, so the testing has to happen before the season, not during it. And performance marketing for high ticket offers plays a longer game: the enquiry might take weeks to close, so the tracking has to follow the lead all the way to the sale, or the campaign will look like a failure when it is not.",
           "Test one thing at a time: one ad against another, one audience against another, one landing page against another. Change everything at once and you learn nothing. Keep the winners, pause the losers, and let the budget follow the evidence. That is the whole method: small tests, honest numbers, and budget that moves toward what works.",
+        ],
+      },
+      {
+        heading: "What a good return looks like — without a magic number",
+        paragraphs: [
+          "Every advertiser asks for the number. What is a good return on ad spend? What should a lead cost? I do not give a number in this post, because a number without your margins means nothing — and a number borrowed from someone else's business will mislead you twice.",
+          "A good return depends on three things. First, your margin: what is left after the product, the delivery, and the cost of serving the customer. Second, repeat purchase: a customer who buys once and a customer who buys every month are worth different amounts, so the same ad cost is a good deal for one and a bad deal for the other. Third, your lead-to-sale rate: how many enquiries actually become paying customers.",
+          "The same ROI question comes up on the organic side too, and my guide to [how much SEO costs](/blog/seo-services-cost-guide) answers it the same way — scope first, number second, and never a figure without context.",
+        ],
+      },
+      {
+        heading: "Scaling: what to scale first",
+        paragraphs: [
+          "Scaling is the part of the FAQ that deserves a full section, because it is where good campaigns usually break. The rule is simple: scale the winner, and scale it one thing at a time.",
+          "First, scale the audience that already converts — more budget to the ad set that brings closed sales, not to the one with the cheapest clicks. Then, if the cost per good lead holds, scale the budget in steps, not jumps. A budget doubled overnight behaves differently from a budget raised by a third and watched for a week. Watch what happens to the cost per closed sale at each step, not just the cost per click.",
+          "Then scale the creative, one new ad against the winner. Not five new ads at once — one, so you know which one did the work. And when the cost per good lead starts climbing and stays climbed, stop. That is the audience running out, or the creative going stale. Pause, refresh the creative with a real photo of real work, and start the test again.",
+          "What not to scale: a campaign that has not yet proven it can bring a closed sale. Scaling an unproven campaign does not fix it. It just spends the same mistake faster.",
         ],
       },
       {
