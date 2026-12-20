@@ -1,12 +1,8 @@
 import Link from "next/link";
 
-import { industries } from "@/data/industries";
-import { projects } from "@/data/projects";
-import { services } from "@/data/services";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { Stat } from "@/components/ui/stat";
 
 const PROCESS_STEPS = [
   {
@@ -44,10 +40,6 @@ const NO_FAKE_GUARANTEES =
   "I won't promise page-one rankings — anyone who guarantees that is selling something. I will show you exactly what's being done and what it's producing.";
 
 export default function CredentialsBlock() {
-  const technologyCount = new Set(
-    services.flatMap((service) => service.technologies),
-  ).size;
-
   return (
     <section className="bg-paper py-16 md:py-20">
       <Container>
@@ -57,20 +49,11 @@ export default function CredentialsBlock() {
           lede="Verified facts only — no invented testimonials, ratings, revenue figures or ranking claims."
           align="center"
         />
-        <Reveal>
-          <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
-            <Stat value={projects.length} label="Live projects" />
-            <Stat value={services.length} label="Services offered" />
-            <Stat value={technologyCount} label="Technologies" />
-            <Stat value={industries.length} label="Industries served" />
-          </div>
-        </Reveal>
         <Reveal delay={0.1}>
           <p className="mx-auto mt-10 max-w-3xl text-center text-lg leading-relaxed text-muted-foreground">
-            I am Abdul Rehman — an SEO consultant and full-stack web developer
-            based in Lahore, Pakistan. I help businesses across Pakistan get
-            found and get leads by building search-friendly websites and
-            running full-funnel campaigns.
+            I am Abdul Rehman — a freelance SEO specialist and web developer
+            based in Lahore, Pakistan, working worldwide. I help businesses get
+            found on Google and turn that visibility into enquiries.
           </p>
         </Reveal>
         <div className="mt-12 grid gap-8 lg:grid-cols-2">
@@ -121,7 +104,7 @@ export default function CredentialsBlock() {
               href="/contact"
               className="group inline-flex items-center gap-2 rounded-full bg-pine px-7 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-white transition-transform hover:scale-[1.03]"
             >
-              Book a free consultation
+              Start a project
             </Link>
             <Link
               href="/about"
