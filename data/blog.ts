@@ -2413,12 +2413,12 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
     excerpt:
       "Property buyers start on Google. This guide explains how neighborhood pages, your Business Profile, reviews and photos turn searches into visits and calls.",
     publishedAt: "2026-12-05",
-    updatedAt: "2026-12-06",
-    readingMinutes: 9,
+    updatedAt: "2026-12-20",
+    readingMinutes: 13,
     tags: ["Real Estate", "SEO", "Local SEO"],
     category: "Local SEO",
     sample: false,
-    metaTitle: "Real Estate SEO: Get Found by Property Buyers First",
+    metaTitle: "Real Estate SEO: Area Pages, Business Profile & Reviews That Bring Calls",
     metaDescription:
       "Real estate SEO puts your listings in front of buyers. Neighborhood pages, your Business Profile, reviews and photos that turn searches into calls.",
     sections: [
@@ -2486,6 +2486,33 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
           "Property buyers search on their phones, usually while they are out — standing in a street they like, or sitting in a car outside a house they have just seen. Your website has to [load fast](/blog/fast-website-seo-nextjs) on a mobile connection and make calling you the easiest thing on the page.",
           "A listing page full of uncompressed photos will load slowly, and a slow page loses the buyer to the next listing. Compress images and keep the page light — my [technical SEO checklist](/blog/technical-seo-checklist-for-websites) walks through the basics.",
           "Your phone number should be visible and tappable on every page, on every screen size, without scrolling. And WhatsApp: many buyers prefer to message first. A WhatsApp button on listing pages is not a nice extra — for many buyers, it is the way they contact you. If those two contact paths work, you are already ahead of most property websites."
+        ],
+      },
+      {
+        heading: "The first 90 days: what to do in order",
+        paragraphs: [
+          "Most property sites fail because they try to do everything in the first week. I work in a fixed order, and the order matters more than the speed.",
+          "Weeks one and two belong to the Business Profile. Fix the category first — \"real estate agency\" as the primary category, nothing stuffed into the name — then the name, address, and phone number, exactly as they appear on the website. Add real photos of the office and the team, and check the verification status. An unverified profile limits everything that comes after it, so I sort that out before I write a single page. My guide to the [Google Business Profile mistakes that cost customers](/blog/google-business-profile-mistakes) walks through the same fixes in order, including what to do when Google asks you to verify.",
+          "Weeks three to six are for area pages. Pick the five areas where you do the most business and write one honest page for each — the streets, the property types, what drives prices there, the schools and markets nearby. One page a week is a realistic pace for a working agency. Do not write fifty pages in a weekend. Search engines recognise copied area pages immediately, and buyers do too.",
+          "Weeks seven to ten are for reviews and listings. Ask every happy client for a review while the deal is fresh, and answer every review that comes in. At the same time, clean the listings: full descriptions, real photos of every room, and a visible way to call. A listing with two dark photos will be skipped for a listing with ten clear ones, every time.",
+          "Weeks eleven to thirteen are for measuring. Count the calls from the profile, the WhatsApp messages from listing pages, and the enquiries that name a specific area page. An area page with traffic and no calls needs better listings or a clearer call to action — not more traffic. That is the point where I decide, with the client, whether ads make sense while the organic work builds, or whether the organic work alone is enough for now.",
+          "Sources: Google Business Profile Help — [how local ranking works](https://support.google.com/business/answer/7091) and [verification](https://support.google.com/business/answer/7107242).",
+        ],
+      },
+      {
+        heading: "The portals rank for the big searches — you win the specific ones",
+        paragraphs: [
+          "Here is the honest picture. The big property portals win the broad searches. A buyer typing a city name and \"houses for sale\" will see portal pages first, and no single agency is going to push them aside on that search. Trying to is a waste of money.",
+          "Your pages win the specific searches. A buyer typing an area name and a property type — a three-bedroom house in one neighbourhood, a flat near one station — is ready to talk, and that is the search an agency page can win. Portals cannot write about one street the way someone who works that street can. They cannot say which side of the road gets the evening sun, which block has the better water pressure, or which streets buyers ask about by name.",
+          "That is why the area pages matter more than the homepage. The homepage introduces the agency. The area page answers the buyer. Write the area page for the person standing in that street with a phone in their hand, not for a search engine. If you cannot answer the questions about an area — what sets the price there, who it suits, what is nearby — do not claim to serve it yet. Five honest area pages beat fifty copied ones, and they beat a homepage that tries to rank for a whole city.",
+        ],
+      },
+      {
+        heading: "What decides the cost — without a price list",
+        paragraphs: [
+          "There is no price list in this post, deliberately. A number printed without context would be the least honest thing in it. What I can tell you is what decides the cost, so you can judge a quote fairly.",
+          "First, how many areas you cover. Five area pages is one job; twenty is another. Second, how many listings you carry and how bad their current state is — thin listings with two photos each take real fixing time. Third, how competitive your areas are. A quiet neighbourhood with two agencies costs less to win than a busy one with twenty. Fourth, whether the Business Profile work is included — category, photos, reviews, verification — or whether that is a separate job. Fifth, whether you want ads running while the organic work builds.",
+          "A quote that does not ask about any of this is a guess. Ask the provider to put in writing what happens in the first month, what happens every month after that, how success will be measured, and who actually does the work. My guide to [how much SEO costs](/blog/seo-services-cost-guide) explains the same test in detail — scope first, number second, and never the other way round.",
         ],
       },
       {
