@@ -1275,11 +1275,12 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
     excerpt:
       "The stores I look at usually have the same problem: good products, fine photos, and almost no search traffic. The owner assumes SEO does not work for their niche.",
     publishedAt: "2026-11-22",
-    readingMinutes: 9,
+    updatedAt: "2026-12-20",
+    readingMinutes: 13,
     tags: ["SEO", "Ecommerce", "Online Store"],
     category: "SEO",
     sample: false,
-    metaTitle: "SEO for Ecommerce Websites: A Practical Growth Strategy",
+    metaTitle: "SEO for Ecommerce: Product Schema, Duplicate Pages & Rich Results",
     metaDescription:
       "SEO for ecommerce websites: how I structure product and category pages, fix duplicate content, and turn search traffic into orders that actually arrive.",
     sections: [
@@ -1315,6 +1316,35 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
           "Structured data is the markup that tells Google what a page is: a product, its price, its availability, its reviews. When it is set up right, a search result can show the price, the stock status, and the review stars before anyone clicks. That changes the click. A listing that shows a price and an in-stock note gets picked over a bare blue link. Ecommerce SEO for customer reviews starts with the same markup: real reviews on the product page, marked up so Google can show the stars, and answered when they are bad.",
           "I do not treat schema as decoration. It has to match the page. If the markup says a product is in stock and the page says it is not, that mismatch erodes trust with Google and with the buyer. Set it up once, check it in Google's Rich Results Test, and recheck it whenever the store changes — a new theme, a new app, a redesign can all break it silently. How that setup looks depends on the platform — on WordPress it usually lives in the SEO plugin, and my [WordPress SEO checklist](/blog/wordpress-seo) walks through the settings that matter.",
           "Images carry weight too. Every product image needs a descriptive file name and alt text that says what the image shows. Ecommerce SEO for image search starts with those two jobs: a file name and alt text that say what the image shows, so the product can be found by people searching pictures as well as words. Compress the images before upload. [A product page with six uncompressed photos loads slowly on a phone](/blog/fast-website-seo-nextjs), and a slow page loses buyers before they read a word. Speed is part of SEO for ecommerce websites because it is part of shopping: nobody waits for a store that will not open. Ecommerce SEO for site speed on product pages is that same test applied to the page itself: compress the images, keep the page light, and check it on a phone, because that is where most buyers meet it. Ecommerce SEO for mobile shopping is the same page with a buyer on a phone: the price, the sizes, and the buy button have to be easy to reach with one thumb, or the shopper leaves.",
+        ],
+      },
+      {
+        heading: "Product schema: what it is and what it actually does",
+        paragraphs: [
+          "Product schema is a small block of structured data on a product page that tells Google, in a format it can read precisely, what the page is selling. The name, the price, whether it is in stock, the rating, the reviews — all of it, in one place, in Google's own vocabulary.",
+          "Here is what it does, and what it does not do. It does not make a product rank. Ranking still comes from the page, the links, and the relevance. What schema does is change how the product looks when it does show up — the price, the stock status, and the stars can appear right there in the search result, before the visitor has clicked anything. That is a visibility win, not a ranking win, and it matters because a result with a price and a rating gives the buyer more to compare before clicking.",
+          "The most common mistake I see is schema that lies. A product marked in stock that is actually out of stock. A rating of five stars with no reviews behind it. A price that has not been updated since last year. Google can ignore or drop the rich result when the data does not match the page. The rule is simple: schema must say exactly what the page says. If the page says out of stock, the schema says out of stock. If there are no reviews, there is no rating in the schema.",
+          "Start with the products that already get traffic. Add schema to the top twenty, check that the data matches the page, and test it. A store with five hundred products does not need schema on all of them on day one — it needs it right on the ones people already find.",
+          "Source: Google Search Central — [merchant listing structured data](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing).",
+        ],
+      },
+      {
+        heading: "Duplicate product pages: how to fix them properly",
+        paragraphs: [
+          "Most stores have duplicates without knowing it. The same product in two categories, the same product in two colours with separate URLs, a product page that exists at three different addresses because of filters. To a visitor these are the same product. To a search engine they are three pages competing with each other — and none of them winning.",
+          "The fix is the canonical tag. It is a small line in the page's code that says: this page is the main version, the others point to it. Google's own guidance on consolidating duplicate URLs explains exactly how it works, and the rule behind it is worth understanding: pick one URL as the canonical version, and make every duplicate point to it. Do not try to rank all three. Rank one, properly.",
+          "There are two mistakes I see constantly. The first is canonicalising to a page that does not exist, or to a page that redirects somewhere else — a canonical that points to a dead end is ignored. The second is canonicalising a page that is genuinely different. A red shirt and a blue shirt are the same product in two colours — one canonical. A shirt and a pair of trousers are different products — separate pages, no canonical between them. If a buyer would compare them side by side, they are different products.",
+          "And one more thing: canonical tags do not delete pages. The duplicate URLs still exist, and visitors can still reach them. That is fine. The canonical is a signal to search engines about which version to show, not a deletion. The store keeps working the way it always did — the search results just get cleaner.",
+          "Sources: Google Search Central — [consolidating duplicate URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls).",
+        ],
+      },
+      {
+        heading: "What your product looks like in search results",
+        paragraphs: [
+          "Open Google on your phone and search for a product. What you see is not just a link. You see the price, whether it is in stock, the star rating, and sometimes the review count — all before you have opened the store. That is what the sections above are building toward, and it is worth knowing what it looks like from the buyer's side.",
+          "A buyer comparing three stores does not open all three. They scan the results, and the one with a clear price, in-stock status, and real reviews gets the click. The one with a plain link and no detail gets skipped. That is why the details on the page matter so much — not because Google rewards them directly, but because the buyer does, and the click is the first sale.",
+          "For stores, that also means the product page has to finish the job the search result started. The price in the result must match the price on the page. The stock status must match. The reviews must be real and visible. A mismatch between the result and the page is the fastest way to lose a buyer who was already interested.",
+          "The same three-step funnel applies here as it does for ads: the search result, the product page, and the checkout. My guide to [performance marketing](/blog/performance-marketing) walks through that funnel in detail — the ad, the landing page, and the follow-up that closes the sale.",
         ],
       },
       {
