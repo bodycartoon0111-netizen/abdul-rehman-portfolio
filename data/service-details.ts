@@ -121,7 +121,7 @@ serviceArea: {
       {
         prefix: "Work with an ",
         anchor: "SEO consultant in Lahore",
-        href: "/",
+        href: "/services/seo",
         suffix: ", not an agency.",
       },
       {
@@ -331,7 +331,7 @@ serviceArea: {
       {
         prefix: "Work with an ",
         anchor: "SEO consultant in Lahore",
-        href: "/",
+        href: "/services/seo",
         suffix: " who also runs your ads.",
       },
       {
@@ -431,7 +431,7 @@ serviceArea: {
       {
         prefix: "Work with an ",
         anchor: "SEO consultant in Lahore",
-        href: "/",
+        href: "/services/seo",
         suffix: " who also runs your ads.",
       },
       {
@@ -528,7 +528,7 @@ serviceArea: {
       {
         prefix: "Work with an ",
         anchor: "SEO consultant in Lahore",
-        href: "/",
+        href: "/services/seo",
         suffix: " who builds the site and ranks it.",
       },
       {
@@ -963,7 +963,7 @@ serviceArea: {
       { prefix: "The workflow needs somewhere clean to land, which is why I often fix ", anchor: "the website and its forms", href: "/services/web-development", suffix: " first." },
     ],
     heroLinks: [
-      { prefix: "Work with an ", anchor: "SEO consultant in Lahore", href: "/", suffix: " who automates what he measures.", },
+      { prefix: "Work with an ", anchor: "SEO consultant in Lahore", href: "/services/seo", suffix: " who automates what he measures.", },
       { prefix: "See all eleven ", anchor: "digital marketing services", href: "/services", suffix: ".", },
       { prefix: "Need a new system, not a workflow? See ", anchor: "custom software", href: "/services/custom-software", suffix: ".", },
       { prefix: "The search side of this shift is covered in ", anchor: "AI SEO in 2027", href: "/blog/ai-seo-2027", suffix: ".", },
