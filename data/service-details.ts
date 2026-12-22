@@ -826,7 +826,8 @@ serviceArea: {
     introLinks: [
       { prefix: "Shopify development Pakistan is not just a theme — it is COD that works, JazzCash and EasyPaisa connected properly, courier setup that reconciles, and a mobile-first store that loads fast on Pakistani connections. I build conversion-focused stores for brands that want to sell from day one, with ", anchor: "tracking that shows what actually sells", href: "/services/performance-marketing", suffix: " and", },
       { prefix: "", anchor: "Meta ads", href: "/services/meta-ads", suffix: " ready to plug in. Not sure Shopify is right? Compare it with", },
-      { prefix: "", anchor: "WordPress and WooCommerce", href: "/blog/shopify-vs-wordpress", suffix: ".", },
+      { prefix: "", anchor: "WordPress and WooCommerce", href: "/blog/shopify-vs-wordpress", suffix: ". For the search side, my guide to", },
+      { prefix: "", anchor: "SEO for ecommerce websites", href: "/blog/seo-for-ecommerce-websites", suffix: " covers collections, product pages and speed in the order that matters.", },
       { prefix: "", anchor: "Discuss your store", href: "/contact", suffix: ". If you want to hire Shopify developer Lahore help, tell me about your store and I'll reply with an honest assessment.", },
     ],
     deliverablesLead: "Everything Shopify development services for ecommerce brands in Pakistan should include — store, checkout, local payments, and tracking.",
