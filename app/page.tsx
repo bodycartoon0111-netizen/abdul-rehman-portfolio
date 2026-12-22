@@ -137,7 +137,7 @@ export default function HomePage() {
             align="center"
           />
 <p className="mx-auto mt-8 max-w-2xl text-center text-lg leading-relaxed text-muted text-pretty">The work is practical: technical fixes so Google can crawl the site, pages that answer what customers actually search, and local search set up properly — Google Business Profile included. My <Link href="/blog/google-business-profile-pakistan">Google Business Profile guide for Pakistan</Link> shows the steps I follow.</p>
-          <p className="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted text-pretty">You can explore the full scope of my <Link href="/services/seo">SEO services in Lahore</Link> or work through the <Link href="/blog/technical-seo-checklist-for-websites">technical SEO checklist</Link> before we talk.
+          <p className="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted text-pretty">You can explore the full scope of my <Link href="/services/seo">SEO services in Lahore</Link> or work through the <Link href="/blog/technical-seo-checklist-for-websites">technical SEO checklist</Link> before we talk. If you need enquiries faster than organic search can deliver them, I also run <Link href="/services/google-ads">Google Ads management in Lahore</Link> and <Link href="/services/meta-ads">Meta Ads management in Lahore</Link>, measured by enquiries rather than clicks.
           </p>
     <div className="mt-14 grid gap-4 md:grid-cols-3">
             <Link href="/about" className="block group rounded-2xl border border-line bg-paper p-7 transition-colors hover:border-pine hover:bg-pine">
