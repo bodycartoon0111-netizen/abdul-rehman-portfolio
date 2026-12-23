@@ -16,7 +16,6 @@ const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
-  { key: "X-Robots-Tag", value: "index, follow" },
   { key: "X-DNS-Prefetch-Control", value: "on" },
   {
     key: "Permissions-Policy",
@@ -38,6 +37,7 @@ const nextConfig: NextConfig = {
       pathname: "/**",
     })),
     formats: ["image/avif", "image/webp"],
+        minimumCacheTTL: 2678400,    
   },
   async headers() {
     return [
