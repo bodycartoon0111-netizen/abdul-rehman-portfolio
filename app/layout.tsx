@@ -45,6 +45,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={manrope.variable}>
       <body className={cn("bg-paper font-sans text-ink", "min-h-screen")}>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2257235721886769" crossOrigin="anonymous" />
         {process.env.NEXT_PUBLIC_GA_ID ? (
           <GoogleAnalytics id={process.env.NEXT_PUBLIC_GA_ID} />
         ) : null}
