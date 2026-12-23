@@ -122,9 +122,9 @@ export function Footer() {
 
           {/* Services sitemap */}
           <nav aria-label="Services">
-            <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
               Services
-            </h2>
+            </p>
             <ul className="mt-5 grid gap-2.5">
               {SERVICES.map((service) => (
                 <li key={service.slug}>
@@ -144,9 +144,9 @@ export function Footer() {
 
           {/* Company sitemap */}
           <nav aria-label="About Abdul Rehman">
-            <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
               About Abdul Rehman
-            </h2>
+            </p>
             <ul className="mt-5 grid gap-2.5">
               {COMPANY.map((item) => (
                 <li key={item.href}>
@@ -160,9 +160,9 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
               Get in touch
-            </h2>
+            </p>
             <ul className="mt-5 grid gap-3 text-sm">
               <li>
                 <a
@@ -211,9 +211,9 @@ export function Footer() {
 
         {/* Latest notes */}
         <nav aria-label="Latest notes" className="mt-14 border-t border-line pt-8">
-          <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink">
             Latest notes
-          </h2>
+          </p>
           <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
             {LATEST_NOTES.map((note) => (
               <li key={note.href}>
