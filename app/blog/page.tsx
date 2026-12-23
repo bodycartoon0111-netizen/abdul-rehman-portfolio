@@ -105,7 +105,7 @@ export default function BlogPage() {
         </p>
       </section>
 
-      <BlogHub posts={blogPosts} />
+      <BlogHub posts={blogPosts.map((post) => ({ slug: post.slug, image: post.image, title: post.title, excerpt: post.excerpt, publishedAt: post.publishedAt, readingMinutes: post.readingMinutes, category: post.category, tags: post.tags, sample: post.sample, }))} />
 
       <div className="mt-20">
         <CtaBand
