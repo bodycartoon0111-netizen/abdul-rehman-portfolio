@@ -74,17 +74,6 @@ export default async function ServiceDetailPage({ params }: PageProps) {
   const detail = getServiceDetail(slug);
   if (!service || !detail) notFound();
 
-    const howToLd = {
-          "@context": "https://schema.org",
-          "@type": "HowTo",
-          name: `How ${service.name} works`,
-          description: detail.metaDescription,
-          step: detail.process.map((step) => ({
-                  "@type": "HowToStep",
-                  name: step.title,
-                  text: step.description,
-          })),
-    };
   
   const relatedProjects = projects.filter(
     (p) => p.relatedServices.includes(slug) || p.services.includes(slug)
@@ -153,7 +142,6 @@ export default async function ServiceDetailPage({ params }: PageProps) {
           { name: service.name, path: `/services/${slug}` },
         ])}
       />
-            <JsonLd data={howToLd} />
 <JsonLd data={buildFaqPageJsonLd(service.faqs.map((f) => ({ question: f.q, answer: f.a })))} />      
       <Breadcrumbs
         items={[
