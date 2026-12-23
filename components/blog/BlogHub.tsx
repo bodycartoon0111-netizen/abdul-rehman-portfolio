@@ -5,6 +5,8 @@ import Link from "next/link";
 import Image from "next/image";
 import type { BlogPost } from "@/data/blog";
 
+export type BlogPostSummary = Pick<BlogPost, "slug" | "image" | "title" | "excerpt" | "publishedAt" | "readingMinutes" | "category" | "tags" | "sample">;
+
 function formatDate(iso: string): string {
   return new Date(`${iso}T00:00:00`).toLocaleDateString("en-GB", {
     day: "numeric",
@@ -14,7 +16,7 @@ function formatDate(iso: string): string {
 }
 
 interface BlogHubProps {
-  posts: BlogPost[];
+  posts: BlogPostSummary[];
 }
 
 /** Featured post, topic filter and article grid for the blog hub. */
