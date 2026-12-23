@@ -227,7 +227,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       {post.image && (
         <Image
           src={post.image}
-          alt={post.title}
+          alt={`Cover image for: ${post.title}`}
           width={1200}
           height={630}
           sizes="(max-width: 768px) 100vw, 800px"
