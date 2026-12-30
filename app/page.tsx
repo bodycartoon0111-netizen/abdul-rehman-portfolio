@@ -56,7 +56,7 @@ export default function HomePage() {
                             <div><h1 className="mt-4 max-w-3xl text-balance text-5xl font-extrabold leading-[1.05] tracking-tight text-ink">
                                 Freelance SEO Specialist
               </h1>
-                                <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-lg">I&apos;m Abdul Rehman. I help small and local businesses get found on Google — and turn that visibility into enquiries, not just traffic. I work from Lahore with clients in Pakistan and remotely worldwide, in English or Roman Urdu.
+                                <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-lg">I am Abdul Rehman, a freelance SEO specialist based in Lahore, working with businesses in Pakistan and abroad. I handle technical SEO, local SEO, ecommerce SEO, and AI search visibility myself, so you deal with the person doing the work, not an account manager. Message me on WhatsApp and tell me what your site needs.
                             </p>
                             <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-lg">Most businesses I talk to have the same three problems: Google doesn&apos;t show them, their ads bring clicks but no calls, or their website is too slow and untracked to tell what&apos;s working. I fix those in order — technical SEO and local search first, then content and links, with tracking set up from day one so every change is measured. Start with my <Link href="/services/seo">SEO services</Link>, or read how I check whether a site can be <Link href="/blog/how-to-rank-in-chatgpt">cited in ChatGPT answers</Link>.
                         
