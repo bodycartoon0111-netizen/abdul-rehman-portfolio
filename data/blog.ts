@@ -3812,6 +3812,73 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       },
     ],
   },
+  {
+    slug: "shopify-collection-pages-not-ranking",
+    image: "/images/blog/blog-shopify-collection-pages-not-ranking.jpg",
+    title: "Shopify Collection Pages Not Ranking: The Order I Fix Them In",
+    excerpt: "Shopify collection pages not ranking? The order I fix them in: empty pages first, then titles, internal links, and the filter URLs that waste crawl budget.",
+    publishedAt: "2026-12-30",
+    readingMinutes: 6,
+    tags: ["Shopify", "Ecommerce", "SEO"],
+    category: "Ecommerce",
+    sample: false,
+    metaTitle: "Shopify Collection Pages Not Ranking: The Order I Fix Them In",
+    metaDescription: "Shopify collection pages not ranking? The order I fix them in: empty pages first, then titles, internal links, and the filter URLs that waste crawl budget.",
+    sections: [
+      {
+        heading: "Collection pages are the pages that should rank",
+        paragraphs: [
+          "Collection pages are the pages that should rank. A product page targets one item, which people search for by name only after they already know it exists. A collection page targets the category, which is what people search for when they are still deciding where to buy. So when a Shopify store gets traffic to the homepage and the odd product, but the collections sit invisible, the store is missing the searches that bring new customers.",
+          "I see this pattern often, and I work on Shopify stores, so I have seen these mistakes up close before fixing them. The causes are rarely mysterious. They are usually the same four or five problems, and they have an order. Fixing them out of order wastes weeks, because each one can hide the next.",
+        ],
+      },
+      {
+        heading: "First: collection pages with nothing on them",
+        paragraphs: [
+          "The most common problem is also the simplest. The collection page exists, it has products in it, and that is all. No heading that matches what people search, no text explaining what the category is, sometimes not even a proper title. Shopify gives you a title and a description field for every collection, and a lot of stores leave both at the default, which is usually just the collection name repeated.",
+          "Google ranks pages it can understand. A grid of product photos with prices tells Google very little about who the page is for or what question it answers. When I open a store and find collections like that, nothing else matters until they have real content: a heading written the way a customer would search, and a short block of text that says what is in the category, who it suits, and how to choose. Two or three honest paragraphs beat a page of keyword-stuffed filler, and they help the shopper too.",
+          "This is the same structure-first thinking behind [how I approach SEO for ecommerce websites](/blog/seo-for-ecommerce-websites) generally: category pages carry the commercial searches, so they get the attention before blog posts do.",
+        ],
+      },
+      {
+        heading: "Second: titles that do not match the search",
+        paragraphs: [
+          "Once a collection page has content, the next check is whether its title matches how people actually search. Store owners name collections the way they think about their stock. Customers search the way they think about their problem. Those are often different phrases, and the page title is where the difference costs you.",
+          "I check this in Search Console rather than guessing. If a collection page gets impressions for a query but no clicks, and the position is not terrible, the title is usually the first suspect. It might be too generic, it might lead with the store name instead of the category, or it might promise something the page does not deliver. Small changes here are cheap to test, and I would rather test one title at a time than rewrite every collection in a weekend and learn nothing.",
+        ],
+      },
+      {
+        heading: "Third: nothing on the site links to them",
+        paragraphs: [
+          "This one surprises people. A store can have forty collections and a blog with thirty posts, and not one of those posts links to a collection page. The collections are reachable from the menu, so the owner assumes Google finds them easily. Google does find them. It just has no signal about which ones matter.",
+          "Internal links are that signal. When a blog post talks about choosing a fabric, a size, or a style, the natural place to send the reader is the collection where those products live, linked from inside the sentence where the topic comes up. I wrote about this in [my Shopify SEO notes](/blog/shopify-seo) because it is the fix I end up making most: the content already exists, the collection already exists, and the only missing piece is the link between them. A blog post rarely outranks a good collection page for a buying search, and while your own collection pages stay empty of links and content, they never get the chance to try.",
+          "The reverse matters too. Collection pages that link down to their best products, and across to related collections, spread whatever authority the store has instead of leaving each page to fend for itself.",
+        ],
+      },
+      {
+        heading: "Fourth: filter and sort URLs eating the crawl",
+        paragraphs: [
+          "Shopify creates extra URLs when shoppers filter or sort a collection: variants with parameters for size, colour, price, and sort order. Each one looks like a new page to a crawler. On a small store this is a minor nuisance. On a store with many collections and many filters, Google can spend its crawl on thousands of near-duplicate URLs while the real collection pages wait.",
+          "I do not try to block everything, because some filtered views genuinely match how people search. What I look for is waste: parameter URLs getting crawled repeatedly, thin tag pages with one product on them, and duplicates competing with the main collection for the same query. The fix is usually a mix of canonical tags pointing back to the clean collection URL, removing tag pages that serve nobody, and making sure the sitemap lists the pages that matter. It is unglamorous work, and it is the kind of thing I check before blaming the content.",
+        ],
+      },
+      {
+        heading: "Fifth: collections that compete with each other",
+        paragraphs: [
+          "The last problem on my list is self-inflicted competition. Two collections targeting nearly the same search, split so the owner could organise stock the way the warehouse works, end up splitting the signals too. Neither page looks strong, because each one holds half the products, half the links, and half the relevance.",
+          "When I find this, the honest options are merge or differentiate. Merge them into one collection that clearly owns the search, or rewrite both so each one targets a genuinely different intent and says so in its heading and text. What does not work is leaving both as they are and hoping Google picks the right one. It usually picks neither, or picks the wrong one and ranks it badly.",
+        ],
+      },
+      {
+        heading: "The order, and why it is the order",
+        paragraphs: [
+          "Content first, because an empty page cannot rank no matter what links to it. Titles second, because they decide whether the impressions you already get turn into clicks. Internal links third, because they tell Google which collections matter once those pages are worth sending people to. Filter URLs fourth, because crawl waste matters more once the important pages are solid. Competing collections last, because merging pages is the one change on this list that is hard to undo, so I want the evidence from the earlier steps before I recommend it.",
+          "None of this needs a rebuild, and none of it works overnight. A collection page that gets real content and real internal links usually starts showing impressions once Google has recrawled it, and positions follow if the store keeps earning its place. I watch the same numbers I watch on any site: impressions on the collection pages first, then position, then clicks. If impressions are not moving, the problem is still structural, and more blog posts will not fix it.",
+          "If your collections are invisible and you want a second pair of eyes on the order of fixes, my [ecommerce SEO services](/industries/ecommerce) page sets out what I check and in what sequence. Or [send me your store link](/contact) and tell me which collections should be bringing in customers. I will tell you honestly which of these five problems I can see from the outside, before you commit to anything.",
+        ],
+      },
+    ],
+  },
 ];
   export function getPostBySlug(slug: string): BlogPost | undefined {
     return blogPosts.find((p) => p.slug === slug);
