@@ -3740,6 +3740,78 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       },
     ],
   },
+  {
+    slug: "what-does-a-freelance-seo-specialist-do",
+    image: "/images/blog/blog-what-does-a-freelance-seo-specialist-do.jpg",
+    title: "What Does a Freelance SEO Specialist Actually Do Each Month?",
+    excerpt: "What does a freelance SEO specialist do each month? The real list: Search Console reading, page fixes, internal links, content, and honest reporting.",
+    publishedAt: "2026-12-30",
+    readingMinutes: 6,
+    tags: ["SEO", "Freelancer", "Monthly Work"],
+    category: "SEO",
+    sample: false,
+    metaTitle: "What Does a Freelance SEO Specialist Actually Do Each Month?",
+    metaDescription: "What does a freelance SEO specialist do each month? The real list: Search Console reading, page fixes, internal links, content, and honest reporting.",
+    sections: [
+      {
+        heading: "What the month actually looks like",
+        paragraphs: [
+          "People ask me this before they hire anyone, and it is a fair question. SEO has a reputation for vague monthly work: a report full of graphs, a few keywords mentioned, and no clear answer to what changed. So here is what my month actually looks like on a small service website, in plain order. It is not glamorous. Most of it is reading numbers carefully and fixing small things in the right sequence.",
+          "One thing first: the work is not the same every month. The first month is mostly finding out what is broken. Later months are mostly pushing the pages that are close to ranking and stopping the ones that are slipping. Anyone who sells you an identical package every month is selling the package, not the work.",
+        ],
+      },
+      {
+        heading: "Reading Search Console before touching anything",
+        paragraphs: [
+          "Each reporting period starts with data, not opinions. I open Google Search Console and look at four numbers first: clicks, impressions, average position, and which queries are bringing impressions without clicks. That last group tells me more than the others. If a page is getting impressions at position 35, Google knows the page exists and thinks it is partly relevant. The job is to make it more relevant, not to start again.",
+          "I compare against the previous period, not against a good week I remember. Search traffic moves with weekends, holidays, and seasons, so a single week proves very little. What I am looking for is direction: are impressions growing, are the money pages moving up or down, did a page that used to earn clicks go quiet? On my own site I track this the same way, and I wrote up [how I read that data before changing anything](/blog/technical-seo-checklist-for-websites) because the order matters. Change first, measure later is how people break pages that were working.",
+          "I also check the indexing report. Pages Google crawled but chose not to index, new 404s, canonical surprises. A page that falls out of the index earns nothing, and it is a five-minute check that saves a month of wondering why traffic dipped.",
+        ],
+      },
+      {
+        heading: "Fixing the pages that are close",
+        paragraphs: [
+          "After the reading comes the short list. On a small site there are usually a handful of pages sitting between position 15 and 45 for queries that matter. Those get the attention, because moving one of them to page one is worth more than polishing a page already ranking first or rescuing one at position 90.",
+          "What fixing looks like depends on the page. Sometimes the title does not match what people actually search, so impressions come but clicks do not. Sometimes the page answers the question halfway and stops before the part the searcher needed. Sometimes the service page is fine but nothing on the site links to it, so Google treats it as an orphan. I have seen all three on the same site in the same month.",
+          "Internal links are a big part of this, and they are unglamorous enough that many people skip them. When I write or update a blog post, I link from inside sentences to the service page the post supports, using words a reader would naturally click. Not a box of links at the bottom, not the same anchor text fifty times. It is slow, manual work, and on a small site it is often the cheapest ranking improvement available. It is also core to how I run [SEO for a small service business](/services/seo): the blog exists to feed the pages that sell, not to collect traffic for its own sake.",
+        ],
+      },
+      {
+        heading: "Content: one solid piece beats four thin ones",
+        paragraphs: [
+          "When I publish, I would rather put out one post that answers a real question properly than four short ones written to fill a calendar. The topic comes from the data: a query the site already gets impressions for, a question clients keep asking, a gap where competitors rank and we have nothing. Then I write it from the work itself, with examples I can stand behind. If I cannot explain something from experience, I do not publish it under my name.",
+          "Existing pages get updated in the same pass. A post from six months ago with stale screenshots, a dead link, or advice that has aged badly does quiet damage. Refreshing it is usually faster than writing something new, and Google notices when a page is maintained.",
+        ],
+      },
+      {
+        heading: "Technical checks, kept short and regular",
+        paragraphs: [
+          "I am not rebuilding the site every month. The technical pass is a checklist: site speed on the main templates, mobile layout on the pages that earn money, broken links, sitemap health, schema still valid, forms still working. Most months this takes an hour and finds one or two small things. The month it finds a broken contact form, it pays for itself.",
+          "Speed deserves one honest note. I check field data and several runs before changing anything, because a single PageSpeed score jumps around enough to mislead. Chasing a perfect score on a page that already loads fast for real visitors is time taken away from work that brings enquiries.",
+        ],
+      },
+      {
+        heading: "Links and authority, the slow part",
+        paragraphs: [
+          "New sites rank slowly mostly because nobody links to them yet. Part of my month goes into earning mentions the honest way: pitching guest posts to publications in my field, answering journalist requests where I genuinely know the subject, and keeping profiles consistent. I will not buy links and I will not place them on spam sites, because the short-term lift is not worth the risk to a client's domain. This is the part of SEO where progress is measured in months, and I say so upfront instead of pretending otherwise.",
+        ],
+      },
+      {
+        heading: "Reporting you can actually read",
+        paragraphs: [
+          "At the end of a reporting period you should be able to answer three questions: what changed on the site, what the numbers did, and what happens next. My reports are built around those three, in plain language, with impressions, clicks, and positions compared against the previous period. Bad news goes in too. If a page dropped, you will see it and see my best explanation, not a graph chosen to hide it.",
+          "Rankings alone are a weak report. A keyword moving from position 40 to 35 sounds like progress and earns nothing. Impressions growing on the service pages, clicks following, and enquiries arriving — that is the chain that matters, and it is the chain I report on.",
+        ],
+      },
+      {
+        heading: "What I do not do each month",
+        paragraphs: [
+          "I do not guarantee rankings, because nobody honest can. I do not stuff keywords into pages, buy backlinks, or publish AI-written filler under a client's name. I do not hide behind jargon when a plain sentence works. And I do not keep working on a page just because it was in last month's plan if the data says the effort belongs somewhere else.",
+          "If you are deciding between hiring one person and hiring a team, I wrote [the honest split between a freelance SEO specialist and an agency](/blog/freelance-seo-specialist-vs-agency) — including the cases where I would tell you to pick the agency. And if you want to see how this monthly work would look on your site, [send me the link](/contact) and I will tell you what the first month would actually involve, before you commit to anything.",
+        ],
+      },
+    ],
+  },
 ];
   export function getPostBySlug(slug: string): BlogPost | undefined {
     return blogPosts.find((p) => p.slug === slug);
