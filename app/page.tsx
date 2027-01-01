@@ -52,34 +52,34 @@ export default function HomePage() {
       {/* ── Hero ───────────────────────────────────────────────────── */}
             <section className="relative -mt-2 overflow-hidden bg-paper md:-mt-4">
         <div className="pointer-events-none absolute left-1/2 top-0 h-[500px] w-[900px] -translate-x-1/2 rounded-full bg-mint/50 blur-3xl" />
-                                                        <Container className="relative grid gap-8 pb-8 pt-8 md:pb-10 md:pt-10 lg:grid-cols-2 lg:items-center">
-                            <div><h1 className="mt-4 max-w-3xl text-balance text-5xl font-extrabold leading-[1.05] tracking-tight text-ink">
+                                                        <Container className="relative grid gap-8 pb-6 pt-6 md:pb-8 md:pt-8 lg:grid-cols-2 lg:items-center">
+                            <div><h1 className="mt-4 max-w-3xl text-balance text-4xl font-extrabold md:text-5xl leading-[1.05] tracking-tight text-ink">
                                 Freelance SEO Specialist
               </h1>
-                                <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-lg">I am Abdul Rehman, a freelance SEO specialist based in Lahore, working with businesses in Pakistan and abroad. I handle technical SEO, local SEO, ecommerce SEO, and AI search visibility myself, so you deal with the person doing the work, not an account manager. Message me on WhatsApp and tell me what your site needs.
+                                <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-base">I am Abdul Rehman, a freelance SEO specialist based in Lahore, working with businesses in Pakistan and abroad. I handle technical SEO, local SEO, ecommerce SEO, and AI search visibility myself, so you deal with the person doing the work, not an account manager. Message me on WhatsApp and tell me what your site needs.
                             </p>
-                            <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-lg">Most businesses I talk to have the same three problems: Google doesn&apos;t show them, their ads bring clicks but no calls, or their website is too slow and untracked to tell what&apos;s working. I fix those in order — technical SEO and local search first, then content and links, with tracking set up from day one so every change is measured. Start with my <Link href="/services/seo">SEO services</Link>, or read how I check whether a site can be <Link href="/blog/how-to-rank-in-chatgpt">cited in ChatGPT answers</Link>.
+                            <p className="mt-3 max-w-xl text-base leading-relaxed text-ink/85 md:text-base">Most businesses I talk to have the same three problems: Google doesn&apos;t show them, their ads bring clicks but no calls, or their website is too slow and untracked to tell what&apos;s working. I fix those in order — technical SEO and local search first, then content and links, with tracking set up from day one so every change is measured. Start with my <Link href="/services/seo">SEO services</Link>, or read how I check whether a site can be <Link href="/blog/how-to-rank-in-chatgpt">cited in ChatGPT answers</Link>.
                         
                             </p>
-                            <div className="mt-5 flex flex-wrap items-center gap-3">
+                            <div className="mt-4 flex flex-wrap items-center gap-3">
                 <Link
                   href="/contact" prefetch={false}
-                  className="group inline-flex items-center gap-2 rounded-full bg-pine px-7 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-white transition-transform hover:scale-[1.03]"
+                  className="group inline-flex items-center gap-2 rounded-full bg-pine px-6 py-3 text-sm font-bold uppercase tracking-[0.12em] text-white transition-transform hover:scale-[1.03]"
                 >
                   Get a Free SEO Audit
                   <span aria-hidden="true">↗</span>
                 </Link>
                 <Link
                   href="/work"
-                  className="group inline-flex items-center gap-2 rounded-full border border-line bg-white/70 px-7 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-ink transition-colors hover:border-pine hover:text-pine"
+                  className="group inline-flex items-center gap-2 rounded-full border border-line bg-white/70 px-6 py-3 text-sm font-bold uppercase tracking-[0.12em] text-ink transition-colors hover:border-pine hover:text-pine"
                 >
                   View my work
                   <span aria-hidden="true">→</span>
                 </Link>
               </div>
-                            <dl className="mt-6 grid max-w-lg grid-cols-2 gap-4 sm:grid-cols-2">              
+                            <dl className="mt-4 grid max-w-lg grid-cols-2 gap-4 sm:grid-cols-2">              
                 {highlights.map((h) => (
-                <div key={h.k} className="group rounded-2xl border border-line bg-white/70 p-4 transition-colors hover:border-pine hover:bg-pine">
+                <div key={h.k} className="group rounded-2xl border border-line bg-white/70 p-3 transition-colors hover:border-pine hover:bg-pine">
       <dt className="text-sm font-extrabold text-ink group-hover:text-white">{h.k}</dt>
                           <dd className="mt-1 text-[13px] leading-snug text-ink/70 group-hover:text-white/80">{h.v}</dd>
                   </div>
@@ -88,7 +88,7 @@ export default function HomePage() {
                                                 </div>
           <div className="relative mt-4 md:mt-6">
             <div className="relative">
-                              <HeroVisual className="h-[400px] md:h-[560px]" />
+                              <HeroVisual className="h-[340px] md:h-[470px]" />
               <figure className="absolute -bottom-2 left-4 z-30 bg-transparent md:left-8">
                 <Image
                   src="/images/abdul-rehman.webp"
@@ -96,7 +96,7 @@ export default function HomePage() {
                   width={384}
                   height={384}
                   priority
-                  className="h-64 w-64 rounded-2xl object-cover drop-shadow-2xl md:h-96 md:w-96"
+                  className="h-64 w-64 rounded-2xl object-cover drop-shadow-2xl md:h-80 md:w-80"
                 />
                 <figcaption className="mt-3 text-center text-sm font-extrabold uppercase tracking-[0.18em]">
                   <span className="text-pine">Abdul Rehman</span> <span className="text-gold">— Freelance SEO Specialist, Lahore</span>
