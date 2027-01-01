@@ -50,9 +50,9 @@ export default function HomePage() {
             <JsonLd data={buildOfferCatalogJsonLd(services)} />
 
       {/* ── Hero ───────────────────────────────────────────────────── */}
-            <section className="relative -mt-2 overflow-hidden bg-paper md:-mt-4">
+            <section className="relative -mt-10 overflow-hidden bg-paper md:-mt-12">
         <div className="pointer-events-none absolute left-1/2 top-0 h-[500px] w-[900px] -translate-x-1/2 rounded-full bg-mint/50 blur-3xl" />
-                                                        <Container className="relative grid gap-8 pb-6 pt-6 md:pb-8 md:pt-8 lg:grid-cols-2 lg:items-center">
+                                                        <Container className="relative grid gap-8 pb-6 pt-4 md:pb-8 md:pt-6 lg:grid-cols-2 lg:items-center">
                             <div><h1 className="mt-4 max-w-3xl text-balance text-4xl font-extrabold md:text-5xl leading-[1.05] tracking-tight text-ink">
                                 Freelance SEO Specialist
               </h1>
