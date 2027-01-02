@@ -3881,6 +3881,176 @@ metaTitle: "Shopify vs WordPress: The Right Store for Pakistan",
       },
     ],
   },
+  {
+    slug: "google-ads-search-terms-report-cleanup",
+    image: "/images/blog/blog-google-ads-search-terms-report-cleanup.jpg",
+    title: "Google Ads Search Terms Report: The Cleanup I Run",
+    excerpt: "The Google Ads search terms report shows what people actually typed before clicking your ad. Here is the cleanup I run to stop paying for the wrong searches.",
+    publishedAt: "2027-01-02",
+    readingMinutes: 7,
+    tags: ["Google Ads", "PPC", "Search Terms"],
+    category: "Google Ads",
+    sample: false,
+    metaTitle: "Google Ads Search Terms Report: The Cleanup I Run",
+    metaDescription: "The Google Ads search terms report shows what people actually typed before clicking your ad. Here is the cleanup I run to stop paying for the wrong searches.",
+    sections: [
+      {
+        heading: "Why the search terms report matters",
+        paragraphs: [
+          "The keywords in your account are what you bid on. The search terms report shows what people actually typed before your ad appeared and took their click. Those two lists are never the same, and the gap between them is where a lot of ad budgets quietly leak.",
+          "I have opened accounts where the keyword list looked sensible and the search terms told a different story: people looking for jobs, people looking for free versions of the thing being sold, people searching for a competitor by name, people in a city the business does not serve. Every one of those clicks cost money. None of them was ever going to become a customer. The cleanup below is the order I work through that report, and it is the first thing I look at in [Google Ads management](/services/google-ads) before touching bids or budgets.",
+        ],
+      },
+      {
+        heading: "First, read the report sorted by cost",
+        paragraphs: [
+          "The report can hold hundreds of terms, so I do not read it top to bottom. I sort by cost, because the expensive mistakes matter first. A term that cost a small amount once is noise. A term that has eaten a real share of the budget without a single enquiry is a decision waiting to be made.",
+          "For each costly term I ask one question: if this person walked into the business and said these exact words, would we want them as a customer? If the answer is no, the term goes on the negative list. If the answer is yes but nothing converted, the problem is usually the landing page or the offer, not the term, and blocking it would hide the real issue.",
+          "I also look at click-through rate alongside cost. A term with plenty of impressions and almost no clicks is telling me the ad does not match what that person wanted. A term with a strong click rate and no enquiries is telling me the page does not finish the job the ad started. Both are useful signals, and neither one shows up if you only stare at the keyword list.",
+        ],
+      },
+      {
+        heading: "The four kinds of waste I look for",
+        paragraphs: [
+          "Most irrelevant terms fall into a few buckets, and naming them makes the cleanup faster.",
+          "The first is wrong intent. Searches with words like \"free\", \"jobs\", \"salary\", \"course\", \"tutorial\", or \"how to\" usually belong to people who want to learn or get hired, not buy. A business selling a service does not need clicks from people researching how to do that service themselves. These words are the safest negatives in most accounts, added carefully so they do not block a real buying phrase that happens to contain them.",
+          "The second is wrong place. If the business serves one city or one country, search terms naming other places are wasted spend. Location targeting in Google Ads is good but not perfect, and people search with a place name in the query even when the targeting says otherwise. The report shows you exactly which place names are slipping through.",
+          "The third is wrong product. Broad match is generous about what it considers related. A seller of one type of shoe can end up showing for another type entirely; a clinic offering one treatment can pay for clicks about a treatment it does not offer. These terms look close enough to fool a quick glance, which is why they survive in accounts for months.",
+          "The fourth is competitor names. Sometimes bidding on a competitor is a deliberate strategy. Often it is an accident of broad match, and the clicks are expensive because the searcher already had someone else in mind. Either way it should be a decision, not a surprise found in the report.",
+        ],
+      },
+      {
+        heading: "Negative keywords, added with care",
+        paragraphs: [
+          "Blocking a term sounds simple, and the button is simple. The judgement is in the match type. A broad negative blocks any search containing that word, which is powerful and occasionally too powerful. Block \"free\" as a broad negative and you also block \"free consultation\" if that is something you genuinely offer. I add negatives at the level that fits: exact negatives for one bad term, phrase or broad negatives for a pattern I have seen repeat.",
+          "I also keep the negative list where I can see it and review it, because a negative added in a hurry last year can quietly block a good search today. Shared negative lists across campaigns save repeating the same blocks, but they also spread a mistake everywhere at once, so I check what is in them before trusting them.",
+          "One habit matters more than the rest: I write down why a negative was added, even if it is only a short note. Three months later, \"why is this blocked?\" should have an answer that is not a shrug.",
+        ],
+      },
+      {
+        heading: "Promoting the terms that earn their keep",
+        paragraphs: [
+          "Cleanup is not only about blocking. The report also shows search terms that convert well but are not keywords in the account yet. Those are worth adding as exact match keywords in their own right, so I control the bid and the ad copy for the exact phrase people use when they are ready to buy.",
+          "This is where the report pays for itself. Customers describe their problem in their own words, and those words are often better than the ones the business uses internally. A term that keeps bringing enquiries is the market telling you how it talks. Adding it properly, with ad copy that mirrors the phrase and a page that answers it, is some of the cheapest improvement available in a Google Ads account.",
+          "The reverse applies to keywords that never appear in the report at all. A keyword with no impressions over a long period is either too narrow, blocked by something, or aimed at a search nobody makes. It is not costing money, but it is clutter, and clutter makes the account harder to read.",
+        ],
+      },
+      {
+        heading: "Broad match and Performance Max need a closer eye",
+        paragraphs: [
+          "The looser the match type, the more the search terms report matters. Exact match mostly shows your ad for what you asked. Broad match interprets, and its interpretation is sometimes generous to the point of fiction. That does not make broad match useless. With enough conversion data it can find searches you would never have thought of. It does mean the report becomes the steering wheel, and an account running broad match without regular search term reviews is spending on trust.",
+          "Performance Max campaigns give you less visibility: search terms insights show categories and a sample of terms rather than the full list. What is there is still worth reading, and negative keyword lists still apply at account level, so the same cleanup habit carries over. I compared the two campaign types in [Search vs Performance Max](/blog/search-vs-performance-max), including when each one earns its place. If you are deciding where search ads fit at all against social, I compared the two in [Meta Ads vs Google Ads](/blog/google-ads-vs-meta-ads), and the search terms report is a big part of why search intent is easier to audit: you can see the actual words people typed.",
+        ],
+      },
+      {
+        heading: "What the cleanup does not fix",
+        paragraphs: [
+          "A clean search terms report does not rescue a weak landing page, a slow mobile site, or an offer nobody wants. If the right people are clicking and not enquiring, blocking more terms will only shrink the account. I check the page the ad lands on, how fast it loads on a phone, and whether the next step is obvious, because that is where good clicks go to die.",
+          "It also does not replace conversion tracking. Without tracking, the report shows cost and clicks but not which terms produced enquiries, and the cleanup becomes guesswork. Knowing which searches turned into calls or messages is what separates trimming waste from trimming the account's best terms by accident.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Open the report, sort by cost, and judge each term by whether you would want that person as a customer. Block the wrong intent, the wrong place, the wrong product, and accidental competitor terms, using the narrowest negative that does the job. Promote the converting terms you are not bidding on yet. Then check that the page those clicks land on deserves them.",
+          "If you want me to look at what your account is actually paying for, [send me a message](/contact) and tell me what you sell and where. I will tell you honestly whether the waste is in the search terms, the landing page, or somewhere else, before you commit to anything.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "search-vs-performance-max",
+    image: "/images/blog/blog-search-vs-performance-max.jpg",
+    title: "Search Campaigns vs Performance Max: Which Should a Small Business Run First?",
+    excerpt: "Search or Performance Max first? I explain how each campaign spends your budget, what it means for lead quality and WhatsApp enquiries, and how I would split a small budget.",
+    publishedAt: "2027-01-02",
+    readingMinutes: 7,
+    tags: ["Google Ads", "Performance Max", "PPC"],
+    category: "Google Ads",
+    sample: false,
+    metaTitle: "Search vs Performance Max: Which Google Ads Campaign First?",
+    metaDescription: "Search or Performance Max first? I explain how each campaign spends your budget, what it means for lead quality and WhatsApp enquiries, and how I would split a small budget.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "Google Ads gives you two very different ways to spend the same money. A Search campaign waits for someone to type what they want, then shows your ad. Performance Max takes your budget and goes looking for customers across Google's properties, using automation to decide who sees what, and where.",
+          "People ask me which one to start with, and I understand why. Performance Max sounds easier: add headlines, images and a budget, and Google does the rest. Search asks more of you \u2014 keywords, ad copy, negatives, a matching landing page. It is tempting to skip that work.",
+          "My short answer, for most small businesses spending carefully, is Search first. Not because Performance Max is bad. It can work well. But it works best when you already know what a good enquiry looks like and you can measure it properly. Search teaches you that. Performance Max assumes you already know.",
+        ],
+      },
+      {
+        heading: "How a Search campaign spends your money",
+        paragraphs: [
+          "With Search, you choose the words. If someone in Lahore searches for the exact service you offer, your ad can show. If they search for something you do not do, you add it as a negative keyword and stop paying for those clicks.",
+          "That control is the whole point. You can see the actual search terms that brought people to your site. Some will surprise you. A few will be useless, and you will cut them. Others will tell you how customers describe your service in their own words, which is useful far beyond ads \u2014 it helps your website copy too.",
+          "The weakness is reach. Search only catches people actively looking right now. If few people search for what you sell, it will spend slowly. That is honest information, though \u2014 demand is thin, rather than hidden behind cheap clicks from somewhere else.",
+          "This is why I set up [Google Ads campaigns](/services/google-ads) around tight keyword groups and a page that answers the search directly. Either the phone rings or it does not, and you know which search made it ring.",
+        ],
+      },
+      {
+        heading: "How Performance Max spends your money",
+        paragraphs: [
+          "Performance Max does not work from a keyword list. You give Google your assets \u2014 headlines, descriptions, images, sometimes video \u2014 plus signals about the audience you want. Google then builds ads and shows them across Search, YouTube, Display, Discover, Gmail and Maps, deciding placements and bids on its own.",
+          "That wider reach is real, and for a shop with a product feed it can find buyers keywords alone would miss. The trade is visibility: far less detail about which searches and placements produced your results, and fewer levers to pull when performance drops.",
+          "Automation also needs something solid to aim at. Performance Max optimises towards the conversion you define. If that is a weak signal \u2014 a page view, a meaningless button click \u2014 it will get very good at finding more of it, while real enquiries stay flat. I trust it more when the conversion is a real action: a completed form, a call, or a WhatsApp conversation that actually started.",
+        ],
+      },
+      {
+        heading: "Lead quality and the WhatsApp problem",
+        paragraphs: [
+          "This matters a lot in Pakistan, where many enquiries end up on WhatsApp rather than a checkout or a form. A tap on a WhatsApp button is not the same as a conversation. People tap by accident. They open the chat, see the price discussion ahead, and close it. If you count every tap as a conversion, both campaign types will report success that your inbox does not agree with.",
+          "So settle how you count before choosing a campaign type. Count started conversations, not button taps, where you can, and note which enquiries were real. That small habit tells you more about lead quality than any dashboard.",
+          "Search makes this easier to read, because you can tie enquiries back to specific searches and shift budget with a clear reason. With Performance Max you mostly see the total, and the total can hide a lot.",
+        ],
+      },
+      {
+        heading: "How I would split a small budget",
+        paragraphs: [
+          "If the budget is small, I would not split it evenly just to feel balanced. Spreading a little money across two campaign types often means neither gets enough data to learn anything.",
+          "A simple starting approach: put the clear majority into Search, aimed at your highest-intent keywords. Let it run long enough to see which searches become real conversations. Only then test Performance Max with the smaller share, with proper conversion tracking and assets that say plainly what you offer.",
+          "If Search cannot spend the budget because search volume is genuinely low, that is the case for trying Performance Max earlier. But go in knowing you are buying reach and learning, not certainty. Judge it on real enquiries, not clicks.",
+        ],
+      },
+      {
+        heading: "When running both makes sense",
+        paragraphs: [
+          "Both together can work once the basics are proven. Search holds the clear, high-intent demand where you want control over wording and landing page. Performance Max looks for additional customers beyond those searches \u2014 people watching related videos, browsing sites, or searching in ways you did not predict.",
+          "Watch for overlap. Performance Max can also show on search placements, so the two may compete for the same person without your reporting making it obvious. If results get muddy, check whether total real enquiries rose, or the same enquiries just moved to a different column.",
+        ],
+      },
+      {
+        heading: "Mistakes I see in this choice",
+        paragraphs: [
+          "The most common one is launching Performance Max first because it feels modern, before conversion tracking is set up properly. Automation with no reliable target is just spending with confidence.",
+          "Another is judging either campaign too quickly. A few days on a small budget proves very little. Cutting after two quiet days, or scaling after one good day, are both guesses dressed up as decisions.",
+          "Weak assets hurt Performance Max more than people expect. Vague headlines and generic images say nothing to anyone in particular. Say what you sell, where you serve, and why someone should contact you. Plain and specific beats clever.",
+          "Finally, do not let campaign type distract from the landing page. If it loads slowly or hides the contact option, neither campaign will save it. Fix the page first.",
+        ],
+      },
+      {
+        heading: "My recommendation, plainly",
+        paragraphs: [
+          "Start with Search if people are already searching for what you offer. Learn which searches bring real conversations, fix your counting, and get your landing page doing its job. Then test Performance Max as an addition, with honest conversion tracking and a clear eye on enquiry quality.",
+          "If nobody is searching yet, Performance Max may be your way to find an audience \u2014 but treat it as a test with a budget you can afford to learn from, not as a promise.",
+          "If you want a second pair of eyes before you spend, that is part of what I do with [Google Ads management](/services/google-ads). Bring your current setup and your real enquiry numbers \u2014 [send me a message](/contact) and tell me what you sell. If you want the wider picture first, I wrote about [performance marketing](/blog/performance-marketing) and how the channels fit together.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Q: Is Performance Max better than Search for a small business?",
+          "A: Not automatically. Performance Max has wider reach, but less control and less detail. On a small budget I usually start with Search, because you can see which searches bring enquiries and cut the ones that do not. Performance Max earns its place once tracking is reliable.",
+          "Q: Can I run Search and Performance Max at the same time?",
+          "A: Yes. Search covers clear, high-intent searches where you want control; Performance Max looks for extra reach. Watch the overlap on search placements, and judge the combination on total real enquiries, not each campaign's reported numbers alone.",
+          "Q: Why does Performance Max report conversions that I cannot see in my inbox?",
+          "A: Usually because the counted conversion is weaker than a real enquiry \u2014 a WhatsApp button tap instead of a started conversation. Performance Max optimises towards whatever you define, so a loose definition flatters the reports. Tighten it to a real action and the numbers get honest, even if smaller.",
+          "Q: How long should I test a campaign before deciding?",
+          "A: Long enough to collect a meaningful number of real enquiries, not just clicks \u2014 on a small budget, longer than most people expect. Decide in advance what result would make you continue, change or stop.",
+        ],
+      },
+    ],
+  },
 ];
   export function getPostBySlug(slug: string): BlogPost | undefined {
     return blogPosts.find((p) => p.slug === slug);
