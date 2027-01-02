@@ -191,9 +191,9 @@ serviceArea: {
           "Weekly posts, new photos, review replies and a monthly check of calls, direction requests and profile views, with the next fixes listed in plain language.",
       },
     ],
-    metaTitle: "Local SEO Services in Lahore | Google Business Profile & Maps — Abdul Rehman",
+    metaTitle: "Local SEO Services in Lahore | Maps & GBP — Abdul Rehman",
     metaDescription:
-      "Local SEO in Lahore by a freelance specialist: Google Business Profile setup and optimisation, Maps visibility, reviews, citations and plain monthly reporting. No bought reviews, no page-one promises.",
+      "Local SEO in Lahore by one specialist: Google Business Profile, Maps visibility, reviews and citations, reported plainly. No bought reviews, no promises.",
     problemsHeading: "Local SEO Problems We Solve in Lahore",
     solutionHeading: "Local SEO Services in Lahore — The Solution",
     faqHeading: "Frequently Asked Questions About Local SEO in Lahore",
@@ -754,9 +754,9 @@ serviceArea: {
           "Security checklist, backup routine, and training so your team publishes confidently — the handover WordPress development services Lahore clients get on every build.",
       },
     ],
-    metaTitle: "WordPress Development Services Pakistan | Fast, Secure Sites",
+    metaTitle: "WordPress Development Pakistan | Fast, Secure Websites",
     metaDescription:
-      "WordPress development services Pakistan — lean, secure WordPress websites with a custom theme, speed and security your team can manage.",
+      "WordPress websites built lean and secure in Lahore: custom theme, speed and security sorted, and a site your team can actually manage day to day.",
     faqHeading: "WordPress FAQ",
     snippet: "WordPress development in Pakistan means building lean, secure WordPress websites — WordPress website development Lahore teams can brief in person — with a custom theme, only the plugins the site genuinely needs, and hardened security — so the team can publish without fear and the site stays fast. Stores get the same treatment through WooCommerce development Pakistan builds. WordPress's flexibility without its reputation for bloat.",
     introLinks: [
@@ -820,7 +820,7 @@ serviceArea: {
     ],
     metaTitle: "Shopify Development Pakistan | High-Converting Stores",
     metaDescription:
-      "Shopify development services — conversion-focused Shopify development Pakistan stores with proper payments, shipping and mobile-first design.",
+      "Shopify stores built in Lahore for selling in Pakistan: COD, JazzCash and EasyPaisa set up properly, fast mobile theme, tracking that shows what sells.",
     faqHeading: "Shopify FAQ",
     snippet: "Shopify store development Pakistan means building a conversion-focused online store on Shopify — Shopify store setup services and Shopify website development services covering fast theme, product architecture, checkout optimization, local payments like COD and JazzCash, courier setup, and tracking — so a brand can sell from day one without managing servers or security. Built by a Shopify expert Pakistan brands can reach directly — the Shopify development company Lahore brands brief in person. As a shopify seo freelancer, I also audit existing stores — collections, product pages and internal links — so the store can be found, not just visited.",
     introLinks: [
