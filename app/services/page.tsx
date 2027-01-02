@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     absolute: "Digital Marketing Services for Small Business | Abdul Rehman",
   },
   description:
-    "Digital marketing services for small business — Digital marketing services Pakistan: SEO, Google Ads, Meta Ads, web development and AI automation.",
+    "Digital marketing services for small businesses in Pakistan and worldwide: SEO, Google Ads, Meta Ads, web development and AI automation, by one person.",
   alternates: { canonical: "/services" },
   openGraph: {
     siteName: BRAND_NAME,
     title: "Digital Marketing Services for Small Business | Abdul Rehman",
     description:
-      "Digital marketing services for small business — Digital marketing services Pakistan: SEO, Google Ads, Meta Ads, web development and AI automation.",
+      "Digital marketing services for small businesses in Pakistan and worldwide: SEO, Google Ads, Meta Ads, web development and AI automation, by one person.",
     url: absoluteUrl("/services"),
     type: "website",
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     site: "@abdulrehman_tec",
     creator: "@abdulrehman_tec",
     title: "Digital Marketing Services for Small Business | Abdul Rehman",
-    description: "Digital marketing services for small business — Digital marketing services Pakistan: SEO, Google Ads, Meta Ads, web development and AI automation.",
+    description: "Digital marketing services for small businesses in Pakistan and worldwide: SEO, Google Ads, Meta Ads, web development and AI automation, by one person.",
     images: [
       {
         url: absoluteUrl("/images/og-default.jpg"),
