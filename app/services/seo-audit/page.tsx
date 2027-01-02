@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import Breadcrumbs from "@/components/sections/Breadcrumbs";
 import CtaBand from "@/components/sections/CtaBand";
 
-const TITLE = "SEO Audit Service in Pakistan | Prioritised Fix List — Abdul Rehman";
+const TITLE = "SEO Audit Service in Pakistan | Prioritised Fix List";
 const DESCRIPTION =
   "A professional SEO audit of your site: technical, content, links and local visibility checked by hand, delivered as a prioritised fix list in plain language.";
 const SLUG = "seo-audit";
