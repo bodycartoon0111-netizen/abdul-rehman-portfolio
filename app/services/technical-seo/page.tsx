@@ -10,9 +10,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import Breadcrumbs from "@/components/sections/Breadcrumbs";
 import CtaBand from "@/components/sections/CtaBand";
 
-const TITLE = "Technical SEO Services | Crawl, Speed & Indexing Fixes — Abdul Rehman";
+const TITLE = "Technical SEO Services | Crawl & Indexing Fixes";
 const DESCRIPTION =
-  "Pages Google cannot crawl cannot rank. I find and fix crawl, indexing, speed and structure faults on your site, then verify every change with before-and-after measurements.";
+  "Pages Google cannot crawl cannot rank. I find and fix crawl, indexing, speed and structure faults, then verify each fix with before-and-after checks.";
 const SLUG = "technical-seo";
 const NAME = "Technical SEO";
 
