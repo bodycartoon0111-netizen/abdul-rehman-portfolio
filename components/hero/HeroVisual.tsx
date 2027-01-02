@@ -34,16 +34,12 @@ export function HeroVisual({ className }: { className?: string }) {
         requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
       };
       if (w.requestIdleCallback) {
-        w.requestIdleCallback(() => { if (!cancelled) setReady(true); }, { timeout: 8000 });
+        w.requestIdleCallback(() => { if (!cancelled) setReady(true); }, { timeout: 1200 });
         return;
       }
-      window.setTimeout(() => { if (!cancelled) setReady(true); }, 8000);
+      window.setTimeout(() => { if (!cancelled) setReady(true); }, 1200);
     };
-    if (document.readyState === "complete") {
-      start();
-    } else {
-      window.addEventListener("load", start, { once: true });
-    }
+    start();
     return () => {
       cancelled = true;
       window.removeEventListener("load", start);
