@@ -50,6 +50,21 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/blog/freelance-seo-specialist-pakistan",
+        destination: "/blog/freelance-seo-specialist-vs-agency",
+        permanent: true,
+      },
+      {
+        source: "/blog/how-to-rank-shopify-collection-pages",
+        destination: "/blog/shopify-collection-pages-not-ranking",
+        permanent: true,
+      },
+      {
+        source: "/portfolio",
+        destination: "/work",
+        permanent: true,
+      },
+      {
         source: "/blog/technical-seo-checklist-2026",
         destination: "/blog/technical-seo-checklist-for-websites",
         permanent: true,
